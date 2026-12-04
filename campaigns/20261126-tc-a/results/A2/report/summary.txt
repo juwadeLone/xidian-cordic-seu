@@ -1,0 +1,29 @@
+targets /home/xdu/l/cordic_seu_tmr12_src/campaigns/20261126-tc-a/task/targets/phase_a_targets.tsv shots 201..5000  golden raw sha256 161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+plane      N     T     F  F>32  Flen  U  not_injected  not_run
+tmr_a     1288   343     0     0     0  4             0        0
+tmr_b     1338   214     0     0     0  1             0        0
+tmr_c     1365   169     0     0     0  1             0        0
+tmr_vot      3     0     0     0     0  0             0        0
+shared      70     3     1     1     0  0             0        0
+T mapping domain: consistent 726/726 (100.0%), exact 726/726
+T mapping tmr_vot: no scored T shots
+shot_s (injection to read-back) median 0.14 max 0.16
+## U (6)
+  tc2a_00314 C004FFCBCF tmr_a RECOVERY_FAIL
+  tc2a_00871 C0051ACBB0 tmr_a RECOVERY_FAIL
+  tc2a_01499 C00511CA70 tmr_a RECOVERY_FAIL
+  tc2a_03067 C005045AB1 tmr_a RECOVERY_FAIL
+  tc2a_03516 C00449DBEA tmr_b SEM_UNCORRECTABLE
+  tc2a_04238 C001ED5830 tmr_c RECOVERY_FAIL
+## not_injected (0)
+## F (1)
+  tc2a_02550 C0029D702D shared shared.routing.output flags 0000 max_abs 2048
+## T_inconsistent (0)
+## T_unscored (3)
+  tc2a_01101 C004FDFC30 shared 0+1+2+3+4+5+6+7+8+9+10+11+12+F flags 12
+  tc2a_02117 C001EEA889 shared 0+12 flags 4
+  tc2a_03415 C0051599CE shared 0+12 flags 1
+## obs_ne_samples (0)
+## U reasons: RECOVERY_FAIL 5 SEM_UNCORRECTABLE 1
+## notes (0)
+TC2D_PHASE_A_LEDGER shots 4800 N 4064 T 729 F 1 U 6 not_injected 0 not_run 0

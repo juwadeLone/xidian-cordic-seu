@@ -1,0 +1,4 @@
+idx	shot	sem_n	class	subclass	stage	iter	path	label	u_reason	n_out	n_expected	diff_golden	harness_mismatch	n_err_words	first_err	last_err	max_abs_lsb	f_gt32	err_value	err_count	err_stamp	err_proto	diff_stamps	lat_err	underflow	fifo_ovf	out_ovf	repair_clean	pre_ok	post_ok	shot_s	udp_fallback_words	out_sha256
+3816	u12a_03816	C0040B4A76	routing	routing.xy	iter	3	y	U	no_shot_record:HARNESS_ERROR		29008																						
+3817	u12a_03817	C00410C8DC	clb_ff_mux	clb_ff_mux.xy	iter	1	y	U	no_shot_record:HARNESS_ERROR		29008																						
+3818	u12a_03818	C0040C5A81	clb_ff_mux	clb_ff_mux.xy	iter	2	y	U	no_shot_record:HARNESS_ERROR		29008																						

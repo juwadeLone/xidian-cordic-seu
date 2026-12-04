@@ -1,0 +1,19 @@
+BUILD vivado 2018.3 threads 24 usr_access c5e90006 variant tc2 top cseu_tc2_top
+BUILD impl pb_dut_a cells 2369
+BUILD impl pb_dut_b cells 2369
+BUILD impl pb_dut_c cells 2369
+BUILD impl pb_tmr_vot cells 28
+BUILD impl pb_harness_cells 7413
+BUILD impl pb_harness_groups LUT 3422 FLOP_LATCH 3148 CARRY 350 BMEM 102 MUXFX 150 MULT 1 DMEM 240
+BUILD impl pb_harness_left_out OTHERS:GND 50 OTHERS:VCC 32 IO:OBUF 9 IO:IBUF 2 CLK:BUFG 4 CLK:MMCME2_ADV 1 IO:ODDR 6 OTHERS:DNA_PORT 1 OTHERS:USR_ACCESSE2 1 OTHERS:FRAME_ECCE2 1 OTHERS:ICAPE2 1
+BUILD impl pb_harness_range CLOCKREGION_X0Y2:CLOCKREGION_X1Y4
+BUILD impl pb_uart_cells 133
+BUILD impl pb_uart_range SLICE_X0Y100:SLICE_X5Y119 parent pb_harness
+BUILD impl uart_tx_ff u_harness/u_tx/tx_reg SLICE_X1Y100/BFF fixed
+BUILD impl mmcm u_eth_clk/u_mmcm MMCME2_ADV_X0Y3
+BUILD impl cdc_max_delay sysclk <-> clkout0 8.000 ns datapath_only
+BUILD uart_tx_net u_harness/u_tx/uart_tx_o pips 7
+BUILD wns 0.069 whs 0.071
+BUILD files cseu_tc2_top.ebc cseu_tc2_top.bit cseu_tc2_top_routed.dcp cseu_tc2_top.ebd
+BUILD region_check ok
+BUILD done ok

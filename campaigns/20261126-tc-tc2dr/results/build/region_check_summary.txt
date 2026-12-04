@@ -1,0 +1,64 @@
+REGION_CHECK dut_primitives 7044
+REGION_CHECK dut_columns 61
+REGION_CHECK dut_column_list 0:33 0:34 0:36 0:37 0:38 0:39 0:40 0:41 0:42 0:43 0:44 0:45 0:46 0:47 0:48 1:36 1:37 1:38 1:39 1:40 1:41 1:42 1:43 1:44 1:45 1:46 1:47 1:48 5:34 5:36 5:37 5:38 5:39 5:40 5:41 5:42 5:43 5:44 5:45 5:46 5:47 5:48 6:37 6:38 6:39 6:40 6:41 6:42 6:48 6:50 6:51 6:52 6:53 6:54 6:55 6:56 6:57 6:58 6:59 6:60 6:61
+REGION_CHECK dut_cells_off_grid 0
+REGION_CHECK tmr_cells_a 2145
+REGION_CHECK tmr_cells_b 2145
+REGION_CHECK tmr_cells_c 2145
+REGION_CHECK tmr_cells_v 13
+REGION_CHECK tmr_cells_s 15
+REGION_CHECK tmr_cells_d 581
+REGION_CHECK tmr_group_cols_a 0:33 0:34 0:36 0:37 0:38 0:39 0:40 0:41 0:42 0:43 0:44 0:45 0:46 0:47 0:48
+REGION_CHECK tmr_group_cols_b 1:36 1:37 1:38 1:39 1:40 1:41 1:42 1:43 1:44 1:45 1:46 1:47 1:48
+REGION_CHECK tmr_group_cols_c 5:34 5:36 5:37 5:38 5:39 5:40 5:41 5:42 5:43 5:44 5:45 5:46 5:47 5:48
+REGION_CHECK tmr_group_cols_vot 6:37 6:38 6:39 6:40 6:41 6:42 6:48
+REGION_CHECK shared_cell_columns 0
+REGION_CHECK tmr_shared_columns 0
+REGION_CHECK dut_srl 0
+REGION_CHECK dut_lutram 0
+REGION_CHECK dut_dsp 0
+REGION_CHECK dut_bram 0
+REGION_CHECK tmr_iter_hier 36
+REGION_CHECK tmr_voter_hier 40
+REGION_CHECK tmr_voters_boundary_0 3
+REGION_CHECK tmr_voters_boundary_1 3
+REGION_CHECK tmr_voters_boundary_2 3
+REGION_CHECK tmr_voters_boundary_3 3
+REGION_CHECK tmr_voters_boundary_4 3
+REGION_CHECK tmr_voters_boundary_5 3
+REGION_CHECK tmr_voters_boundary_6 3
+REGION_CHECK tmr_voters_boundary_7 3
+REGION_CHECK tmr_voters_boundary_8 3
+REGION_CHECK tmr_voters_boundary_9 3
+REGION_CHECK tmr_voters_boundary_10 3
+REGION_CHECK tmr_voters_boundary_11 3
+REGION_CHECK tmr_voters_boundary_12 3
+REGION_CHECK tmr_terminal_voter_hier 1
+REGION_CHECK tmr_region_cols_X0Y0 50
+REGION_CHECK tmr_region_cols_X0Y1 50
+REGION_CHECK tmr_region_cols_X0Y5 50
+REGION_CHECK tmr_region_cols_X0Y6 50
+REGION_CHECK tmr_region_cols_X1Y6 40
+REGION_CHECK tmrd_obs_cells 581
+REGION_CHECK tmrd_obs_outside_columns 0
+REGION_CHECK tmrd_obs_unplaced_const 2
+REGION_CHECK tmrd_diag_foreign_cells 0
+REGION_CHECK tmr_cross_domain_nets 0
+REGION_CHECK tmr_cross_domain_pips 0
+REGION_CHECK tmr_voter_input_xdomain_nets 11550
+REGION_CHECK tmr_voter_input_xdomain_pips 676835
+REGION_CHECK tmr_domain_escape_pips 0
+REGION_CHECK tmr_domain_escape_nets 0
+REGION_CHECK tmr_vot_escape_pips 0
+REGION_CHECK tmr_vot_escape_nets 0
+REGION_CHECK tmrd_diag_escape_pips 0
+REGION_CHECK tmrd_diag_escape_nets 0
+REGION_CHECK foreign_pips_in_dut_columns 0
+REGION_CHECK iface_pips_in_dut_columns 520903
+REGION_CHECK dut_pips_outside_grid 363
+REGION_CHECK dut_pips_outside_grid_by_clkregion X0Y0+X0Y1+X0Y5+X1Y6:363
+REGION_CHECK foreign_pips_unique 0
+REGION_CHECK foreign_nets 0
+REGION_CHECK iface_pips_unique 5866
+REGION_CHECK iface_nets 111
+REGION_CHECK iface_pips_clock 1746

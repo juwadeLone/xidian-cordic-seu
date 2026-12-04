@@ -1,0 +1,201 @@
+idx	shot	sem_n	plane	subclass	stage	map_bnd	label	u_reason	f_gt32	max_abs_lsb	n_out	diff_golden	diff_stamps	flags	flag_bnd	dis_cycles	obs_cycles	consistent	exact	repair_clean	pre_ok	post_ok	shot_s	udp_fallback_words	out_sha256
+1	tc2a_00001	C005056B4B	tmr_a	tmr_a.routing.voter	5	6	N				29008	0	0	0000	-	0	29008			True	True	True	0.1446	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+2	tc2a_00002	C004445473	tmr_b	tmr_b.routing.stage_xy	9	10	N				29008	0	0	0000	-	0	29008			True	True	True	0.1443	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+3	tc2a_00003	C0044232EA	tmr_b	tmr_b.routing.stage_xy	0	1	N				29008	0	0	0000	-	0	29008			True	True	True	0.1443	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+4	tc2a_00004	C00444AAC5	tmr_b	tmr_b.routing.stage_z	2	3	N				29008	0	0	0000	-	0	29008			True	True	True	0.1447	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+5	tc2a_00005	C001E19115	tmr_c	tmr_c.routing.voter	10	11	T				29008	0	0	0800	11	14924	29008	1	1	True	True	True	0.1315	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+6	tc2a_00006	C00515F9F5	tmr_a	tmr_a.routing.voter	3	4	T				29008	0	0	0010	4	14412	29008	1	1	True	True	True	0.1451	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+7	tc2a_00007	C005188BAA	tmr_a	tmr_a.clb_ff_mux.mixed	1+F	0,2	N				29008	0	0	0000	-	0	29008			True	True	True	0.1446	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+8	tc2a_00008	C001E2EB6C	tmr_c	tmr_c.routing.voter	6	7	N				29008	0	0	0000	-	0	29008			True	True	True	0.1317	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+9	tc2a_00009	C0043F71C7	tmr_a	tmr_a.routing.stage_xy	9	10	T				29008	0	0	0400	10	14516	29008	1	1	True	True	True	0.1441	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+10	tc2a_00010	C0044627CC	tmr_c	tmr_c.routing.stage_xy	8	9	N				29008	0	0	0000	-	0	29008			True	True	True	0.1447	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+11	tc2a_00011	C0050E8C8F	tmr_a	tmr_a.routing.voter	9	10	N				29008	0	0	0000	-	0	29008			True	True	True	0.1458	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+12	tc2a_00012	C00432BBF5	tmr_b	tmr_b.routing.round	12	13	N				29008	0	0	0000	-	0	29008			True	True	True	0.1442	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+13	tc2a_00013	C004FE6BCC	tmr_a	tmr_a.routing.voter	8	9	T				29008	0	0	0200	9	9757	29008	1	1	True	True	True	0.1449	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+14	tc2a_00014	C001E88C36	tmr_c	tmr_c.lut_init.voter	6	7	N				29008	0	0	0000	-	0	29008			True	True	True	0.1312	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+15	tc2a_00015	C004430B0E	tmr_b	tmr_b.lut_init.stage_z	3	4	N				29008	0	0	0000	-	0	29008			True	True	True	0.1452	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+16	tc2a_00016	C0043BB952	tmr_b	tmr_b.routing.voter	9	10	T				29008	0	0	0400	10	3024	29008	1	1	True	True	True	0.1446	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+17	tc2a_00017	C004459922	tmr_b	tmr_b.lut_init.stage_z	2	3	T				29008	0	0	0008	3	6052	29008	1	1	True	True	True	0.1447	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+18	tc2a_00018	C00501CC8E	tmr_a	tmr_a.lut_init.round	12	13	N				29008	0	0	0000	-	0	29008			True	True	True	0.1441	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+19	tc2a_00019	C00443D5BE	tmr_b	tmr_b.routing.stage_xy	9	10	N				29008	0	0	0000	-	0	29008			True	True	True	0.1444	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+20	tc2a_00020	C004391C2E	tmr_b	tmr_b.routing.stage_z	5	6	N				29008	0	0	0000	-	0	29008			True	True	True	0.1449	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+21	tc2a_00021	C0043AD3E6	tmr_a	tmr_a.routing.stage_xy	4	5	N				29008	0	0	0000	-	0	29008			True	True	True	0.1445	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+22	tc2a_00022	C004357B7E	tmr_b	tmr_b.lut_init.stage_z	6	7	N				29008	0	0	0000	-	0	29008			True	True	True	0.1447	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+23	tc2a_00023	C005118AE0	tmr_a	tmr_a.lut_init.voter	4	5	N				29008	0	0	0000	-	0	29008			True	True	True	0.1446	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+24	tc2a_00024	C0043A4B37	tmr_b	tmr_b.lut_init.stage_xy	6	7	N				29008	0	0	0000	-	0	29008			True	True	True	0.1447	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+25	tc2a_00025	C005163A42	tmr_a	tmr_a.lut_init.stage_xy	3	4	N				29008	0	0	0000	-	0	29008			True	True	True	0.1443	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+26	tc2a_00026	C001EA4B9C	tmr_c	tmr_c.routing.voter	5	6	N				29008	0	0	0000	-	0	29008			True	True	True	0.1316	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+27	tc2a_00027	C00448595C	tmr_c	tmr_c.routing.stage_xy	6	7	N				29008	0	0	0000	-	0	29008			True	True	True	0.1448	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+28	tc2a_00028	C005185B7F	tmr_a	tmr_a.lut_init.stage_z	2	3	N				29008	0	0	0000	-	0	29008			True	True	True	0.1459	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+29	tc2a_00029	C0044A1B48	tmr_b	tmr_b.lut_init.stage_xy	2	3	N				29008	0	0	0000	-	0	29008			True	True	True	0.1442	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+30	tc2a_00030	C0044844D3	tmr_a	tmr_a.routing.stage_xy	3	4	N				29008	0	0	0000	-	0	29008			True	True	True	0.1443	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+31	tc2a_00031	C004451B84	tmr_b	tmr_b.routing.voter	4	5	T				29008	0	0	0020	5	8504	29008	1	1	True	True	True	0.1444	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+32	tc2a_00032	C0044A194C	tmr_b	tmr_b.lut_init.stage_xy	1	2	N				29008	0	0	0000	-	0	29008			True	True	True	0.1456	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+33	tc2a_00033	C005129BBE	tmr_b	tmr_b.routing.stage_xy	8	9	N				29008	0	0	0000	-	0	29008			True	True	True	0.1484	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+34	tc2a_00034	C001EB713D	tmr_c	tmr_c.routing.stage_z	7	8	N				29008	0	0	0000	-	0	29008			True	True	True	0.1312	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+35	tc2a_00035	C0043B20BE	tmr_b	tmr_b.routing.stage_xy	9	10	N				29008	0	0	0000	-	0	29008			True	True	True	0.1453	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+36	tc2a_00036	C004332C66	tmr_b	tmr_b.lut_init.round	12	13	N				29008	0	0	0000	-	0	29008			True	True	True	0.1445	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+37	tc2a_00037	C0043F6939	tmr_c	tmr_c.routing.stage_xy	8	9	N				29008	0	0	0000	-	0	29008			True	True	True	0.146	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+38	tc2a_00038	C0043A5B07	tmr_b	tmr_b.lut_init.stage_xy	6	7	N				29008	0	0	0000	-	0	29008			True	True	True	0.145	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+39	tc2a_00039	C00512E98E	tmr_a	tmr_a.routing.stage_xy	1	2	N				29008	0	0	0000	-	0	29008			True	True	True	0.1447	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+40	tc2a_00040	C0050ABA74	tmr_a	tmr_a.routing.voter	7	8	N				29008	0	0	0000	-	0	29008			True	True	True	0.1454	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+41	tc2a_00041	C0042FA50F	tmr_b	tmr_b.routing.stage_xy	10	11	N				29008	0	0	0000	-	0	29008			True	True	True	0.1445	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+42	tc2a_00042	C0043CF8C4	tmr_a	tmr_a.routing.stage_xy	3	4	T				29008	0	0	0010	4	19404	29008	1	1	True	True	True	0.1447	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+43	tc2a_00043	C00449B8EE	tmr_b	tmr_b.lut_init.stage_xy	1	2	N				29008	0	0	0000	-	0	29008			True	True	True	0.1446	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+44	tc2a_00044	C0050ADA84	tmr_a	tmr_a.lut_init.stage_xy	7	8	T				29008	0	0	0100	8	3720	29008	1	1	True	True	True	0.1444	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+45	tc2a_00045	C001EF2916	tmr_c	tmr_c.routing.voter	3	4	N				29008	0	0	0000	-	0	29008			True	True	True	0.133	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+46	tc2a_00046	C00448F346	tmr_b	tmr_b.routing.fold	F	0	N				29008	0	0	0000	-	0	29008			True	True	True	0.1452	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+47	tc2a_00047	C001E8DB7C	tmr_c	tmr_c.clb_ff_mux.stage_z	6	7	N				29008	0	0	0000	-	0	29008			True	True	True	0.1322	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+48	tc2a_00048	C00514F93F	tmr_a	tmr_a.routing.stage_xy	1	2	N				29008	0	0	0000	-	0	29008			True	True	True	0.1457	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+49	tc2a_00049	C001E30AA4	tmr_b	tmr_b.routing.stage_xy	6	7	N				29008	0	0	0000	-	0	29008			True	True	True	0.1321	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+50	tc2a_00050	C00501DB86	tmr_a	tmr_a.lut_init.stage_xy	6	7	N				29008	0	0	0000	-	0	29008			True	True	True	0.1466	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+51	tc2a_00051	C0050CBB97	tmr_a	tmr_a.routing.voter	9	10	N				29008	0	0	0000	-	0	29008			True	True	True	0.1445	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+52	tc2a_00052	C0051399E9	tmr_a	tmr_a.routing.voter	1	2	N				29008	0	0	0000	-	0	29008			True	True	True	0.1472	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+53	tc2a_00053	C004331C6A	tmr_b	tmr_b.routing.round	12	13	N				29008	0	0	0000	-	0	29008			True	True	True	0.1511	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+54	tc2a_00054	C004419A35	tmr_a	tmr_a.routing.stage_xy	3	4	N				29008	0	0	0000	-	0	29008			True	True	True	0.1446	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+55	tc2a_00055	C00448CBA9	tmr_c	tmr_c.routing.stage_xy	2	3	N				29008	0	0	0000	-	0	29008			True	True	True	0.1442	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+56	tc2a_00056	C001D9AA85	tmr_a	tmr_a.routing.stage_z	2	3	N				29008	0	0	0000	-	0	29008			True	True	True	0.1314	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+57	tc2a_00057	C004446883	tmr_a	tmr_a.routing.stage_xy	0	1	N				29008	0	0	0000	-	0	29008			True	True	True	0.1449	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+58	tc2a_00058	C001E9EB94	tmr_b	tmr_b.routing.stage_z	2	3	N				29008	0	0	0000	-	0	29008			True	True	True	0.1364	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+59	tc2a_00059	C001E5D0CE	tmr_c	tmr_c.routing.voter	10	11	N				29008	0	0	0000	-	0	29008			True	True	True	0.1321	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+60	tc2a_00060	C0043A6B41	tmr_b	tmr_b.lut_init.stage_xy	6	7	N				29008	0	0	0000	-	0	29008			True	True	True	0.1442	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+61	tc2a_00061	C001ED2331	tmr_c	tmr_c.lut_init.stage_z	9	10	N				29008	0	0	0000	-	0	29008			True	True	True	0.1309	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+62	tc2a_00062	C00445CA9A	tmr_b	tmr_b.routing.stage_xy	8	9	N				29008	0	0	0000	-	0	29008			True	True	True	0.1442	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+63	tc2a_00063	C0050B4C82	tmr_a	tmr_a.lut_init.voter	10	11	N				29008	0	0	0000	-	0	29008			True	True	True	0.1445	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+64	tc2a_00064	C0051AEAB3	tmr_a	tmr_a.lut_init.voter	3	4	T				29008	0	0	0010	4	5908	29008	1	1	True	True	True	0.144	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+65	tc2a_00065	C00442FA6A	tmr_b	tmr_b.lut_init.voter	3	4	N				29008	0	0	0000	-	0	29008			True	True	True	0.1442	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+66	tc2a_00066	C001DD5BFF	tmr_c	tmr_c.lut_init.stage_z	7	8	N				29008	0	0	0000	-	0	29008			True	True	True	0.1311	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+67	tc2a_00067	C004FEEB1A	tmr_a	tmr_a.routing.stage_xy	5	6	N				29008	0	0	0000	-	0	29008			True	True	True	0.1442	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+68	tc2a_00068	C0044852B9	tmr_c	tmr_c.routing.fold	F	0	N				29008	0	0	0000	-	0	29008			True	True	True	0.1478	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+69	tc2a_00069	C001ED56D1	tmr_c	tmr_c.carry4.stage_xy	0	1	N				29008	0	0	0000	-	0	29008			True	True	True	0.1316	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+70	tc2a_00070	C0043A8761	tmr_b	tmr_b.routing.stage_z	9	10	N				29008	0	0	0000	-	0	29008			True	True	True	0.1442	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+71	tc2a_00071	C00447BBE2	tmr_b	tmr_b.clb_ff_mux.stage_xy	3	4	T				29008	0	0	0010	4	8992	29008	1	1	True	True	True	0.1449	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+72	tc2a_00072	C001F1A98E	tmr_c	tmr_c.lut_init.stage_z	0	1	N				29008	0	0	0000	-	0	29008			True	True	True	0.131	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+73	tc2a_00073	C00436597E	tmr_b	tmr_b.routing.stage_xy	5	6	N				29008	0	0	0000	-	0	29008			True	True	True	0.1444	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+74	tc2a_00074	C004FBAC9A	tmr_a	tmr_a.lut_init.voter	12	13	N				29008	0	0	0000	-	0	29008			True	True	True	0.1445	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+75	tc2a_00075	C00501EC52	tmr_a	tmr_a.lut_init.round	12	13	N				29008	0	0	0000	-	0	29008			True	True	True	0.1443	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+76	tc2a_00076	C001E3395F	tmr_c	tmr_c.routing.stage_xy	4	5	T				29008	0	0	0020	5	22968	29008	1	1	True	True	True	0.1345	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+77	tc2a_00077	C00441AC0B	tmr_c	tmr_c.routing.stage_z	3	4	N				29008	0	0	0000	-	0	29008			True	True	True	0.1491	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+78	tc2a_00078	C001EB49CE	tmr_c	tmr_c.lut_init.stage_xy	9	10	N				29008	0	0	0000	-	0	29008			True	True	True	0.1315	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+79	tc2a_00079	C005074B2A	tmr_a	tmr_a.routing.stage_z	8	9	N				29008	0	0	0000	-	0	29008			True	True	True	0.1443	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+80	tc2a_00080	C001EEB79B	tmr_b	tmr_b.routing.stage_xy	3	4	N				29008	0	0	0000	-	0	29008			True	True	True	0.1315	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+81	tc2a_00081	C001EE48CD	tmr_a	tmr_a.routing.stage_xy	2	3	N				29008	0	0	0000	-	0	29008			True	True	True	0.1319	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+82	tc2a_00082	C001ED2122	tmr_c	tmr_c.lut_init.stage_xy	8	9	N				29008	0	0	0000	-	0	29008			True	True	True	0.1316	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+83	tc2a_00083	C0044823BE	tmr_b	tmr_b.routing.stage_z	0	1	N				29008	0	0	0000	-	0	29008			True	True	True	0.1443	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+84	tc2a_00084	C00443D939	tmr_b	tmr_b.routing.stage_z	4	5	N				29008	0	0	0000	-	0	29008			True	True	True	0.1448	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+85	tc2a_00085	C0051869A8	tmr_a	tmr_a.lut_init.stage_xy	1	2	N				29008	0	0	0000	-	0	29008			True	True	True	0.1453	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+86	tc2a_00086	C0043DC99B	tmr_b	tmr_b.routing.voter	7	8	N				29008	0	0	0000	-	0	29008			True	True	True	0.1449	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+87	tc2a_00087	C00513F9DF	tmr_a	tmr_a.lut_init.voter	5	6	N				29008	0	0	0000	-	0	29008			True	True	True	0.1458	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+88	tc2a_00088	C0043799CA	tmr_a	tmr_a.routing.stage_z	7	8	N				29008	0	0	0000	-	0	29008			True	True	True	0.1441	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+89	tc2a_00089	C005022B31	tmr_a	tmr_a.lut_init.voter	7	8	N				29008	0	0	0000	-	0	29008			True	True	True	0.1442	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+90	tc2a_00090	C005131B3E	tmr_c	tmr_c.routing.stage_z	9	10	N				29008	0	0	0000	-	0	29008			True	True	True	0.1469	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+91	tc2a_00091	C0043D8A6E	tmr_b	tmr_b.routing.stage_xy	5	6	N				29008	0	0	0000	-	0	29008			True	True	True	0.1442	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+92	tc2a_00092	C0044127AD	tmr_b	tmr_b.lut_init.stage_xy	9	10	N				29008	0	0	0000	-	0	29008			True	True	True	0.1445	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+93	tc2a_00093	C001EA6AE5	tmr_a	tmr_a.routing.stage_z	4	5	N				29008	0	0	0000	-	0	29008			True	True	True	0.1318	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+94	tc2a_00094	C001EF68DC	tmr_c	tmr_c.lut_init.stage_xy	3	4	N				29008	0	0	0000	-	0	29008			True	True	True	0.1313	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+95	tc2a_00095	C0043C090A	tmr_c	tmr_c.routing.stage_xy	6	7	N				29008	0	0	0000	-	0	29008			True	True	True	0.1449	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+96	tc2a_00096	C00444973F	tmr_b	tmr_b.routing.voter	10	11	N				29008	0	0	0000	-	0	29008			True	True	True	0.1441	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+97	tc2a_00097	C00518C98F	tmr_a	tmr_a.lut_init.voter	4	5	N				29008	0	0	0000	-	0	29008			True	True	True	0.1446	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+98	tc2a_00098	C00447F7E5	tmr_b	tmr_b.lut_init.stage_xy	0	1	N				29008	0	0	0000	-	0	29008			True	True	True	0.1443	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+99	tc2a_00099	C005191AC6	tmr_a	tmr_a.routing.stage_xy	0	1	N				29008	0	0	0000	-	0	29008			True	True	True	0.1445	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+100	tc2a_00100	C001F139FB	tmr_a	tmr_a.routing.stage_z	0	1	N				29008	0	0	0000	-	0	29008			True	True	True	0.1317	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+101	tc2a_00101	C0043DD911	tmr_b	tmr_b.routing.voter	7	8	T				29008	0	0	0100	8	6968	29008	1	1	True	True	True	0.1449	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+102	tc2a_00102	C001EAFC28	tmr_c	tmr_c.lut_init.voter	3	4	N				29008	0	0	0000	-	0	29008			True	True	True	0.1317	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+103	tc2a_00103	C001ECAC05	tmr_a	tmr_a.routing.stage_z	2	3	N				29008	0	0	0000	-	0	29008			True	True	True	0.1314	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+104	tc2a_00104	C00503EC3D	tmr_a	tmr_a.routing.round	12	13	N				29008	0	0	0000	-	0	29008			True	True	True	0.1449	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+105	tc2a_00105	C00446AB5D	tmr_b	tmr_b.routing.voter	4	5	T				29008	0	0	0020	5	17032	29008	1	1	True	True	True	0.1444	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+106	tc2a_00106	C00511AB44	tmr_a	tmr_a.lut_init.voter	9	10	N				29008	0	0	0000	-	0	29008			True	True	True	0.1439	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+107	tc2a_00107	C001F1ABB0	tmr_c	tmr_c.lut_init.stage_xy	2	3	T				29008	0	0	0008	3	6052	29008	1	1	True	True	True	0.1322	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+108	tc2a_00108	C001F20950	tmr_c	tmr_c.lut_init.voter	3	4	N				29008	0	0	0000	-	0	29008			True	True	True	0.1312	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+109	tc2a_00109	C001E84BFC	tmr_c	tmr_c.routing.voter	6	7	T				29008	0	0	0080	7	5784	29008	1	1	True	True	True	0.1305	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+110	tc2a_00110	C004430948	tmr_b	tmr_b.lut_init.voter	8	9	N				29008	0	0	0000	-	0	29008			True	True	True	0.1446	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+111	tc2a_00111	C004FBEBFD	tmr_a	tmr_a.lut_init.voter	10	11	N				29008	0	0	0000	-	0	29008			True	True	True	0.1463	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+112	tc2a_00112	C004413BBF	tmr_b	tmr_b.lut_init.voter	4	5	N				29008	0	0	0000	-	0	29008			True	True	True	0.1444	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+113	tc2a_00113	C001E2024D	tmr_c	tmr_c.carry4.stage_xy	10	11	T				29008	0	0	0800	11	14564	29008	1	1	True	True	True	0.1309	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+114	tc2a_00114	C004322C15	tmr_b	tmr_b.routing.round	12	13	T				29008	0	0	2000	13	6974	29008	1	1	True	True	True	0.1461	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+115	tc2a_00115	C0050FC9CF	tmr_a	tmr_a.lut_init.voter	8	9	N				29008	0	0	0000	-	0	29008			True	True	True	0.144	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+116	tc2a_00116	C005078A6F	tmr_b	tmr_b.routing.stage_xy	9	10	N				29008	0	0	0000	-	0	29008			True	True	True	0.1445	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+117	tc2a_00117	C001E8922F	tmr_c	tmr_c.lut_init.voter	8	9	N				29008	0	0	0000	-	0	29008			True	True	True	0.1314	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+118	tc2a_00118	C001E59061	tmr_a	tmr_a.routing.stage_z	9	10	N				29008	0	0	0000	-	0	29008			True	True	True	0.1319	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+119	tc2a_00119	C0042D093C	tmr_b	tmr_b.clb_ff_mux.voter	11	12	N				29008	0	0	0000	-	0	29008			True	True	True	0.1462	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+120	tc2a_00120	C00435EBBE	tmr_b	tmr_b.lut_init.voter	6	7	N				29008	0	0	0000	-	0	29008			True	True	True	0.1443	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+121	tc2a_00121	C0050D1C21	tmr_a	tmr_a.lut_init.stage_xy	8	9	N				29008	0	0	0000	-	0	29008			True	True	True	0.1444	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+122	tc2a_00122	C001EBD8DA	tmr_c	tmr_c.routing.voter	3	4	T				29008	0	0	0010	4	4504	29008	1	1	True	True	True	0.1332	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+123	tc2a_00123	C0050D1ADA	tmr_a	tmr_a.lut_init.voter	9	10	T				29008	0	0	0400	10	14356	29008	1	1	True	True	True	0.1445	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+124	tc2a_00124	C005142A31	tmr_a	tmr_a.lut_init.stage_xy	1	2	N				29008	0	0	0000	-	0	29008			True	True	True	0.1446	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+125	tc2a_00125	C001EE697F	tmr_c	tmr_c.routing.voter	3	4	N				29008	0	0	0000	-	0	29008			True	True	True	0.1309	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+126	tc2a_00126	C001EE998A	tmr_c	tmr_c.routing.voter	3	4	N				29008	0	0	0000	-	0	29008			True	True	True	0.1333	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+127	tc2a_00127	C001D8E1EA	tmr_c	tmr_c.lut_init.round	12	13	N				29008	0	0	0000	-	0	29008			True	True	True	0.1319	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+128	tc2a_00128	C0050A4C7B	tmr_c	tmr_c.routing.fold	F	0	N				29008	0	0	0000	-	0	29008			True	True	True	0.1453	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+129	tc2a_00129	C001E3AA82	tmr_c	tmr_c.routing.voter	5	6	N				29008	0	0	0000	-	0	29008			True	True	True	0.1334	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+130	tc2a_00130	C00430C93A	tmr_c	tmr_c.routing.stage_xy	10	11	N				29008	0	0	0000	-	0	29008			True	True	True	0.145	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+131	tc2a_00131	C005118C63	tmr_a	tmr_a.lut_init.stage_z	4	5	N				29008	0	0	0000	-	0	29008			True	True	True	0.1445	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+132	tc2a_00132	C0044A2ADE	tmr_b	tmr_b.lut_init.stage_xy	2	3	N				29008	0	0	0000	-	0	29008			True	True	True	0.145	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+133	tc2a_00133	C001EC08A4	tmr_c	tmr_c.routing.voter	1	2	N				29008	0	0	0000	-	0	29008			True	True	True	0.1315	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+134	tc2a_00134	C001F14B27	tmr_c	tmr_c.routing.voter	2	3	N				29008	0	0	0000	-	0	29008			True	True	True	0.1312	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+135	tc2a_00135	C0044A0742	tmr_b	tmr_b.lut_init.voter	0	1	N				29008	0	0	0000	-	0	29008			True	True	True	0.1443	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+136	tc2a_00136	C001E977D5	tmr_a	tmr_a.routing.stage_xy	5	6	T				29008	0	0	0040	6	16092	29008	1	1	True	True	True	0.1311	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+137	tc2a_00137	C00438B80D	tmr_b	tmr_b.routing.stage_xy	7	8	N				29008	0	0	0000	-	0	29008			True	True	True	0.1448	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+138	tc2a_00138	C0050E2C0E	tmr_a	tmr_a.routing.voter	8	9	T				29008	0	0	0200	9	5961	29008	1	1	True	True	True	0.145	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+139	tc2a_00139	C005187B6B	tmr_a	tmr_a.lut_init.stage_z	2	3	N				29008	0	0	0000	-	0	29008			True	True	True	0.1449	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+140	tc2a_00140	C0044227C1	tmr_a	tmr_a.routing.stage_xy	8	9	N				29008	0	0	0000	-	0	29008			True	True	True	0.1448	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+141	tc2a_00141	C004F96C2D	tmr_a	tmr_a.lut_init.voter	11	12	T				29008	0	0	1000	12	12428	29008	1	1	True	True	True	0.1452	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+142	tc2a_00142	C001E7CB4B	tmr_c	tmr_c.routing.voter	5	6	T				29008	0	0	0040	6	1106	29008	1	1	True	True	True	0.131	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+143	tc2a_00143	C00436906D	tmr_c	tmr_c.routing.stage_xy	6	7	N				29008	0	0	0000	-	0	29008			True	True	True	0.1445	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+144	tc2a_00144	C0044247D3	tmr_c	tmr_c.routing.stage_xy	8	9	N				29008	0	0	0000	-	0	29008			True	True	True	0.1445	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+145	tc2a_00145	C005094AB2	tmr_a	tmr_a.routing.stage_xy	7	8	T				29008	0	0	0100	8	5804	29008	1	1	True	True	True	0.1442	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+146	tc2a_00146	C001E819EC	tmr_c	tmr_c.routing.stage_xy	8	9	N				29008	0	0	0000	-	0	29008			True	True	True	0.1312	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+147	tc2a_00147	C001E23B78	tmr_c	tmr_c.lut_init.stage_xy	6	7	N				29008	0	0	0000	-	0	29008			True	True	True	0.1313	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+148	tc2a_00148	C004F9CC61	tmr_a	tmr_a.lut_init.voter	11	12	N				29008	0	0	0000	-	0	29008			True	True	True	0.1445	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+149	tc2a_00149	C0051739A3	tmr_a	tmr_a.routing.voter	1	2	N				29008	0	0	0000	-	0	29008			True	True	True	0.1482	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+150	tc2a_00150	C00443B736	tmr_a	tmr_a.routing.stage_xy	4	5	N				29008	0	0	0000	-	0	29008			True	True	True	0.1444	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+151	tc2a_00151	C004460BA6	tmr_b	tmr_b.routing.stage_xy	7	8	T				29008	0	0	0100	8	7482	29008	1	1	True	True	True	0.1464	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+152	tc2a_00152	C001EEBB59	tmr_c	tmr_c.routing.stage_xy	1	2	N				29008	0	0	0000	-	0	29008			True	True	True	0.1309	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+153	tc2a_00153	C0043E891D	tmr_b	tmr_b.lut_init.stage_xy	7	8	N				29008	0	0	0000	-	0	29008			True	True	True	0.145	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+154	tc2a_00154	C004FFAA62	tmr_a	tmr_a.lut_init.voter	6	7	N				29008	0	0	0000	-	0	29008			True	True	True	0.1446	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+155	tc2a_00155	C00445995A	tmr_b	tmr_b.lut_init.stage_z	2	3	N				29008	0	0	0000	-	0	29008			True	True	True	0.1452	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+156	tc2a_00156	C00514BACC	tmr_c	tmr_c.routing.stage_flags	2	3	N				29008	0	0	0000	-	0	29008			True	True	True	0.144	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+157	tc2a_00157	C0050D7C45	tmr_a	tmr_a.lut_init.stage_xy	9	10	N				29008	0	0	0000	-	0	29008			True	True	True	0.1446	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+158	tc2a_00158	C0050FBC45	tmr_a	tmr_a.lut_init.stage_z	9	10	N				29008	0	0	0000	-	0	29008			True	True	True	0.1442	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+159	tc2a_00159	C004437817	tmr_b	tmr_b.lut_init.voter	9	10	N				29008	0	0	0000	-	0	29008			True	True	True	0.1445	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+160	tc2a_00160	C0043BE9A3	tmr_b	tmr_b.routing.stage_xy	6	7	N				29008	0	0	0000	-	0	29008			True	True	True	0.144	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+161	tc2a_00161	C005116973	tmr_c	tmr_c.routing.stage_xy	2	3	N				29008	0	0	0000	-	0	29008			True	True	True	0.1445	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+162	tc2a_00162	C004FADC36	tmr_a	tmr_a.routing.voter	11	12	N				29008	0	0	0000	-	0	29008			True	True	True	0.1442	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+163	tc2a_00163	C005035B84	tmr_a	tmr_a.routing.voter	8	9	T				29008	0	0	0200	9	7164	29008	1	1	True	True	True	0.1446	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+164	tc2a_00164	C004FA3C8E	tmr_c	tmr_c.routing.stage_xy	5	6	N				29008	0	0	0000	-	0	29008			True	True	True	0.1446	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+165	tc2a_00165	C001EF47B5	tmr_c	tmr_c.lut_init.voter	1	2	N				29008	0	0	0000	-	0	29008			True	True	True	0.131	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+166	tc2a_00166	C001F1AC89	tmr_c	tmr_c.lut_init.voter	2	3	N				29008	0	0	0000	-	0	29008			True	True	True	0.131	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+167	tc2a_00167	C0042E391E	tmr_b	tmr_b.routing.voter	11	12	N				29008	0	0	0000	-	0	29008			True	True	True	0.1445	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+168	tc2a_00168	C004F9CC1A	tmr_a	tmr_a.lut_init.voter	11	12	N				29008	0	0	0000	-	0	29008			True	True	True	0.1455	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+169	tc2a_00169	C001E0CB75	tmr_c	tmr_c.routing.stage_xy	5	6	N				29008	0	0	0000	-	0	29008			True	True	True	0.1323	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+170	tc2a_00170	C001E90C13	tmr_c	tmr_c.lut_init.stage_z	6	7	N				29008	0	0	0000	-	0	29008			True	True	True	0.1315	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+171	tc2a_00171	C0050DFA06	tmr_a	tmr_a.routing.voter	5	6	N				29008	0	0	0000	-	0	29008			True	True	True	0.1447	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+172	tc2a_00172	C0044388BC	tmr_b	tmr_b.clb_ff_mux.voter	1	2	N				29008	0	0	0000	-	0	29008			True	True	True	0.1441	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+173	tc2a_00173	C001ED0829	tmr_c	tmr_c.lut_init.voter	1	2	N				29008	0	0	0000	-	0	29008			True	True	True	0.131	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+174	tc2a_00174	C00505EB7E	tmr_a	tmr_a.routing.voter	10	11	T				29008	0	0	0800	11	8496	29008	1	1	True	True	True	0.1461	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+175	tc2a_00175	C001DDAB61	tmr_c	tmr_c.lut_init.voter	7	8	N				29008	0	0	0000	-	0	29008			True	True	True	0.1307	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+176	tc2a_00176	C00445EBEA	tmr_c	tmr_c.routing.fold	F	0	N				29008	0	0	0000	-	0	29008			True	True	True	0.1452	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+177	tc2a_00177	C005198BBA	tmr_a	tmr_a.routing.stage_z	1	2	N				29008	0	0	0000	-	0	29008			True	True	True	0.1449	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+178	tc2a_00178	C001E29B55	tmr_c	tmr_c.routing.stage_flags	2	3	T				29008	0	0	0008	3	5473	29008	1	1	True	True	True	0.1316	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+179	tc2a_00179	C001F2093D	tmr_c	tmr_c.lut_init.voter	3	4	N				29008	0	0	0000	-	0	29008			True	True	True	0.1313	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+180	tc2a_00180	C00445FB6A	tmr_c	tmr_c.routing.stage_xy	1	2	N				29008	0	0	0000	-	0	29008			True	True	True	0.1445	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+181	tc2a_00181	C004457800	tmr_b	tmr_b.clb_ff_mux.stage_z	10	11	N				29008	0	0	0000	-	0	29008			True	True	True	0.1446	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+182	tc2a_00182	C0044A0768	tmr_b	tmr_b.lut_init.stage_xy	0	1	N				29008	0	0	0000	-	0	29008			True	True	True	0.1445	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+183	tc2a_00183	C001EA682E	tmr_c	tmr_c.routing.stage_xy	3	4	N				29008	0	0	0000	-	0	29008			True	True	True	0.1312	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+184	tc2a_00184	C001E10A6B	tmr_c	tmr_c.routing.voter	5	6	N				29008	0	0	0000	-	0	29008			True	True	True	0.1319	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+185	tc2a_00185	C0043FB8A7	tmr_a	tmr_a.routing.stage_xy	6	7	N				29008	0	0	0000	-	0	29008			True	True	True	0.145	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+186	tc2a_00186	C00435CC40	tmr_b	tmr_b.lut_init.voter	6	7	N				29008	0	0	0000	-	0	29008			True	True	True	0.1449	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+187	tc2a_00187	C005064B5B	tmr_a	tmr_a.lut_init.stage_z	8	9	N				29008	0	0	0000	-	0	29008			True	True	True	0.1451	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+188	tc2a_00188	C00449CC40	tmr_b	tmr_b.lut_init.voter	3	4	T				29008	0	0	0010	4	20464	29008	1	1	True	True	True	0.1452	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+189	tc2a_00189	C004479A64	tmr_b	tmr_b.lut_init.stage_xy	2	3	N				29008	0	0	0000	-	0	29008			True	True	True	0.1444	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+190	tc2a_00190	C005047C11	tmr_a	tmr_a.lut_init.round	12	13	N				29008	0	0	0000	-	0	29008			True	True	True	0.1446	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+191	tc2a_00191	C004430B9B	tmr_b	tmr_b.lut_init.stage_z	3	4	N				29008	0	0	0000	-	0	29008			True	True	True	0.1494	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+192	tc2a_00192	C005184A31	tmr_a	tmr_a.lut_init.stage_xy	1	2	N				29008	0	0	0000	-	0	29008			True	True	True	0.1445	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+193	tc2a_00193	C001DE3226	tmr_a	tmr_a.routing.stage_xy	8	9	N				29008	0	0	0000	-	0	29008			True	True	True	0.1316	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+194	tc2a_00194	C001EDB987	tmr_c	tmr_c.clb_ff_mux.stage_xy	3	4	N				29008	0	0	0000	-	0	29008			True	True	True	0.1308	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+195	tc2a_00195	C005180BD7	tmr_a	tmr_a.routing.voter	1	2	N				29008	0	0	0000	-	0	29008			True	True	True	0.1488	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+196	tc2a_00196	C004350B99	tmr_c	tmr_c.routing.stage_z	5	6	N				29008	0	0	0000	-	0	29008			True	True	True	0.1474	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+197	tc2a_00197	C005163C31	tmr_a	tmr_a.lut_init.stage_z	3	4	N				29008	0	0	0000	-	0	29008			True	True	True	0.1445	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+198	tc2a_00198	C001E88BD4	tmr_c	tmr_c.lut_init.voter	6	7	N				29008	0	0	0000	-	0	29008			True	True	True	0.1318	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+199	tc2a_00199	C00514CC0D	tmr_a	tmr_a.routing.stage_z	2	3	N				29008	0	0	0000	-	0	29008			True	True	True	0.1444	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+200	tc2a_00200	C00446EB6D	tmr_b	tmr_b.routing.voter	3	4	N				29008	0	0	0000	-	0	29008			True	True	True	0.1444	0	161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773

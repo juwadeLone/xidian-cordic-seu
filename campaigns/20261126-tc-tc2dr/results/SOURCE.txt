@@ -1,0 +1,5 @@
+source_repo /home/xdu/l/cordic_seu_tmr12_src
+build_source_head 2d90094bcb48341920530dbd69e09177e6e81377
+current_source_head be9148dec911322534273cb3419d8fdfe5a4a363
+source_branch tmr12-v0
+results_repo_head 6dc96f0300ee4d4b483597c8aa6ad1a86b94e682

@@ -1,0 +1,8 @@
+TC2D_ROUTED_CMP input /home/xdu/l/cordic_seu_work/20261126-tc-tc2r/build/cseu_tc2_top_routed.dcp sha256 f2057b3814b63500b9a6e5c5e6d144794cb7d71d6402126468f682a326464414
+TC2D_ROUTED_CMP input /home/xdu/l/cordic_seu_work/20261126-tc-tc2dr/build/cseu_tc2d_top_routed.dcp sha256 6c50c0ee5a6723a95f657d10051a0a3a092d3bb40db915faf35594c48558b3eb
+TC2D_ROUTED_CMP tc2_cells 6392 tc2_live_registers 1935
+TC2D_ROUTED_CMP d2_cells 6392 d2_u_obs_cells 581
+TC2D_ROUTED_CMP const_cells_under_u_dut tc2_gnd=61 tc2_vcc=10 tc2d_gnd=62 tc2d_vcc=11
+TC2D_ROUTED_CMP cells_ok 6392 missing 0 extra 0 mismatch 0
+TC2D_ROUTED_CMP u_obs_input_drivers live=1974 distinct_live_regs=1974 const=462 unconnected=0 bad=0 ctrl_pins_skipped=3
+TC2D_ROUTED_CMP only_tc2 0 only_tc2d 0 init_diff 0 obs_taps 1974 obs_other 0 done ok

@@ -1,0 +1,7 @@
+kind	seq	result	launched_all	outputs_all	errors_all	launched_win	outputs_win	errors_win	notready_win	pending_end	roving_win	pos_seen	pos_moves_win	end_to_end	mask_cyc	alarm_cyc	nact_other	coll_cyc	mis_cyc
+unp	1	ok	30200	30186	0	28000	28000	0	0	14	-	-	-	-	-	-	-	-	-
+unp	2	ok	30200	30186	0	28000	28000	0	0	14	-	-	-	-	-	-	-	-	-
+tc2	1	ok	30200	30187	0	28000	28000	0	0	13	-	-	-	-	-	-	-	-	-
+tc2	2	ok	30200	30187	0	28000	28000	0	0	13	-	-	-	-	-	-	-	-	-
+rsr	1	ok	28330	28317	0	26266	26266	0	1734	13	28000	0fff	102	8	0	0	0	0	0
+rsr	2	ok	28330	28317	0	26266	26266	0	1734	13	28000	0fff	102	8	0	0	0	0	0

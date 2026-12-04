@@ -1,0 +1,30 @@
+input  b8066f6c962df05540ee0931a5fb9fb82c57db0faa9eeaebb759a4997e80c281  shots.jsonl.gz
+
+single upsets: 5000 shots, 6 not counted (U), 4994 valid
+  record labels, clause (ii) only: {'A': 120, 'F_alarm': 11, 'F_silent': 8, 'N': 3477, 'T': 1378, 'U': 6} -> 19 failures
+  clause (i) changes 5 shots:
+    v4p4_01053  T -> F_silent  (late, margin -24638 clocks)
+    v4p4_01510  T -> F_silent  (noaction)
+    v4p4_02823  T -> F_silent  (late, margin -24638 clocks)
+    v4p4_04001  T -> F_silent  (noaction)
+    v4p4_04077  T -> F_silent  (noaction)
+  recovery rule: {'A': 120, 'F_alarm': 11, 'F_silent': 13, 'N': 3477, 'T': 1373, 'U': 6} -> 24 failures, q = 24 / 4994 = 0.481 %
+input  17002641747959fb3298ce9508c8d1cfdb47d67284b9b58e6caea76dafd008c4  trials.jsonl.gz
+input  261aaa7180c219be893976dd8596a7f35590251215d270304852ab21a7abe239  phase_b_pairs.tsv
+input  37a972f7543ae375fd9e591131f9be69e47a6e0d5a9b5db5794f2d3bfdc74270  phase_b_pool.tsv
+
+two upsets: 800 pairs injected
+  pairing pool 4975 -> 4970 without the clause-(i) singles
+  pairs counted 797 (left out, single-upset term: v4p4b_0464, v4p4b_0504, v4p4b_0767)
+  cell      w_c         pairs  failures (alarm/silent)  rate
+  AA        0.00057498     25    0 (0/0)                0.00 %
+  AT        0.01334782     90   21 (21/0)               23.33 %
+  AN        0.03380357     65    1 (1/0)                1.54 %
+  TT-near   0.03351324    139    3 (2/1)                2.16 %
+  TT-far    0.04274887    129    2 (2/0)                1.55 %
+  TN        0.38668090    174    1 (1/0)                0.57 %
+  NN        0.48933062    175    0 (0/0)                0.00 %
+  pair failures 28 (27 alarm, 1 silent)
+  p_hat = 0.7243 %, u = 1.676 % (single term 0.959 %, pair term 0.717 %)
+
+RSR_RECOVERY_RULE OK: q = 24 / 4,994, 797 pairs, u = 1.68 %

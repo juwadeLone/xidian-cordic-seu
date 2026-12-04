@@ -1,0 +1,33 @@
+SUBCLASS census_bits_content_sha256 d4cdff338a1012ef498ec20ff5c0ee3cd25ee87beaa04a1786675d5328ce694e
+SUBCLASS seed a022f98e1edcc14e50f16847499778ba910837f74d100ff63595782967060507
+SUBCLASS population_bits 102330
+SUBCLASS strata 470
+SUBCLASS split dev 51323 H1 25526 H2 25481
+SUBCLASS subclass carry4.fold 16 dev 8 H1 4 H2 4
+SUBCLASS subclass carry4.output 64 dev 32 H1 16 H2 16
+SUBCLASS subclass carry4.xy 585 dev 314 H1 136 H2 135
+SUBCLASS subclass carry4.z 261 dev 141 H1 60 H2 60
+SUBCLASS subclass clb_ff_mux.flags 162 dev 106 H1 28 H2 28
+SUBCLASS subclass clb_ff_mux.fold 52 dev 26 H1 13 H2 13
+SUBCLASS subclass clb_ff_mux.mixed 143 dev 76 H1 34 H2 33
+SUBCLASS subclass clb_ff_mux.output 190 dev 96 H1 47 H2 47
+SUBCLASS subclass clb_ff_mux.unused 75 dev 38 H1 19 H2 18
+SUBCLASS subclass clb_ff_mux.xy 3295 dev 1660 H1 826 H2 809
+SUBCLASS subclass clb_ff_mux.z 1449 dev 732 H1 360 H2 357
+SUBCLASS subclass lut_init.flags 768 dev 384 H1 192 H2 192
+SUBCLASS subclass lut_init.fold 768 dev 385 H1 192 H2 191
+SUBCLASS subclass lut_init.mixed 64 dev 32 H1 16 H2 16
+SUBCLASS subclass lut_init.output 3904 dev 1957 H1 974 H2 973
+SUBCLASS subclass lut_init.xy_adder 28672 dev 14338 H1 7167 H2 7167
+SUBCLASS subclass lut_init.z_adder 12992 dev 6527 H1 3233 H2 3232
+SUBCLASS subclass routing.const 2918 dev 1460 H1 729 H2 729
+SUBCLASS subclass routing.ctrl_io 5441 dev 2724 H1 1359 H2 1358
+SUBCLASS subclass routing.dir 6690 dev 3349 H1 1672 H2 1669
+SUBCLASS subclass routing.flags 815 dev 420 H1 199 H2 196
+SUBCLASS subclass routing.fold 286 dev 144 H1 71 H2 71
+SUBCLASS subclass routing.output 2075 dev 1038 H1 519 H2 518
+SUBCLASS subclass routing.xy 23760 dev 11889 H1 5939 H2 5932
+SUBCLASS subclass routing.z 6789 dev 3399 H1 1697 H2 1693
+SUBCLASS subclass unknown.ecc 96 dev 48 H1 24 H2 24
+SUBCLASS lut_status addressable 4755 dead 1760 float0 27405 unread 13248
+SUBCLASS done ok

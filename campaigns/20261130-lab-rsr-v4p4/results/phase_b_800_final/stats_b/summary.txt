@@ -1,0 +1,20 @@
+pairs sha256 261aaa7180c219be893976dd8596a7f35590251215d270304852ab21a7abe239
+single shots 5000 classified 4994: N 3477 T 1378 A 120 F 19; q>0 0.003805 q>32 0.001602; pool P 4975
+pairs in table 800, judged/present 800, missing 0
+
+cell      w_c         pairs  N    T(2st) A    F_al F_si U(h) judged fail  rate%   Wilson95%        F>32  rate%
+AA        0.000574     25  0    0  (0 ) 25   0    0    0(0)     25    0    0.00   0.00 - 13.32      0    0.00
+AT        0.013370     90  0    1  (1 ) 68   21   0    0(0)     90   21   23.33  15.80 - 33.05      3    3.33
+AN        0.033736     65  0    1  (1 ) 63   1    0    0(0)     65    1    1.54   0.27 -  8.21      0    0.00
+TT-near   0.033625    140  0    137(87) 0    2    1    0(0)    140    3    2.14   0.73 -  6.11      2    1.43
+TT-far    0.043039    130  0    125(111) 3    2    0    0(0)    130    2    1.54   0.42 -  5.44      1    0.77
+TN        0.387308    175  1    173(6 ) 0    1    0    0(0)    175    1    0.57   0.10 -  3.17      1    0.57
+NN        0.488348    175  175  0  (0 ) 0    0    0    0(0)    175    0    0.00   0.00 -  2.15      0    0.00
+
+weight covered 1.000000
+natural pair of P, criterion 1 (>0 LSB):  p-hat = 0.723%  (95% boot: 0.361 - 1.337%)
+natural pair of P, criterion 2 (>32 LSB): p-hat = 0.347%  (95% boot: 0.051 - 0.911%)
+any two shots,     criterion 1 (>0 LSB):  u     = 1.477%  (95% boot: 0.983 - 2.185%); single-shot term 1-(1-q)^2 = 0.759%
+any two shots,     criterion 2 (>32 LSB):  u     = 0.666%  (95% boot: 0.266 - 1.295%); single-shot term 1-(1-q32)^2 = 0.320%
+
+step-1 reproduction (Phase A -> Phase B step 1): A->A:105; A->T:1; N->N:288; T->T:406

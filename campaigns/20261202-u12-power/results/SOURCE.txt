@@ -1,0 +1,8 @@
+repo /home/xdu/l/cordic_seu_wt/u12-power
+branch detached at task commit
+git rev-parse HEAD 5d602edb34008ad78c67e2f1ec4abb7fb2e70066
+git status --short:
+?? campaigns/20261202-u12-power/results/
+work_dir /home/xdu/l/cordic_seu_work/20261202-u12-power
+dcp /home/xdu/l/cordic_seu_work/20261202-u12-build/build/cseu_u12_top_routed.dcp
+note The only git status entry is the result directory produced by this run. No tracked source file was modified. The checkpoint was read-only; no synthesis, implementation, board operation, or flash access was performed.

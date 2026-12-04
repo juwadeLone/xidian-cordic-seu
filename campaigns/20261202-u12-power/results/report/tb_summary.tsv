@@ -1,0 +1,3 @@
+kind	seq	result	launched_all	outputs_all	errors_all	launched_win	outputs_win	errors_win	notready_win	pending_end	roving_win	pos_seen	pos_moves_win	end_to_end	mask_cyc	alarm_cyc	nact_other	coll_cyc	mis_cyc
+unp12	1	ok	30200	30187	0	28000	28000	0	0	13	-	-	-	-	-	-	-	-	-
+unp12	2	ok	30200	30187	0	28000	28000	0	0	13	-	-	-	-	-	-	-	-	-

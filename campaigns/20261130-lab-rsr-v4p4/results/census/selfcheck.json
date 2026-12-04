@@ -1,0 +1,114 @@
+{
+ "G1_dut_columns": {
+  "pips_total": 138165,
+  "pips_by_tile_type": {
+   "CLBLL_L": 11312,
+   "CLBLL_R": 20843,
+   "CLBLM_L": 10251,
+   "CLBLM_R": 4121,
+   "INT_L": 42641,
+   "INT_R": 48997
+  },
+  "skipped_ppips": {
+   "always": 69116,
+   "default": 9996,
+   "hint": 132
+  },
+  "no_feature": 0,
+  "feature_bits_outside_mask": 0,
+  "mask_files_missing": [
+   "INT_L",
+   "INT_R"
+  ],
+  "unmapped_tile": 0,
+  "with_feature": 58921,
+  "agree": 58921,
+  "disagree": 0,
+  "agree_frac": 1.0,
+  "distinct": {
+   "note": "D021 item 2: the rows above count pip rows; hierarchical constant nets list the same pip under several names. These count each pip once.",
+   "pips": 52503,
+   "with_feature": 30841,
+   "agree": 30841,
+   "disagree": 0,
+   "agree_frac": 1.0
+  },
+  "gate": 0.995,
+  "gate_rule": "agree_frac >= gate for pip rows (as WP6-A) and for distinct pips",
+  "verdict": "pass",
+  "disagree_by_switch": [],
+  "disagree_examples": []
+ },
+ "G1_region_report": {
+  "pips_total": 139308,
+  "pips_by_tile_type": {
+   "CLBLL_L": 11312,
+   "CLBLL_R": 20843,
+   "CLBLM_L": 10251,
+   "CLBLM_R": 4121,
+   "INT_L": 43104,
+   "INT_R": 49677
+  },
+  "skipped_ppips": {
+   "always": 69130,
+   "default": 9996,
+   "hint": 132
+  },
+  "no_feature": 0,
+  "feature_bits_outside_mask": 0,
+  "mask_files_missing": [
+   "INT_L",
+   "INT_R"
+  ],
+  "unmapped_tile": 0,
+  "with_feature": 60050,
+  "agree": 60050,
+  "disagree": 0,
+  "agree_frac": 1.0,
+  "distinct": {
+   "note": "D021 item 2: the rows above count pip rows; hierarchical constant nets list the same pip under several names. These count each pip once.",
+   "pips": 53646,
+   "with_feature": 31970,
+   "agree": 31970,
+   "disagree": 0,
+   "agree_frac": 1.0
+  },
+  "gate": 0.995,
+  "gate_rule": "agree_frac >= gate for pip rows (as WP6-A) and for distinct pips",
+  "verdict": "pass",
+  "disagree_by_switch": [],
+  "disagree_examples": []
+ },
+ "G2_dut_columns": {
+  "agree": 2520,
+  "agree_with_a6_pin": 2265,
+  "agree_without_a6_pin": 255,
+  "comparable": 2520,
+  "luts_total": 2774,
+  "no_a6_low_half_divergent_unjudged": 16,
+  "agree_frac": 1.0,
+  "a6_pin_audit": {
+   "vcc_tied": 0,
+   "no_driver": 255,
+   "other": 0,
+   "other_cells": []
+  },
+  "criterion": "WP6-A author ruling 2026-10-16: A6-pinned LUTs judge INIT[0..63]; no-A6 LUTs judge INIT[32..63] and must have A6 VCC-tied or undriven",
+  "gate": "100% of comparable agree on judged bits; A6 audit clean",
+  "verdict": "pass",
+  "disagree_cells": []
+ },
+ "G2p_report": {
+  "lone_5lut_agree": 20,
+  "lone_5lut_comparable": 20,
+  "pair_agree": 117,
+  "pair_comparable": 117,
+  "criterion": "report only (new, D019): INIT[0..31] = 5LUT cell, INIT[32..63] = 6LUT cell",
+  "disagree_cells": []
+ },
+ "G3_report": {
+  "consistent": 2799,
+  "criterion": "report only (new, D026): the configured function of every read LUT output does not depend on a pin with no routing into it (checks the site-pin reading and the prefix rule of the slice model)",
+  "examples": []
+ }
+}

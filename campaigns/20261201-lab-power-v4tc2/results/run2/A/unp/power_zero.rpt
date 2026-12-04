@@ -1,0 +1,169 @@
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version     : Vivado v.2018.3 (lin64) Build 2405991 Thu Dec  6 23:36:41 MST 2018
+| Date             : Tue Dec  1 21:30:37 2026
+| Host             : cmp running 64-bit Ubuntu 22.04.5 LTS
+| Command          : report_power -hierarchical_depth 3 -file /home/xdu/l/cordic_seu_work/20261201-lab-power-v4tc2/work2/A/unp/power_zero.rpt
+| Design           : cseu_top
+| Device           : xc7k325tffg900-2
+| Design State     : routed
+| Grade            : commercial
+| Process          : typical
+| Characterization : Production
+------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Power Report
+
+Table of Contents
+-----------------
+1. Summary
+1.1 On-Chip Components
+1.2 Power Supply Summary
+1.3 Confidence Level
+2. Settings
+2.1 Environment
+2.2 Clock Constraints
+3. Detailed Reports
+3.1 By Hierarchy
+
+1. Summary
+----------
+
++--------------------------+--------------+
+| Total On-Chip Power (mW) | 726.608      |
+| Design Power Budget (mW) | Unspecified* |
+| Power Budget Margin (mW) | NA           |
+| Dynamic (mW)             | 555.921      |
+| Device Static (mW)       | 170.688      |
+| Effective TJA (C/W)      | 1.8          |
+| Max Ambient (C)          | 83.7         |
+| Junction Temperature (C) | 26.3         |
+| Confidence Level         | Medium       |
+| Setting File             | ---          |
+| Simulation Activity File | ---          |
+| Design Nets Matched      | NA           |
++--------------------------+--------------+
+* Specify Design Power Budget using, set_operating_conditions -design_power_budget <value in Watts>
+
+
+1.1 On-Chip Components
+----------------------
+
++--------------------------+------------+----------+-----------+-----------------+
+| On-Chip                  | Power (mW) | Used     | Available | Utilization (%) |
++--------------------------+------------+----------+-----------+-----------------+
+| Clocks                   |    23.135  |        6 |       --- |             --- |
+| Slice Logic              |    14.355  |     9477 |       --- |             --- |
+|   LUT as Logic           |    12.548  |     3728 |    203800 |            1.83 |
+|   LUT as Distributed RAM |     0.838  |      686 |     64000 |            1.07 |
+|   CARRY4                 |     0.659  |      542 |     50950 |            1.06 |
+|   Register               |     0.255  |     3792 |    407600 |            0.93 |
+|   F7/F8 Muxes            |     0.055  |      152 |    203800 |            0.07 |
+|   Others                 |     0.000  |      120 |       --- |             --- |
+| Signals                  |    15.242  |     7483 |       --- |             --- |
+| Block RAM                |   319.909  |     99.5 |       445 |           22.36 |
+| MMCM                     |   106.383  |        1 |        10 |           10.00 |
+| DSPs                     |    <0.001  |        1 |       840 |            0.12 |
+| I/O                      |    76.897  |       11 |       500 |            2.20 |
+| Static Power             |   170.688  |          |           |                 |
+| Total                    |   726.608  |          |           |                 |
++--------------------------+------------+----------+-----------+-----------------+
+
+
+1.2 Power Supply Summary
+------------------------
+
++-----------+-------------+-----------+-------------+------------+
+| Source    | Voltage (V) | Total (A) | Dynamic (A) | Static (A) |
++-----------+-------------+-----------+-------------+------------+
+| Vccint    |       1.000 |     0.420 |       0.347 |      0.074 |
+| Vccaux    |       1.800 |     0.092 |       0.063 |      0.028 |
+| Vcco33    |       3.300 |     0.021 |       0.020 |      0.001 |
+| Vcco25    |       2.500 |     0.000 |       0.000 |      0.000 |
+| Vcco18    |       1.800 |     0.001 |       0.000 |      0.001 |
+| Vcco15    |       1.500 |     0.000 |       0.000 |      0.000 |
+| Vcco135   |       1.350 |     0.000 |       0.000 |      0.000 |
+| Vcco12    |       1.200 |     0.000 |       0.000 |      0.000 |
+| Vccaux_io |       1.800 |     0.000 |       0.000 |      0.000 |
+| Vccbram   |       1.000 |     0.033 |       0.028 |      0.005 |
+| MGTAVcc   |       1.000 |     0.000 |       0.000 |      0.000 |
+| MGTAVtt   |       1.200 |     0.000 |       0.000 |      0.000 |
+| MGTVccaux |       1.800 |     0.000 |       0.000 |      0.000 |
+| Vccadc    |       1.800 |     0.020 |       0.000 |      0.020 |
++-----------+-------------+-----------+-------------+------------+
+
+
+1.3 Confidence Level
+--------------------
+
++-----------------------------+------------+-------------------------------------------------------+------------------------------------------------------------------------------------------------------------+
+| User Input Data             | Confidence | Details                                               | Action                                                                                                     |
++-----------------------------+------------+-------------------------------------------------------+------------------------------------------------------------------------------------------------------------+
+| Design implementation state | High       | Design is routed                                      |                                                                                                            |
+| Clock nodes activity        | High       | User specified more than 95% of clocks                |                                                                                                            |
+| I/O nodes activity          | Medium     | More than 5% of inputs are missing user specification | Provide missing input activity with simulation results or by editing the "By Resource Type -> I/Os" view   |
+| Internal nodes activity     | Medium     | User specified less than 25% of internal nodes        | Provide missing internal nodes activity with simulation results or by editing the "By Resource Type" views |
+| Device models               | High       | Device models are Production                          |                                                                                                            |
+|                             |            |                                                       |                                                                                                            |
+| Overall confidence level    | Medium     |                                                       |                                                                                                            |
++-----------------------------+------------+-------------------------------------------------------+------------------------------------------------------------------------------------------------------------+
+
+
+2. Settings
+-----------
+
+2.1 Environment
+---------------
+
++-----------------------+--------------------------+
+| Ambient Temp (C)      | 25.0                     |
+| ThetaJA (C/W)         | 1.8                      |
+| Airflow (LFM)         | 250                      |
+| Heat Sink             | medium (Medium Profile)  |
+| ThetaSA (C/W)         | 3.3                      |
+| Board Selection       | medium (10"x10")         |
+| # of Board Layers     | 12to15 (12 to 15 Layers) |
+| Board Temperature (C) | 25.0                     |
++-----------------------+--------------------------+
+
+
+2.2 Clock Constraints
+---------------------
+
++-----------+---------------------+-----------------+
+| Clock     | Domain              | Constraint (ns) |
++-----------+---------------------+-----------------+
+| clkfb_raw | u_eth_clk/clkfb_raw |            10.0 |
+| clkout0   | u_eth_clk/clkout0   |             8.0 |
+| clkout1   | u_eth_clk/clkout1   |             8.0 |
+| sysclk    | sysclk              |            10.0 |
++-----------+---------------------+-----------------+
+
+
+3. Detailed Reports
+-------------------
+
+3.1 By Hierarchy
+----------------
+
++------------------+------------+
+| Name             | Power (mW) |
++------------------+------------+
+| cseu_top         |   555.921  |
+|   u_dut          |     2.506  |
+|     u_cordic     |     2.506  |
+|   u_eth_clk      |   107.084  |
+|   u_gmii_rgmii   |     1.072  |
+|   u_harness      |   356.999  |
+|     u_cmd        |    10.876  |
+|     u_id         |     0.485  |
+|     u_run        |    12.551  |
+|     u_rx         |     0.282  |
+|     u_sem_bridge |     3.079  |
+|     u_tx         |     0.238  |
+|     u_udp_tx     |    15.640  |
+|   u_sem          |    11.506  |
+|     u_sem_0      |    11.254  |
++------------------+------------+
+
+

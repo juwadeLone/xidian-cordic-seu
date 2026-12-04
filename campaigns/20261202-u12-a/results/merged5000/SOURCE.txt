@@ -1,0 +1,5 @@
+repo /home/xdu/l/cordic_seu_wt/u12-a
+git rev-parse HEAD 38a76cf3302b0db494984c92d40f369c76aad8ea
+git status --short:
+?? campaigns/20261202-u12-a/results/
+derived ledger generated on host; no raw record modified

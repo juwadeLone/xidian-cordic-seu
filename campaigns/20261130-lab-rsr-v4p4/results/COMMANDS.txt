@@ -1,0 +1,11 @@
+# Exact per-step command lines were not logged by the scratch workflow (no task card).
+# What is known from logs/scripts:
+# build:   vivado -mode batch -nojournal -log <out>/build.log -source board_v4/vivado/build_cseu_rsr_v4p_v4.tcl -tclargs <ref_repo> <v4p_dir> <out> c5e94004 24
+#          (exact invocation echoed inside build_reports/build.log.gz)
+# ooc:     board_v4/vivado/ooc_clean_v4.tcl (reports in ooc/)
+# census:  host/census_v4p_v4.py + v4p_v4_classify_census.py (dump.log in census/)
+# health:  host/v4p_v4_health.py -> health/v4p4_health_0.json
+# scout/phase A: host/v4p_v4_scout.py (per-shot records in phase_a/shots_snapshot_2441lines.jsonl.gz)
+# stats:   host/v4p_v4_phase_a_stats.py -> phase_a/stats.*, v4ps_summary.json, v4ps_classes.tsv
+# archive: cp -a of the files listed in MANIFEST.sha256 from the scratch workspace on 2026-11-30; shots.jsonl
+#          copied live, last line validated as complete JSON, gzipped (sha256 in RESULT.md)

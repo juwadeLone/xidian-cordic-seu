@@ -1,0 +1,18 @@
+pin	base	index	nets	static_probability	toggle_rate_pct	class
+ce	ce	0	dut_ce	1.0	0.0	const1
+clk	clk	0	clk	-	-	clock(not set)
+clk_repN_alias	clk_repN_alias	0	clk_repN	-	-	clock(not set)
+i_phase[0]	i_phase	0	dut_phase[0]	0.5	50.0	data
+i_phase[10]	i_phase	10	dut_phase[10]	0.5	50.0	data
+i_phase[11]	i_phase	11	dut_phase[11]	0.5	50.0	data
+i_phase[1]	i_phase	1	dut_phase[1]	0.5	50.0	data
+i_phase[2]	i_phase	2	dut_phase[2]	0.5	50.0	data
+i_phase[3]	i_phase	3	dut_phase[3]	0.5	50.0	data
+i_phase[4]	i_phase	4	dut_phase[4]	0.5	50.0	data
+i_phase[5]	i_phase	5	dut_phase[5]	0.5	50.0	data
+i_phase[6]	i_phase	6	dut_phase[6]	0.5	50.0	data
+i_phase[7]	i_phase	7	dut_phase[7]	0.5	50.0	data
+i_phase[8]	i_phase	8	dut_phase[8]	0.5	50.0	data
+i_phase[9]	i_phase	9	dut_phase[9]	0.5	50.0	data
+i_valid	i_valid	0	dut_valid	1.0	0.0	const1
+rst	rst	0	dut_rst	0.0	0.0	const0

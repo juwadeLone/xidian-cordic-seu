@@ -1,0 +1,7 @@
+subclass_bits.tsv.gz exceeds the 50 MB commit limit (D066); kept on the lab host.
+sha256   05e932d0978b8b0d7a6c51c5b86e0909c4b2cba03496010b70a0901c7eecf6f2
+content_sha256   588354e4cce3588110c6cf1426ac36e16ef4bd5290feb41173b688fc534f2451
+bytes    63541109
+path     /home/xdu/l/cordic_seu_work/20261126-tc-census-r2/split/subclass_bits.tsv.gz
+regen    python3 /home/xdu/l/cordic_seu_tmr12_src/mapping/subclasses_tc2d.py --census /home/xdu/l/cordic_seu_work/20261126-tc-census-r2/census --out /home/xdu/l/cordic_seu_work/20261126-tc-census-r2/split --expect-bits-sha256 3d0aa28226082698901550c64712b312536066b32313572e0a3e21d6ab9e4e45
+         (run from /home/xdu/l/cordic_seu_work/20261126-tc-census-r2, repo 24a9f13271111fc5474d74507a4a2da4834c04d6)

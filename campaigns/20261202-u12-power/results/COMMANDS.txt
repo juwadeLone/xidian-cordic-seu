@@ -1,0 +1,58 @@
+# COMMANDS.txt — 20261202-u12-power 实际执行命令（UTC 2026-12-01）
+# 除注明外，实验室主机 shell 中的相对路径均以 /home/xdu/l/cordic_seu_wt/u12-power 为当前目录。
+
+## 0. 拉取、任务提交核对与工作树
+
+cd ~/l/cordic_seu
+git fetch origin
+TC=$(git log -1 --format=%H origin/unp12-v0 -- campaigns/20261202-u12-power/task); echo "task commit $TC"
+# observed: task commit 5d602edb34008ad78c67e2f1ec4abb7fb2e70066
+git worktree add ~/l/cordic_seu_wt/u12-power 5d602edb34008ad78c67e2f1ec4abb7fb2e70066
+cd ~/l/cordic_seu_wt/u12-power
+git rev-parse HEAD
+git status --short --branch
+
+## 1. 只读预检
+
+cat campaigns/20261202-u12-power/task/inputs.txt
+sha256sum -c campaigns/20261202-u12-power/task/MANIFEST.sha256
+# manifest_rc=0; 10/10 entries OK (zh_CN locale printed “成功”)
+sha256sum /home/xdu/l/cordic_seu_work/20261202-u12-build/build/cseu_u12_top_routed.dcp
+# observed dcp sha256 9042194ec98af53895e00dde1ce35908a0ad83f46d4e10249f51064a65bb4d13
+
+## 2. 主流程（只读 dcp；不综合、不实现、不上板）
+
+R=campaigns/20261202-u12-power/results
+W=~/l/cordic_seu_work/20261202-u12-power
+mkdir -p "$R"
+bash campaigns/20261202-u12-power/task/run_u12_power.sh . "$R" "$W" 2>&1 | tee "$R/console.log"
+cat "$R/steps.log"
+# observed runner exit status: 0; final line: PWR DONE ok
+
+脚本内部实际执行的关键命令（由 run_u12_power.sh 自动执行；路径均已展开）：
+
+(cd "$W/pinq" && /tools/Xilinx/Vivado/2018.3/bin/vivado -mode batch -nojournal -log "$W/pinq/vivado.log" -source campaigns/20261202-u12-power/task/pins_query.tcl -tclargs unp12 /home/xdu/l/cordic_seu_work/20261202-u12-build/build/cseu_u12_top_routed.dcp "$W/pinq")
+(cd "$W/A/unp12" && /tools/Xilinx/Vivado/2018.3/bin/vivado -mode batch -nojournal -log "$W/A/unp12/vivado_A.log" -source campaigns/20261202-u12-power/task/power.tcl -tclargs A unp12 /home/xdu/l/cordic_seu_work/20261202-u12-build/build/cseu_u12_top_routed.dcp "$W/A/unp12" "$W/A/unp12/dut_unp12.v")
+(cd "$W/sim/unp12" && /tools/Xilinx/Vivado/2018.3/bin/xvlog -sv "$W/A/unp12/dut_unp12.v" /tools/Xilinx/Vivado/2018.3/data/verilog/src/glbl.v cfg.svh campaigns/20261202-u12-power/task/tb_power.sv && /tools/Xilinx/Vivado/2018.3/bin/xelab -debug typical -L unisims_ver -L secureip -timescale 1ns/1ps -s snap work.tb work.glbl)
+(cd "$W/sim/unp12" && PW_T0_NS=21010 PW_TW_NS=280000 PW_SAIF="$W/sim/unp12/unp12_S1.saif" /tools/Xilinx/Vivado/2018.3/bin/xsim snap -f args_S1.txt -tclbatch campaigns/20261202-u12-power/task/sim_saif.tcl)
+(cd "$W/sim/unp12" && PW_T0_NS=21010 PW_TW_NS=280000 PW_SAIF="$W/sim/unp12/unp12_S2.saif" /tools/Xilinx/Vivado/2018.3/bin/xsim snap -f args_S2.txt -tclbatch campaigns/20261202-u12-power/task/sim_saif.tcl)
+(cd "$W/B/unp12" && /tools/Xilinx/Vivado/2018.3/bin/vivado -mode batch -nojournal -log "$W/B/unp12/vivado_B.log" -source campaigns/20261202-u12-power/task/power.tcl -tclargs B unp12 /home/xdu/l/cordic_seu_work/20261202-u12-build/build/cseu_u12_top_routed.dcp "$W/B/unp12" "$W/sim/unp12/unp12_S1.saif" "$W/sim/unp12/unp12_S2.saif")
+PW_WIN=28000 /home/xdu/l/cordic_seu_work/venv/bin/python -I campaigns/20261202-u12-power/task/parse_power.py campaigns/20261202-u12-power/results
+
+## 3. 运行后的只读核对
+
+cat campaigns/20261202-u12-power/results/steps.log
+cat campaigns/20261202-u12-power/results/pinq/pq_lines.txt
+cat campaigns/20261202-u12-power/results/report/summary.txt
+cat campaigns/20261202-u12-power/results/report/power_summary.tsv
+cat campaigns/20261202-u12-power/results/report/tb_summary.tsv
+grep -h 'lopt_kept_at_1' campaigns/20261202-u12-power/results/A/unp12/pwr_lines.txt campaigns/20261202-u12-power/results/B/unp12/pwr_lines.txt
+grep -Hn 'u_dut/lopt' campaigns/20261202-u12-power/results/B/unp12/S1/saif_unmatched.txt campaigns/20261202-u12-power/results/B/unp12/S2/saif_unmatched.txt
+# no u_dut/lopt line in either saif_unmatched.txt
+find campaigns/20261202-u12-power/results -type f -size +50M -printf '%P %s\n'
+# no files over 50 MB
+
+## 4. 结果清单重建（写完 RESULT.md / SOURCE.txt / COMMANDS.txt 且 tee 退出后执行）
+
+R=campaigns/20261202-u12-power/results
+( cd "$R" && find . -type f ! -name MANIFEST.sha256 | LC_ALL=C sort | sed 's|^\./||' | xargs -r -d '\n' sha256sum ) > "$R/MANIFEST.sha256"

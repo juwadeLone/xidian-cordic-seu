@@ -1,0 +1,6 @@
+SOURCE
+task_commit: 87ab667a
+worktree_head: 87ab667a5e8a707b454419b088128521ad659400
+git status --short:
+?? campaigns/20261201-lab-power-v4tc2/results/
+(none = clean)

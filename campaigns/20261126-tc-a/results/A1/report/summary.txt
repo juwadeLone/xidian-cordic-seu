@@ -1,0 +1,19 @@
+targets campaigns/20261126-tc-a/task/targets/phase_a_targets.tsv shots 1..200  golden raw sha256 161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+plane      N     T     F  F>32  Flen  U  not_injected  not_run
+tmr_a       61    13     0     0     0  0             0        0
+tmr_b       54     9     0     0     0  0             0        0
+tmr_c       55     8     0     0     0  0             0        0
+tmr_vot      0     0     0     0     0  0             0        0
+shared       0     0     0     0     0  0             0        0
+T mapping domain: consistent 30/30 (100.0%), exact 30/30
+T mapping tmr_vot: no scored T shots
+shot_s (injection to read-back) median 0.14 max 0.15
+## U (0)
+## not_injected (0)
+## F (0)
+## T_inconsistent (0)
+## T_unscored (0)
+## obs_ne_samples (0)
+## U reasons: none
+## notes (0)
+TC2D_PHASE_A_LEDGER shots 200 N 170 T 30 F 0 U 0 not_injected 0 not_run 0

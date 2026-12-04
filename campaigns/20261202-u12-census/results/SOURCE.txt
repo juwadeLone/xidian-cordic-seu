@@ -1,0 +1,8 @@
+repo /home/xdu/l/cordic_seu_wt/u12-census
+branch detached at task commit
+git rev-parse HEAD 5d602edb34008ad78c67e2f1ec4abb7fb2e70066
+git status --short:
+?? campaigns/20261202-u12-census/results/
+work_dir /home/xdu/l/cordic_seu_work/20261202-u12-census
+build_dir /home/xdu/l/cordic_seu_work/20261202-u12-build/build
+note The only git status entry is the result directory produced by this run. No tracked source file was modified. The routed checkpoint was opened read-only and not saved.

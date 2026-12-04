@@ -1,0 +1,28 @@
+numpy 1.26.4; pairs campaigns/20261126-tc-b/task/pairs/phase_b_pairs.tsv sha256 bcb834340158f02378dc9025201a38c1f8022b2775ec2cd77a1d5f091236c146
+part A1 shot_table sha256 0cdf7b3cadd5f5200803fb63e2f2c6bd65ff5f4a07003e8daa2e4ce6726411fb rows 200
+part A2 shot_table sha256 85d718914a9aec1edb2cb8c6f0d326a060e92148f7822212eb323571e6ad7d9a rows 4800
+phase A classified shots 4993, F 1, q 0.000200; pool P 4992; cells X-TT X-TN C-TT V D-TT D-TN NN
+ledger /home/xdu/l/cordic_seu/campaigns/20261126-tc-b/results/B1/report/pair_table.tsv sha256 c46b8a189f87614acdeb2cb88d8ae96589603db5cff04bd6f0738fe508ebf501
+ledger /home/xdu/l/cordic_seu/campaigns/20261126-tc-b/results/B2/report/pair_table.tsv sha256 bb15e21d16d67c3606832d0361407a7ee2f4fd489664b55861c1b9a26f718d3a
+
+## per cell (judged = OK + FAIL)
+  cell      w           judged  FAIL  rate      95% Wilson          F>32  rate      95% Wilson          U / other
+  X-TT   0.00127981     350    25    7.143%  [  4.88%,  10.33%]     6    1.714%  [  0.79%,   3.69%]  -
+  X-TN   0.01397637      50     0    0.000%  [  0.00%,   7.13%]     0    0.000%  [  0.00%,   7.13%]  -
+  C-TT   0.00073766      50     0    0.000%  [  0.00%,   7.13%]     0    0.000%  [  0.00%,   7.13%]  -
+  V      0.00323324     100     0    0.000%  [  0.00%,   3.70%]     0    0.000%  [  0.00%,   3.70%]  -
+  D-TT   0.02107291     100     0    0.000%  [  0.00%,   3.70%]     0    0.000%  [  0.00%,   3.70%]  -
+  D-TN   0.24076580     100     0    0.000%  [  0.00%,   3.70%]     0    0.000%  [  0.00%,   3.70%]  -
+  NN     0.71893422      50     0    0.000%  [  0.00%,   7.13%]     0    0.000%  [  0.00%,   7.13%]  -
+  FAIL by same_bnd (1 = the two bits' mapped boundaries intersect): X-TT/1 25 of 350 X-TN/1 0 of 50 C-TT/1 0 of 50 V/0 0 of 100 D-TT/0 0 of 100 D-TN/1 0 of 2 D-TN/0 0 of 98 NN/1 0 of 3 NN/0 0 of 47
+  replication: run 1 not golden in 0 judged pairs (judged as usual, listed by the ledger)
+
+## natural combination and any two shots
+  p-hat (criterion 1) 0.009142%  95% bootstrap [0.005780%, 0.013028%]
+  p-hat (criterion 2) 0.002194%  95% bootstrap [0.000671%, 0.004111%]
+  any two shots u = 1-(1-q)^2+(1-q)^2 p-hat: 0.0492%  95% bootstrap [0.0065%, 0.1322%]  (q part alone 0.0401%)
+  contribution by cell (w_c * p-hat_c): X-TT 0.009142% X-TN 0.000000% C-TT 0.000000% V 0.000000% D-TT 0.000000% D-TN 0.000000% NN 0.000000%
+  bootstrap: 10000 replicates, seed 20261126
+
+## TC-style f-bar: |T_dom| 756, f-bar 0.055769 (same-frame pairs kept) / 0.055734 (removed); X-TT weight over P 0.00127981; observed X-TT rate 0.0714
+TC2D_PHASE_B_STATS ok judged 800 of 800 pairs; FAIL 25; p-hat computed

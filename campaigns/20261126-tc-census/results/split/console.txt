@@ -1,0 +1,92 @@
+SUBCLASS_TMRD census_bits_content_sha256 3d0aa28226082698901550c64712b312536066b32313572e0a3e21d6ab9e4e45
+SUBCLASS_TMRD seed_label cordic_seu split tc2d v1|
+SUBCLASS_TMRD seed eed6973ef544a0bcd38ba9f9749a790edd53aabe1695171e8e0432580b93898d
+SUBCLASS_TMRD population_bits 924536
+SUBCLASS_TMRD strata 1647
+SUBCLASS_TMRD diag_mixed_bits 10130
+SUBCLASS_TMRD split dev 462808 H1 230961 H2 230767
+SUBCLASS_TMRD subclass board+shared+tmr_a+tmr_b+tmr_c.routing.mixed 10130 dev 5066 H1 2532 H2 2532
+SUBCLASS_TMRD subclass board.clb_ff_mux.unused 871 dev 436 H1 218 H2 217
+SUBCLASS_TMRD subclass board.routing.ctrl_io 20596 dev 10300 H1 5149 H2 5147
+SUBCLASS_TMRD subclass board.routing.unused 17306 dev 8654 H1 4326 H2 4326
+SUBCLASS_TMRD subclass board.unknown.ecc 640 dev 320 H1 160 H2 160
+SUBCLASS_TMRD subclass shared+tmr_vot.clb_ff_mux.mixed 129 dev 66 H1 32 H2 31
+SUBCLASS_TMRD subclass shared.routing.output 590 dev 296 H1 147 H2 147
+SUBCLASS_TMRD subclass tmr_a.carry4.fold 16 dev 8 H1 4 H2 4
+SUBCLASS_TMRD subclass tmr_a.carry4.round 64 dev 32 H1 16 H2 16
+SUBCLASS_TMRD subclass tmr_a.carry4.stage_xy 609 dev 326 H1 142 H2 141
+SUBCLASS_TMRD subclass tmr_a.carry4.stage_z 261 dev 141 H1 60 H2 60
+SUBCLASS_TMRD subclass tmr_a.clb_ff_mux.fold 87 dev 45 H1 21 H2 21
+SUBCLASS_TMRD subclass tmr_a.clb_ff_mux.mixed 1097 dev 605 H1 256 H2 236
+SUBCLASS_TMRD subclass tmr_a.clb_ff_mux.round 169 dev 85 H1 42 H2 42
+SUBCLASS_TMRD subclass tmr_a.clb_ff_mux.stage_mixed 14 dev 8 H1 3 H2 3
+SUBCLASS_TMRD subclass tmr_a.clb_ff_mux.stage_xy 3556 dev 1784 H1 888 H2 884
+SUBCLASS_TMRD subclass tmr_a.clb_ff_mux.stage_z 1303 dev 658 H1 323 H2 322
+SUBCLASS_TMRD subclass tmr_a.clb_ff_mux.voter 1030 dev 536 H1 259 H2 235
+SUBCLASS_TMRD subclass tmr_a.lut_init.fold 768 dev 386 H1 191 H2 191
+SUBCLASS_TMRD subclass tmr_a.lut_init.mixed 992 dev 496 H1 248 H2 248
+SUBCLASS_TMRD subclass tmr_a.lut_init.round 3008 dev 1509 H1 750 H2 749
+SUBCLASS_TMRD subclass tmr_a.lut_init.stage_xy 29440 dev 14725 H1 7358 H2 7357
+SUBCLASS_TMRD subclass tmr_a.lut_init.stage_z 12672 dev 6356 H1 3158 H2 3158
+SUBCLASS_TMRD subclass tmr_a.lut_init.voter 40288 dev 20144 H1 10072 H2 10072
+SUBCLASS_TMRD subclass tmr_a.routing.fold 2229 dev 1116 H1 557 H2 556
+SUBCLASS_TMRD subclass tmr_a.routing.round 3286 dev 1644 H1 822 H2 820
+SUBCLASS_TMRD subclass tmr_a.routing.stage_flags 3347 dev 1683 H1 834 H2 830
+SUBCLASS_TMRD subclass tmr_a.routing.stage_mixed 752 dev 378 H1 187 H2 187
+SUBCLASS_TMRD subclass tmr_a.routing.stage_xy 69470 dev 34749 H1 17363 H2 17358
+SUBCLASS_TMRD subclass tmr_a.routing.stage_z 30443 dev 15227 H1 7608 H2 7608
+SUBCLASS_TMRD subclass tmr_a.routing.voter 42393 dev 21203 H1 10598 H2 10592
+SUBCLASS_TMRD subclass tmr_b.carry4.fold 16 dev 8 H1 4 H2 4
+SUBCLASS_TMRD subclass tmr_b.carry4.round 64 dev 32 H1 16 H2 16
+SUBCLASS_TMRD subclass tmr_b.carry4.stage_xy 609 dev 326 H1 142 H2 141
+SUBCLASS_TMRD subclass tmr_b.carry4.stage_z 261 dev 141 H1 60 H2 60
+SUBCLASS_TMRD subclass tmr_b.clb_ff_mux.fold 161 dev 83 H1 39 H2 39
+SUBCLASS_TMRD subclass tmr_b.clb_ff_mux.mixed 1022 dev 554 H1 244 H2 224
+SUBCLASS_TMRD subclass tmr_b.clb_ff_mux.round 101 dev 51 H1 25 H2 25
+SUBCLASS_TMRD subclass tmr_b.clb_ff_mux.stage_xy 3571 dev 1791 H1 893 H2 887
+SUBCLASS_TMRD subclass tmr_b.clb_ff_mux.stage_z 1323 dev 667 H1 329 H2 327
+SUBCLASS_TMRD subclass tmr_b.clb_ff_mux.voter 1174 dev 595 H1 292 H2 287
+SUBCLASS_TMRD subclass tmr_b.lut_init.fold 768 dev 386 H1 191 H2 191
+SUBCLASS_TMRD subclass tmr_b.lut_init.mixed 992 dev 496 H1 248 H2 248
+SUBCLASS_TMRD subclass tmr_b.lut_init.round 3008 dev 1509 H1 750 H2 749
+SUBCLASS_TMRD subclass tmr_b.lut_init.stage_xy 29440 dev 14728 H1 7357 H2 7355
+SUBCLASS_TMRD subclass tmr_b.lut_init.stage_z 12672 dev 6356 H1 3158 H2 3158
+SUBCLASS_TMRD subclass tmr_b.lut_init.voter 40288 dev 20144 H1 10072 H2 10072
+SUBCLASS_TMRD subclass tmr_b.routing.fold 2983 dev 1493 H1 746 H2 744
+SUBCLASS_TMRD subclass tmr_b.routing.round 2906 dev 1454 H1 726 H2 726
+SUBCLASS_TMRD subclass tmr_b.routing.stage_flags 3163 dev 1593 H1 788 H2 782
+SUBCLASS_TMRD subclass tmr_b.routing.stage_mixed 576 dev 289 H1 144 H2 143
+SUBCLASS_TMRD subclass tmr_b.routing.stage_xy 69508 dev 34767 H1 17374 H2 17367
+SUBCLASS_TMRD subclass tmr_b.routing.stage_z 28062 dev 14037 H1 7014 H2 7011
+SUBCLASS_TMRD subclass tmr_b.routing.voter 33855 dev 16933 H1 8462 H2 8460
+SUBCLASS_TMRD subclass tmr_c.carry4.fold 16 dev 8 H1 4 H2 4
+SUBCLASS_TMRD subclass tmr_c.carry4.round 64 dev 32 H1 16 H2 16
+SUBCLASS_TMRD subclass tmr_c.carry4.stage_xy 609 dev 326 H1 142 H2 141
+SUBCLASS_TMRD subclass tmr_c.carry4.stage_z 261 dev 141 H1 60 H2 60
+SUBCLASS_TMRD subclass tmr_c.clb_ff_mux.fold 108 dev 55 H1 27 H2 26
+SUBCLASS_TMRD subclass tmr_c.clb_ff_mux.mixed 1086 dev 584 H1 265 H2 237
+SUBCLASS_TMRD subclass tmr_c.clb_ff_mux.round 129 dev 65 H1 32 H2 32
+SUBCLASS_TMRD subclass tmr_c.clb_ff_mux.stage_xy 3653 dev 1832 H1 913 H2 908
+SUBCLASS_TMRD subclass tmr_c.clb_ff_mux.stage_z 1464 dev 737 H1 364 H2 363
+SUBCLASS_TMRD subclass tmr_c.clb_ff_mux.voter 1017 dev 515 H1 255 H2 247
+SUBCLASS_TMRD subclass tmr_c.lut_init.fold 768 dev 386 H1 191 H2 191
+SUBCLASS_TMRD subclass tmr_c.lut_init.mixed 992 dev 496 H1 248 H2 248
+SUBCLASS_TMRD subclass tmr_c.lut_init.round 3008 dev 1509 H1 750 H2 749
+SUBCLASS_TMRD subclass tmr_c.lut_init.stage_xy 29440 dev 14723 H1 7359 H2 7358
+SUBCLASS_TMRD subclass tmr_c.lut_init.stage_z 12672 dev 6356 H1 3158 H2 3158
+SUBCLASS_TMRD subclass tmr_c.lut_init.voter 40288 dev 20144 H1 10072 H2 10072
+SUBCLASS_TMRD subclass tmr_c.routing.fold 2931 dev 1467 H1 732 H2 732
+SUBCLASS_TMRD subclass tmr_c.routing.round 3155 dev 1579 H1 788 H2 788
+SUBCLASS_TMRD subclass tmr_c.routing.stage_flags 3340 dev 1683 H1 831 H2 826
+SUBCLASS_TMRD subclass tmr_c.routing.stage_mixed 583 dev 294 H1 145 H2 144
+SUBCLASS_TMRD subclass tmr_c.routing.stage_xy 71833 dev 35929 H1 17955 H2 17949
+SUBCLASS_TMRD subclass tmr_c.routing.stage_z 30177 dev 15093 H1 7543 H2 7541
+SUBCLASS_TMRD subclass tmr_c.routing.voter 34764 dev 17387 H1 8689 H2 8688
+SUBCLASS_TMRD subclass tmr_diag.carry4.diag 82 dev 42 H1 20 H2 20
+SUBCLASS_TMRD subclass tmr_diag.clb_ff_mux.diag 1468 dev 734 H1 367 H2 367
+SUBCLASS_TMRD subclass tmr_diag.lut_init.diag 33984 dev 16992 H1 8496 H2 8496
+SUBCLASS_TMRD subclass tmr_diag.routing.ctrl_io 275 dev 138 H1 69 H2 68
+SUBCLASS_TMRD subclass tmr_diag.routing.diag 111458 dev 55730 H1 27864 H2 27864
+SUBCLASS_TMRD subclass tmr_vot.lut_init.terminal_voter 832 dev 416 H1 208 H2 208
+SUBCLASS_TMRD lut_status addressable 55593 dead 5280 float0 183767 unread 51680
+SUBCLASS_TMRD done ok

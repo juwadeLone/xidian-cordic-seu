@@ -1,0 +1,7 @@
+repo /home/xdu/l/cordic_seu_wt/u12-build
+branch detached at task commit
+git rev-parse HEAD 37954db7f80f5da82bb06929240786f2fd4bb9b5
+git status --short:
+?? campaigns/20261202-u12-build/results/
+work_dir /home/xdu/l/cordic_seu_work/20261202-u12-build
+note The only git status entry is the result directory produced by this run. No tracked source file was modified. The build directory is retained for later health-check, census, injection and power tasks.

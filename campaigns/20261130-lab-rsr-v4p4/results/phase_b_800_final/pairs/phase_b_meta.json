@@ -1,0 +1,40 @@
+{
+  "targets": "/home/xdu/JuWade_research/cordic_error/rsr_v4p/board_v4/out_census/targets_5000/v4p_v4_scout_5000.tsv",
+  "targets_sha256": "7b855356c1fa189454364be76cd872bee0c4aece3f40ec523a297d8e52043c11",
+  "classes": "/home/xdu/JuWade_research/cordic_error/rsr_v4p/board_v4/out_phase_a/v4ps_classes.tsv",
+  "classes_sha256": "440a66c268024a1c29c9c6b6c21c2438939ea438099f131c1284f102d92ec456",
+  "seed": "rsr_v4p_v4_phase_b_800_v1",
+  "cap": 3,
+  "quotas": {
+    "AA": 25,
+    "AT": 90,
+    "AN": 65,
+    "TT-near": 140,
+    "TT-far": 130,
+    "TN": 175,
+    "NN": 175
+  },
+  "pool_P": 4975,
+  "single_labels": {
+    "A": 120,
+    "F_alarm": 11,
+    "F_silent": 8,
+    "N": 3477,
+    "T": 1378,
+    "U": 6
+  },
+  "q": 0.0038045654785742893,
+  "natural_weights": {
+    "AA": 0.0005738242192701902,
+    "AT": 0.013369602091299289,
+    "AN": 0.03373566370984648,
+    "TT-near": 0.03362549982811194,
+    "TT-far": 0.04303948953945341,
+    "TN": 0.38730834319678087,
+    "NN": 0.4883475774152378
+  },
+  "n_pairs": 800,
+  "distinct_bits_used": 1256,
+  "pairs_sha256": "261aaa7180c219be893976dd8596a7f35590251215d270304852ab21a7abe239",
+  "steps_sha256": "11bfdf7136917f0fc810e4edc24af4c8de64c89a9566669b5663d98d609d60e1"
+}

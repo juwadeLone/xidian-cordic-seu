@@ -1,0 +1,14 @@
+- confirmed 4994/5000 (U=6, post_health 4996/5000, reprograms 4)
+- labels: A=120, F_alarm=11, F_silent=8, N=3477, T=1378, U=6
+- >0 LSB: 19/4994 = 0.380% [0.244%, 0.593%] | XS = 1,729 [1,107, 2,697]
+- >2 LSB: 16/4994 = 0.320% [0.197%, 0.520%] | XS = 1,456 [897, 2,362]
+- >32 LSB: 8/4994 = 0.160% [0.081%, 0.316%] | XS = 728 [369, 1,435]
+- T detail: nstage={1: 1362, 2: 12, 0: 4}, st12_iso_bad0=74; A bad=0: 120/120
+- by bit class: carry4 1/16 F; clb_ff_mux 3/139 F; lut_init 3/1971 F; routing 12/2874 F
+- by group: cmp 1/216 F; ctrl 1/516 F; fold 8/52 F; mixed 0/4 F; output 1/272 F; rb 0/20 F; stage_add 2/1137 F; stage_byp 3/1638 F; stage_mixed 0/76 F; stage_reg 1/731 F; stage_sig 0/317 F; top_other 2/21 F
+- vs v4P-v2: p(>0)=0.0837, p(>32)=0.244
+- vs v4P-v1: p(>0)=2.97e-11, p(>32)=9.59e-07
+- vs RSR v3.2: p(>0)=2.67e-22, p(>32)=3.13e-06
+- vs Sc-D: p(>0)=2.22e-14, p(>32)=0.000287
+- vs TMR-D: p(>0)=8.44e-37
+- vs Tc2-D: p(>0)=3.94e-05

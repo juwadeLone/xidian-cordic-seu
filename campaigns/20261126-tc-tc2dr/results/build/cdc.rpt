@@ -1,0 +1,19 @@
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+----------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2018.3 (lin64) Build 2405991 Thu Dec  6 23:36:41 MST 2018
+| Date         : Thu Nov 26 08:42:25 2026
+| Host         : cmp running 64-bit Ubuntu 22.04.5 LTS
+| Command      : report_cdc -file /home/xdu/l/cordic_seu_work/20261126-tc-tc2dr/build/cdc.rpt
+| Design       : cseu_tc2d_top
+| Device       : 7k325t-ffg900
+| Speed File   : -2  PRODUCTION 1.12 2017-02-17
+----------------------------------------------------------------------------------------------
+
+CDC Report
+
+Severity  Source Clock      Destination Clock  CDC Type                 Exceptions               Endpoints  Safe  Unsafe  Unknown  No ASYNC_REG  
+--------  ----------------  -----------------  -----------------------  -----------------------  ---------  ----  ------  -------  ------------  
+Critical  sysclk            clkout0            Safely Timed             Max Delay Datapath Only        149   148       1        0             0  
+Warning   clkout0           sysclk             Safely Timed             Max Delay Datapath Only         35    35       0        0            34  
+Warning   input port clock  sysclk             No Common Primary Clock  False Path                       1     1       0        0             1  
+

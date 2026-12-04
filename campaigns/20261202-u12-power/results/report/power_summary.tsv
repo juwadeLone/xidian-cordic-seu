@@ -1,0 +1,4 @@
+case	kind	unit	dut_full	dut_zero	d_Signals	d_Slice_Logic	d_Clocks	d_dynamic	dynamic_full	matched	matched_n	dut_flat_nets	dut_match_pct	confidence	saif	tb_result	launched_win	flags	missing
+A	unp12	mW/mW	18.300	2.296	17.129	16.747	2.995	30.436	586.038	NA	-	-	-	Medium	---	-	-	-	no
+S1	unp12	mW/mW	15.006	2.296	16.309	14.526	2.995	27.400	583.002	19%   (2166/11511)	2166	2157	100.417	Medium	/home/xdu/l/cordic_seu_work/20261202-u12-power/sim/unp12/unp12_S1.saif	ok	28000	-	no
+S2	unp12	mW/mW	11.091	2.296	13.482	12.244	2.995	22.025	577.627	19%   (2166/11511)	2166	2157	100.417	Medium	/home/xdu/l/cordic_seu_work/20261202-u12-power/sim/unp12/unp12_S2.saif	ok	28000	-	no

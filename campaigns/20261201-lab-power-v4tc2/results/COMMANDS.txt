@@ -1,0 +1,23 @@
+COMMANDS 20261201-lab-power-v4tc2
+
+# checkout (per dispatch, card section 3, in the cordic_seu_rsr_abl clone)
+cd ~/l/cordic_seu_rsr_abl && git fetch origin
+W=~/l/cordic_seu_work/20261201-lab-power-v4tc2
+git worktree add --detach $W/src 87ab667a5e8a707b454419b088128521ad659400
+cd $W/src; TASK=campaigns/20261201-lab-power-v4tc2
+
+# pre-flight: all three routed .dcp present with the SHA-256 of card section 1
+sha256sum /home/xdu/l/cordic_seu_work/20261109-lab-build3/build/cseu_top_routed.dcp \
+          /home/xdu/l/cordic_seu_work/20261126-tc-tc2r/build/cseu_tc2_top_routed.dcp \
+          /home/xdu/JuWade_research/cordic_error/rsr_v4p/board_v4/out_build/cseu_rsr_top_v4p_v4_routed.dcp
+
+# run (per dispatch = card section 3; no env overrides)
+nohup bash "$TASK/task/run_power.sh" . "$TASK/results" "$W/work" > "$W/console.log" 2>&1 &
+
+# the runner stopped at step 5 (A unp): PWR STOP unknown_pin lopt -> PWR DONE FAIL.
+# Per card section 5: no rebuild, no script/parameter/stimulus changes, no different .dcp.
+# delivery (through the cordic_seu clone checkout on the lab branch)
+cp -r $W/src/$TASK/results ~/l/cordic_seu/$TASK/results
+# write RESULT.md / COMMANDS.txt / SOURCE.txt, then regenerate MANIFEST.sha256 (card section 6)
+cd ~/l/cordic_seu/$TASK/results && find . -type f ! -name MANIFEST.sha256 | sort | xargs sha256sum > MANIFEST.sha256
+cd ~/l/cordic_seu && git add $TASK/results && git commit && git push origin lab

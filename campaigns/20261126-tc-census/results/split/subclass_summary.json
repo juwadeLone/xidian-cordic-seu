@@ -1,0 +1,730 @@
+{
+ "schema": "cordic_subclass_split_tc2d/v1",
+ "plan_deliverable": "plan V4 \u00a73 (spec \u00a73.5 D3): development / hold-out split file and seed of the TMR-D build, committed before any injection",
+ "decision": "D145 spec \u00a73.5 D3: new tmr_diag plane (observer cells + observer-only routing); D027 rules carried over (domain-labeled subclasses)",
+ "evidence_layer": "implementation (routed): static analysis of the routed checkpoint and .ebd / .ebc of the TMR-D build, through census_tmrd (census.py + census_tmr iter labels + diag plane + --obs-pips rewiring, multi-region dump X0Y0/X0Y1/X0Y5/X0Y6/X1Y6)",
+ "census_dir": "/home/xdu/l/cordic_seu_work/20261126-tc-census-r2/census",
+ "census_bits_content_sha256": "3d0aa28226082698901550c64712b312536066b32313572e0a3e21d6ab9e4e45",
+ "census_schema": "cordic_census/v2",
+ "census_py_sha256": "5e7d10385eab02139e6c9f2f12fab136b50524bcc62f795e1d3df187d59c0ee6",
+ "domain_labels": "subclass prefix = joined domains of the bit's objects: tmr_a/tmr_b/tmr_c (gen_dom[0/1/2] and dx/dy/dz/dn/dv[d][j] boundary nets), tmr_vot (gen_vot* and vx/vy/vz/vn/vv[j] distribution nets), shared (other u_dut), board (non-u_dut), tmr_diag (u_dut/u_tmr/u_obs/ observer cells and observer-only routing); joined with '+' when a net touches several domains; tmr_diag never merges (mixed bits label by the rest)",
+ "diag_mixed_bits": 10130,
+ "seed_rule": "SHA-256('cordic_seu split tc2d v1|' + census_bits_content_sha256)",
+ "seed": "eed6973ef544a0bcd38ba9f9749a790edd53aabe1695171e8e0432580b93898d",
+ "deal_rule": "per stratum, ordered by SHA-256(seed + ':' + sem_n), dealt dev/dev/H1/H2 in turn",
+ "stratum_key": "subclass|stage|iter|path|lut_kind|lut_status",
+ "population_bits": 924536,
+ "strata": 1647,
+ "split": {
+  "dev": 462808,
+  "H1": 230961,
+  "H2": 230767
+ },
+ "by_subclass": {
+  "board+shared+tmr_a+tmr_b+tmr_c.routing.mixed": {
+   "total": 10130,
+   "dev": 5066,
+   "H1": 2532,
+   "H2": 2532
+  },
+  "board.clb_ff_mux.unused": {
+   "total": 871,
+   "dev": 436,
+   "H1": 218,
+   "H2": 217
+  },
+  "board.routing.ctrl_io": {
+   "total": 20596,
+   "dev": 10300,
+   "H1": 5149,
+   "H2": 5147
+  },
+  "board.routing.unused": {
+   "total": 17306,
+   "dev": 8654,
+   "H1": 4326,
+   "H2": 4326
+  },
+  "board.unknown.ecc": {
+   "total": 640,
+   "dev": 320,
+   "H1": 160,
+   "H2": 160
+  },
+  "shared+tmr_vot.clb_ff_mux.mixed": {
+   "total": 129,
+   "dev": 66,
+   "H1": 32,
+   "H2": 31
+  },
+  "shared.routing.output": {
+   "total": 590,
+   "dev": 296,
+   "H1": 147,
+   "H2": 147
+  },
+  "tmr_a.carry4.fold": {
+   "total": 16,
+   "dev": 8,
+   "H1": 4,
+   "H2": 4
+  },
+  "tmr_a.carry4.round": {
+   "total": 64,
+   "dev": 32,
+   "H1": 16,
+   "H2": 16
+  },
+  "tmr_a.carry4.stage_xy": {
+   "total": 609,
+   "dev": 326,
+   "H1": 142,
+   "H2": 141
+  },
+  "tmr_a.carry4.stage_z": {
+   "total": 261,
+   "dev": 141,
+   "H1": 60,
+   "H2": 60
+  },
+  "tmr_a.clb_ff_mux.fold": {
+   "total": 87,
+   "dev": 45,
+   "H1": 21,
+   "H2": 21
+  },
+  "tmr_a.clb_ff_mux.mixed": {
+   "total": 1097,
+   "dev": 605,
+   "H1": 256,
+   "H2": 236
+  },
+  "tmr_a.clb_ff_mux.round": {
+   "total": 169,
+   "dev": 85,
+   "H1": 42,
+   "H2": 42
+  },
+  "tmr_a.clb_ff_mux.stage_mixed": {
+   "total": 14,
+   "dev": 8,
+   "H1": 3,
+   "H2": 3
+  },
+  "tmr_a.clb_ff_mux.stage_xy": {
+   "total": 3556,
+   "dev": 1784,
+   "H1": 888,
+   "H2": 884
+  },
+  "tmr_a.clb_ff_mux.stage_z": {
+   "total": 1303,
+   "dev": 658,
+   "H1": 323,
+   "H2": 322
+  },
+  "tmr_a.clb_ff_mux.voter": {
+   "total": 1030,
+   "dev": 536,
+   "H1": 259,
+   "H2": 235
+  },
+  "tmr_a.lut_init.fold": {
+   "total": 768,
+   "dev": 386,
+   "H1": 191,
+   "H2": 191
+  },
+  "tmr_a.lut_init.mixed": {
+   "total": 992,
+   "dev": 496,
+   "H1": 248,
+   "H2": 248
+  },
+  "tmr_a.lut_init.round": {
+   "total": 3008,
+   "dev": 1509,
+   "H1": 750,
+   "H2": 749
+  },
+  "tmr_a.lut_init.stage_xy": {
+   "total": 29440,
+   "dev": 14725,
+   "H1": 7358,
+   "H2": 7357
+  },
+  "tmr_a.lut_init.stage_z": {
+   "total": 12672,
+   "dev": 6356,
+   "H1": 3158,
+   "H2": 3158
+  },
+  "tmr_a.lut_init.voter": {
+   "total": 40288,
+   "dev": 20144,
+   "H1": 10072,
+   "H2": 10072
+  },
+  "tmr_a.routing.fold": {
+   "total": 2229,
+   "dev": 1116,
+   "H1": 557,
+   "H2": 556
+  },
+  "tmr_a.routing.round": {
+   "total": 3286,
+   "dev": 1644,
+   "H1": 822,
+   "H2": 820
+  },
+  "tmr_a.routing.stage_flags": {
+   "total": 3347,
+   "dev": 1683,
+   "H1": 834,
+   "H2": 830
+  },
+  "tmr_a.routing.stage_mixed": {
+   "total": 752,
+   "dev": 378,
+   "H1": 187,
+   "H2": 187
+  },
+  "tmr_a.routing.stage_xy": {
+   "total": 69470,
+   "dev": 34749,
+   "H1": 17363,
+   "H2": 17358
+  },
+  "tmr_a.routing.stage_z": {
+   "total": 30443,
+   "dev": 15227,
+   "H1": 7608,
+   "H2": 7608
+  },
+  "tmr_a.routing.voter": {
+   "total": 42393,
+   "dev": 21203,
+   "H1": 10598,
+   "H2": 10592
+  },
+  "tmr_b.carry4.fold": {
+   "total": 16,
+   "dev": 8,
+   "H1": 4,
+   "H2": 4
+  },
+  "tmr_b.carry4.round": {
+   "total": 64,
+   "dev": 32,
+   "H1": 16,
+   "H2": 16
+  },
+  "tmr_b.carry4.stage_xy": {
+   "total": 609,
+   "dev": 326,
+   "H1": 142,
+   "H2": 141
+  },
+  "tmr_b.carry4.stage_z": {
+   "total": 261,
+   "dev": 141,
+   "H1": 60,
+   "H2": 60
+  },
+  "tmr_b.clb_ff_mux.fold": {
+   "total": 161,
+   "dev": 83,
+   "H1": 39,
+   "H2": 39
+  },
+  "tmr_b.clb_ff_mux.mixed": {
+   "total": 1022,
+   "dev": 554,
+   "H1": 244,
+   "H2": 224
+  },
+  "tmr_b.clb_ff_mux.round": {
+   "total": 101,
+   "dev": 51,
+   "H1": 25,
+   "H2": 25
+  },
+  "tmr_b.clb_ff_mux.stage_xy": {
+   "total": 3571,
+   "dev": 1791,
+   "H1": 893,
+   "H2": 887
+  },
+  "tmr_b.clb_ff_mux.stage_z": {
+   "total": 1323,
+   "dev": 667,
+   "H1": 329,
+   "H2": 327
+  },
+  "tmr_b.clb_ff_mux.voter": {
+   "total": 1174,
+   "dev": 595,
+   "H1": 292,
+   "H2": 287
+  },
+  "tmr_b.lut_init.fold": {
+   "total": 768,
+   "dev": 386,
+   "H1": 191,
+   "H2": 191
+  },
+  "tmr_b.lut_init.mixed": {
+   "total": 992,
+   "dev": 496,
+   "H1": 248,
+   "H2": 248
+  },
+  "tmr_b.lut_init.round": {
+   "total": 3008,
+   "dev": 1509,
+   "H1": 750,
+   "H2": 749
+  },
+  "tmr_b.lut_init.stage_xy": {
+   "total": 29440,
+   "dev": 14728,
+   "H1": 7357,
+   "H2": 7355
+  },
+  "tmr_b.lut_init.stage_z": {
+   "total": 12672,
+   "dev": 6356,
+   "H1": 3158,
+   "H2": 3158
+  },
+  "tmr_b.lut_init.voter": {
+   "total": 40288,
+   "dev": 20144,
+   "H1": 10072,
+   "H2": 10072
+  },
+  "tmr_b.routing.fold": {
+   "total": 2983,
+   "dev": 1493,
+   "H1": 746,
+   "H2": 744
+  },
+  "tmr_b.routing.round": {
+   "total": 2906,
+   "dev": 1454,
+   "H1": 726,
+   "H2": 726
+  },
+  "tmr_b.routing.stage_flags": {
+   "total": 3163,
+   "dev": 1593,
+   "H1": 788,
+   "H2": 782
+  },
+  "tmr_b.routing.stage_mixed": {
+   "total": 576,
+   "dev": 289,
+   "H1": 144,
+   "H2": 143
+  },
+  "tmr_b.routing.stage_xy": {
+   "total": 69508,
+   "dev": 34767,
+   "H1": 17374,
+   "H2": 17367
+  },
+  "tmr_b.routing.stage_z": {
+   "total": 28062,
+   "dev": 14037,
+   "H1": 7014,
+   "H2": 7011
+  },
+  "tmr_b.routing.voter": {
+   "total": 33855,
+   "dev": 16933,
+   "H1": 8462,
+   "H2": 8460
+  },
+  "tmr_c.carry4.fold": {
+   "total": 16,
+   "dev": 8,
+   "H1": 4,
+   "H2": 4
+  },
+  "tmr_c.carry4.round": {
+   "total": 64,
+   "dev": 32,
+   "H1": 16,
+   "H2": 16
+  },
+  "tmr_c.carry4.stage_xy": {
+   "total": 609,
+   "dev": 326,
+   "H1": 142,
+   "H2": 141
+  },
+  "tmr_c.carry4.stage_z": {
+   "total": 261,
+   "dev": 141,
+   "H1": 60,
+   "H2": 60
+  },
+  "tmr_c.clb_ff_mux.fold": {
+   "total": 108,
+   "dev": 55,
+   "H1": 27,
+   "H2": 26
+  },
+  "tmr_c.clb_ff_mux.mixed": {
+   "total": 1086,
+   "dev": 584,
+   "H1": 265,
+   "H2": 237
+  },
+  "tmr_c.clb_ff_mux.round": {
+   "total": 129,
+   "dev": 65,
+   "H1": 32,
+   "H2": 32
+  },
+  "tmr_c.clb_ff_mux.stage_xy": {
+   "total": 3653,
+   "dev": 1832,
+   "H1": 913,
+   "H2": 908
+  },
+  "tmr_c.clb_ff_mux.stage_z": {
+   "total": 1464,
+   "dev": 737,
+   "H1": 364,
+   "H2": 363
+  },
+  "tmr_c.clb_ff_mux.voter": {
+   "total": 1017,
+   "dev": 515,
+   "H1": 255,
+   "H2": 247
+  },
+  "tmr_c.lut_init.fold": {
+   "total": 768,
+   "dev": 386,
+   "H1": 191,
+   "H2": 191
+  },
+  "tmr_c.lut_init.mixed": {
+   "total": 992,
+   "dev": 496,
+   "H1": 248,
+   "H2": 248
+  },
+  "tmr_c.lut_init.round": {
+   "total": 3008,
+   "dev": 1509,
+   "H1": 750,
+   "H2": 749
+  },
+  "tmr_c.lut_init.stage_xy": {
+   "total": 29440,
+   "dev": 14723,
+   "H1": 7359,
+   "H2": 7358
+  },
+  "tmr_c.lut_init.stage_z": {
+   "total": 12672,
+   "dev": 6356,
+   "H1": 3158,
+   "H2": 3158
+  },
+  "tmr_c.lut_init.voter": {
+   "total": 40288,
+   "dev": 20144,
+   "H1": 10072,
+   "H2": 10072
+  },
+  "tmr_c.routing.fold": {
+   "total": 2931,
+   "dev": 1467,
+   "H1": 732,
+   "H2": 732
+  },
+  "tmr_c.routing.round": {
+   "total": 3155,
+   "dev": 1579,
+   "H1": 788,
+   "H2": 788
+  },
+  "tmr_c.routing.stage_flags": {
+   "total": 3340,
+   "dev": 1683,
+   "H1": 831,
+   "H2": 826
+  },
+  "tmr_c.routing.stage_mixed": {
+   "total": 583,
+   "dev": 294,
+   "H1": 145,
+   "H2": 144
+  },
+  "tmr_c.routing.stage_xy": {
+   "total": 71833,
+   "dev": 35929,
+   "H1": 17955,
+   "H2": 17949
+  },
+  "tmr_c.routing.stage_z": {
+   "total": 30177,
+   "dev": 15093,
+   "H1": 7543,
+   "H2": 7541
+  },
+  "tmr_c.routing.voter": {
+   "total": 34764,
+   "dev": 17387,
+   "H1": 8689,
+   "H2": 8688
+  },
+  "tmr_diag.carry4.diag": {
+   "total": 82,
+   "dev": 42,
+   "H1": 20,
+   "H2": 20
+  },
+  "tmr_diag.clb_ff_mux.diag": {
+   "total": 1468,
+   "dev": 734,
+   "H1": 367,
+   "H2": 367
+  },
+  "tmr_diag.lut_init.diag": {
+   "total": 33984,
+   "dev": 16992,
+   "H1": 8496,
+   "H2": 8496
+  },
+  "tmr_diag.routing.ctrl_io": {
+   "total": 275,
+   "dev": 138,
+   "H1": 69,
+   "H2": 68
+  },
+  "tmr_diag.routing.diag": {
+   "total": 111458,
+   "dev": 55730,
+   "H1": 27864,
+   "H2": 27864
+  },
+  "tmr_vot.lut_init.terminal_voter": {
+   "total": 832,
+   "dev": 416,
+   "H1": 208,
+   "H2": 208
+  }
+ },
+ "by_class": {
+  "carry4": {
+   "dev": 1563,
+   "H1": 686,
+   "H2": 683
+  },
+  "clb_ff_mux": {
+   "dev": 12486,
+   "H1": 6087,
+   "H2": 5960
+  },
+  "lut_init": {
+   "dev": 148257,
+   "H1": 74035,
+   "H2": 74028
+  },
+  "routing": {
+   "dev": 300182,
+   "H1": 149993,
+   "H2": 149936
+  },
+  "unknown": {
+   "dev": 320,
+   "H1": 160,
+   "H2": 160
+  }
+ },
+ "by_domain": {
+  "board": {
+   "clb_ff_mux": {
+    "dev": 436,
+    "H1": 218,
+    "H2": 217
+   },
+   "routing": {
+    "dev": 18954,
+    "H1": 9475,
+    "H2": 9473
+   },
+   "unknown": {
+    "dev": 320,
+    "H1": 160,
+    "H2": 160
+   }
+  },
+  "board+shared+tmr_a+tmr_b+tmr_c": {
+   "routing": {
+    "dev": 5066,
+    "H1": 2532,
+    "H2": 2532
+   }
+  },
+  "shared": {
+   "routing": {
+    "dev": 296,
+    "H1": 147,
+    "H2": 147
+   }
+  },
+  "shared+tmr_vot": {
+   "clb_ff_mux": {
+    "dev": 66,
+    "H1": 32,
+    "H2": 31
+   }
+  },
+  "tmr_a": {
+   "carry4": {
+    "dev": 507,
+    "H1": 222,
+    "H2": 221
+   },
+   "clb_ff_mux": {
+    "dev": 3721,
+    "H1": 1792,
+    "H2": 1743
+   },
+   "lut_init": {
+    "dev": 43616,
+    "H1": 21777,
+    "H2": 21775
+   },
+   "routing": {
+    "dev": 76000,
+    "H1": 37969,
+    "H2": 37951
+   }
+  },
+  "tmr_b": {
+   "carry4": {
+    "dev": 507,
+    "H1": 222,
+    "H2": 221
+   },
+   "clb_ff_mux": {
+    "dev": 3741,
+    "H1": 1822,
+    "H2": 1789
+   },
+   "lut_init": {
+    "dev": 43619,
+    "H1": 21776,
+    "H2": 21773
+   },
+   "routing": {
+    "dev": 70566,
+    "H1": 35254,
+    "H2": 35233
+   }
+  },
+  "tmr_c": {
+   "carry4": {
+    "dev": 507,
+    "H1": 222,
+    "H2": 221
+   },
+   "clb_ff_mux": {
+    "dev": 3788,
+    "H1": 1856,
+    "H2": 1813
+   },
+   "lut_init": {
+    "dev": 43614,
+    "H1": 21778,
+    "H2": 21776
+   },
+   "routing": {
+    "dev": 73432,
+    "H1": 36683,
+    "H2": 36668
+   }
+  },
+  "tmr_diag": {
+   "carry4": {
+    "dev": 42,
+    "H1": 20,
+    "H2": 20
+   },
+   "clb_ff_mux": {
+    "dev": 734,
+    "H1": 367,
+    "H2": 367
+   },
+   "lut_init": {
+    "dev": 16992,
+    "H1": 8496,
+    "H2": 8496
+   },
+   "routing": {
+    "dev": 55868,
+    "H1": 27933,
+    "H2": 27932
+   }
+  },
+  "tmr_vot": {
+   "lut_init": {
+    "dev": 416,
+    "H1": 208,
+    "H2": 208
+   }
+  }
+ },
+ "by_lut_status": {
+  "addressable": {
+   "dev": 27845,
+   "H1": 13876,
+   "H2": 13872
+  },
+  "dead": {
+   "dev": 2640,
+   "H1": 1320,
+   "H2": 1320
+  },
+  "float0": {
+   "dev": 91932,
+   "H1": 45919,
+   "H2": 45916
+  },
+  "unread": {
+   "dev": 25840,
+   "H1": 12920,
+   "H2": 12920
+  }
+ },
+ "batch_keys": {
+  "u_repeat": "repeat subset = injected bits with u_repeat < r; r frozen before the dev campaign",
+  "u_uniform": "DUT-wide uniform batch = ascending u_uniform among the splits allowed at that time",
+  "control_batch": "non-essential bits of the DUT columns; outside the population and this split"
+ },
+ "holdout_guard": "mapping/holdout_guard.py: H1/H2 targets refused before the corresponding freeze tags (AGENTS.md rules unchanged)",
+ "critical_assumption": {
+  "float0_bits": 183767,
+  "lut_init_bits": 296320,
+  "share": 0.6202,
+  "text": "float0 LUT INIT bits produce errors only if an undriven LUT pin reads 0; the V2 calibration (D031) applies to the same device and flow"
+ },
+ "sibling_bits": "the 64 INIT bits of one LUT fall in different splits (strata are functional, not by LUT position); hold-out bits may only be used to instantiate a frozen model with their mapping and local structure, which is static information, not fault results",
+ "notes": [
+  "hold-out bits (H1, H2) get no fault simulation and no injection before the freeze tag (AGENTS.md); the TMR first batches (spec \u00a75) use dev bits only",
+  "the functional taxonomy is a first cut for the split; finer error-structure subclasses are analysis work and do not change this partition",
+  "lut_status 'addressable' / 'float0' rest on the assumption that an undriven LUT pin reads 1 (measured in the V2 mapping calibration, D031)"
+ ],
+ "judgement": {
+  "fails": [],
+  "verdict": "ok"
+ },
+ "subclasses_tc2d_py_sha256": "f197cceb5577ca338e156bc36458c89c1b82f75276c6efa19f6187de0db5af93"
+}

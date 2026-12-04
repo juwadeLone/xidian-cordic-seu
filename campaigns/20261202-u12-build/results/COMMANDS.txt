@@ -1,0 +1,48 @@
+# COMMANDS.txt — 20261202-u12-build 实际执行命令（UTC 2026-12-01）
+# 除注明外，实验室主机 shell 中的相对路径均以 /home/xdu/l/cordic_seu_wt/u12-build 为当前目录。
+
+## 0. 拉取、任务提交核对与工作树
+
+cd ~/l/cordic_seu
+git fetch origin
+TC=$(git log -1 --format=%H origin/unp12-v0 -- campaigns/20261202-u12-build/task); echo "task commit $TC"
+# observed: task commit 37954db7f80f5da82bb06929240786f2fd4bb9b5
+mkdir -p ~/l/cordic_seu_wt
+git worktree add ~/l/cordic_seu_wt/u12-build 37954db7f80f5da82bb06929240786f2fd4bb9b5
+cd ~/l/cordic_seu_wt/u12-build
+git rev-parse HEAD
+git status --short --branch
+sha256sum -c campaigns/20261202-u12-build/task/MANIFEST.sha256
+# manifest_rc=0; 34/34 entries OK (zh_CN locale printed “成功”)
+
+## 1. 主流程（只做 G1/G2；未做板上操作）
+
+R=campaigns/20261202-u12-build/results
+W=~/l/cordic_seu_work/20261202-u12-build
+mkdir -p "$R"
+bash scripts/run_u12_build.sh . "$R" "$W" c5ec0001 2>&1 | tee "$R/console.log"
+cat "$R/steps.log"
+# observed runner exit status: 0; final line: U12_BUILD DONE ok
+
+脚本内部实际执行的关键命令（由 scripts/run_u12_build.sh 记录和执行）：
+
+bash /home/xdu/l/cordic_seu_wt/u12-build/sim/run_u12_tb.sh /home/xdu/l/cordic_seu_work/20261202-u12-build/u12
+(cd /home/xdu/l/cordic_seu_work/20261202-u12-build && /tools/Xilinx/Vivado/2018.3/bin/vivado -mode batch -nojournal -log /home/xdu/l/cordic_seu_work/20261202-u12-build/build/build.log -source /home/xdu/l/cordic_seu_wt/u12-build/vivado/build_cseu_u12.tcl -tclargs /home/xdu/l/cordic_seu_wt/u12-build /home/xdu/l/cordic_seu_work/20261202-u12-build/build c5ec0001 24)
+
+## 2. 运行后的只读核对
+
+cat campaigns/20261202-u12-build/results/steps.log
+cat campaigns/20261202-u12-build/results/build/build_summary.txt
+cat campaigns/20261202-u12-build/results/build/region_check_summary.txt
+cat campaigns/20261202-u12-build/results/build/artifacts.sha256
+cat campaigns/20261202-u12-build/results/build/artifacts_path.txt
+wc -c campaigns/20261202-u12-build/results/build/build_log_critical.txt
+find campaigns/20261202-u12-build/results -type f -size +50M -printf '%P %s\n'
+B=$(cat campaigns/20261202-u12-build/results/build/artifacts_path.txt)
+(cd "$B" && sha256sum -c /home/xdu/l/cordic_seu_wt/u12-build/campaigns/20261202-u12-build/results/build/artifacts.sha256)
+# bit/ebd/ebc/routed dcp hashes all matched; binaries stayed in the host build directory
+
+## 3. 结果清单重建（写完 RESULT.md / SOURCE.txt / COMMANDS.txt 且 tee 退出后执行）
+
+R=campaigns/20261202-u12-build/results
+( cd "$R" && find . -type f ! -name MANIFEST.sha256 | LC_ALL=C sort | sed 's|^\./||' | xargs -r -d '\n' sha256sum ) > "$R/MANIFEST.sha256"

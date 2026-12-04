@@ -1,0 +1,399 @@
+{
+ "n": 5000,
+ "n_confirmed": 4994,
+ "n_unconfirmed": 6,
+ "post_health": 4996,
+ "reprograms": 4,
+ "labels": {
+  "T": 1378,
+  "N": 3477,
+  "A": 120,
+  "F_alarm": 11,
+  "F_silent": 8,
+  "U": 6
+ },
+ "thresholds": {
+  "0": {
+   "k": 19,
+   "n": 4994,
+   "rate": 0.0038045654785742893,
+   "ci": [
+    0.0024370648930387984,
+    0.005934841091863565
+   ],
+   "xs": 1729,
+   "xs_ci": [
+    1107,
+    2697
+   ]
+  },
+  "2": {
+   "k": 16,
+   "n": 4994,
+   "rate": 0.0032038446135362435,
+   "ci": [
+    0.0019730966499049915,
+    0.005198291061371345
+   ],
+   "xs": 1456,
+   "xs_ci": [
+    897,
+    2362
+   ]
+  },
+  "32": {
+   "k": 8,
+   "n": 4994,
+   "rate": 0.0016019223067681217,
+   "ci": [
+    0.0008119497382854584,
+    0.003158055909988142
+   ],
+   "xs": 728,
+   "xs_ci": [
+    369,
+    1435
+   ]
+  }
+ },
+ "t_detail": {
+  "nstage": {
+   "1": 1362,
+   "2": 12,
+   "0": 4
+  },
+  "st12_iso_bad0": 74
+ },
+ "a_bad0": 120,
+ "a_total": 120,
+ "by_class": {
+  "carry4": {
+   "N": 8,
+   "T": 7,
+   "F_silent": 1
+  },
+  "clb_ff_mux": {
+   "N": 86,
+   "T": 46,
+   "A": 1,
+   "U": 3,
+   "F_alarm": 3
+  },
+  "lut_init": {
+   "N": 1514,
+   "T": 428,
+   "A": 26,
+   "F_alarm": 1,
+   "F_silent": 2
+  },
+  "routing": {
+   "T": 897,
+   "N": 1869,
+   "A": 93,
+   "F_silent": 5,
+   "F_alarm": 7,
+   "U": 3
+  }
+ },
+ "by_group": {
+  "cmp": {
+   "A": 69,
+   "T": 60,
+   "N": 86,
+   "F_alarm": 1
+  },
+  "ctrl": {
+   "N": 487,
+   "A": 14,
+   "T": 10,
+   "U": 4,
+   "F_alarm": 1
+  },
+  "fold": {
+   "N": 37,
+   "A": 4,
+   "F_alarm": 7,
+   "T": 3,
+   "F_silent": 1
+  },
+  "mixed": {
+   "N": 3,
+   "T": 1
+  },
+  "output": {
+   "N": 271,
+   "F_silent": 1
+  },
+  "rb": {
+   "T": 1,
+   "N": 19
+  },
+  "stage_add": {
+   "N": 874,
+   "T": 261,
+   "F_silent": 2
+  },
+  "stage_byp": {
+   "T": 668,
+   "N": 967,
+   "F_silent": 3
+  },
+  "stage_mixed": {
+   "N": 36,
+   "T": 40
+  },
+  "stage_reg": {
+   "N": 520,
+   "T": 184,
+   "A": 24,
+   "U": 2,
+   "F_silent": 1
+  },
+  "stage_sig": {
+   "N": 168,
+   "T": 149
+  },
+  "top_other": {
+   "N": 9,
+   "A": 9,
+   "T": 1,
+   "F_alarm": 2
+  }
+ },
+ "fisher": {
+  "v4P-v2": {
+   "gt0_p": 0.08374396072336537,
+   "gt32_p": 0.24374372858082735
+  },
+  "v4P-v1": {
+   "gt0_p": 2.971029938470747e-11,
+   "gt32_p": 9.587477511071756e-07
+  },
+  "RSR v3.2": {
+   "gt0_p": 2.669252773893636e-22,
+   "gt32_p": 3.128982968683716e-06
+  },
+  "Sc-D": {
+   "gt0_p": 2.215209382033915e-14,
+   "gt32_p": 0.0002865100366010777
+  },
+  "TMR-D": {
+   "gt0_p": 8.442398741340139e-37
+  },
+  "Tc2-D": {
+   "gt0_p": 3.944104987286797e-05
+  }
+ },
+ "ebits": 454395,
+ "f_shots": [
+  {
+   "shot": "v4p4_01994",
+   "sem_n": "C004203780",
+   "group": "fold",
+   "maxerr": 1889,
+   "bad": 458,
+   "bad32": 455,
+   "mis_A": 299,
+   "label": "F_alarm",
+   "alarm_why": "rmax"
+  },
+  {
+   "shot": "v4p4_03304",
+   "sem_n": "C00408A6D4",
+   "group": "stage_reg",
+   "maxerr": 1024,
+   "bad": 2711,
+   "bad32": 2711,
+   "mis_A": 0,
+   "label": "F_silent",
+   "alarm_why": "-"
+  },
+  {
+   "shot": "v4p4_02663",
+   "sem_n": "C0041773CA",
+   "group": "stage_byp",
+   "maxerr": 126,
+   "bad": 1,
+   "bad32": 1,
+   "mis_A": 0,
+   "label": "F_silent",
+   "alarm_why": "-"
+  },
+  {
+   "shot": "v4p4_01816",
+   "sem_n": "C0041ED736",
+   "group": "fold",
+   "maxerr": 104,
+   "bad": 4096,
+   "bad32": 3272,
+   "mis_A": 302,
+   "label": "F_alarm",
+   "alarm_why": "rmax"
+  },
+  {
+   "shot": "v4p4_04643",
+   "sem_n": "C00421140E",
+   "group": "fold",
+   "maxerr": 104,
+   "bad": 4096,
+   "bad32": 3268,
+   "mis_A": 440,
+   "label": "F_alarm",
+   "alarm_why": "rmax"
+  },
+  {
+   "shot": "v4p4_02812",
+   "sem_n": "C00420372A",
+   "group": "fold",
+   "maxerr": 54,
+   "bad": 4224,
+   "bad32": 2324,
+   "mis_A": 303,
+   "label": "F_alarm",
+   "alarm_why": "rmax"
+  },
+  {
+   "shot": "v4p4_02949",
+   "sem_n": "C0041EB74B",
+   "group": "top_other",
+   "maxerr": 54,
+   "bad": 4096,
+   "bad32": 2256,
+   "mis_A": 300,
+   "label": "F_alarm",
+   "alarm_why": "rmax"
+  },
+  {
+   "shot": "v4p4_03596",
+   "sem_n": "C00423462C",
+   "group": "top_other",
+   "maxerr": 54,
+   "bad": 4096,
+   "bad32": 2252,
+   "mis_A": 315,
+   "label": "F_alarm",
+   "alarm_why": "rmax"
+  },
+  {
+   "shot": "v4p4_00642",
+   "sem_n": "C0041D119C",
+   "group": "stage_add",
+   "maxerr": 17,
+   "bad": 5632,
+   "bad32": 0,
+   "mis_A": 128,
+   "label": "F_silent",
+   "alarm_why": "-"
+  },
+  {
+   "shot": "v4p4_01765",
+   "sem_n": "C00418733A",
+   "group": "stage_byp",
+   "maxerr": 16,
+   "bad": 1352,
+   "bad32": 0,
+   "mis_A": 61,
+   "label": "F_silent",
+   "alarm_why": "-"
+  },
+  {
+   "shot": "v4p4_02767",
+   "sem_n": "C00409A2B0",
+   "group": "stage_add",
+   "maxerr": 8,
+   "bad": 702,
+   "bad32": 0,
+   "mis_A": 0,
+   "label": "F_silent",
+   "alarm_why": "-"
+  },
+  {
+   "shot": "v4p4_03378",
+   "sem_n": "C0042036F4",
+   "group": "fold",
+   "maxerr": 8,
+   "bad": 972,
+   "bad32": 0,
+   "mis_A": 67,
+   "label": "F_alarm",
+   "alarm_why": "rmax"
+  },
+  {
+   "shot": "v4p4_03879",
+   "sem_n": "C0042036EE",
+   "group": "fold",
+   "maxerr": 8,
+   "bad": 1944,
+   "bad32": 0,
+   "mis_A": 0,
+   "label": "F_silent",
+   "alarm_why": "-"
+  },
+  {
+   "shot": "v4p4_01417",
+   "sem_n": "C0041E66EF",
+   "group": "fold",
+   "maxerr": 6,
+   "bad": 1980,
+   "bad32": 0,
+   "mis_A": 201,
+   "label": "F_alarm",
+   "alarm_why": "rmax"
+  },
+  {
+   "shot": "v4p4_01849",
+   "sem_n": "C0040AE228",
+   "group": "stage_byp",
+   "maxerr": 6,
+   "bad": 6,
+   "bad32": 0,
+   "mis_A": 1,
+   "label": "F_silent",
+   "alarm_why": "-"
+  },
+  {
+   "shot": "v4p4_02712",
+   "sem_n": "C0041F044D",
+   "group": "fold",
+   "maxerr": 6,
+   "bad": 1625,
+   "bad32": 0,
+   "mis_A": 225,
+   "label": "F_alarm",
+   "alarm_why": "rmax"
+  },
+  {
+   "shot": "v4p4_00358",
+   "sem_n": "C004177A73",
+   "group": "cmp",
+   "maxerr": 2,
+   "bad": 5678,
+   "bad32": 0,
+   "mis_A": 22,
+   "label": "F_alarm",
+   "alarm_why": "rmax"
+  },
+  {
+   "shot": "v4p4_01312",
+   "sem_n": "C00410A8D0",
+   "group": "output",
+   "maxerr": 2,
+   "bad": 4141,
+   "bad32": 0,
+   "mis_A": 0,
+   "label": "F_silent",
+   "alarm_why": "-"
+  },
+  {
+   "shot": "v4p4_03093",
+   "sem_n": "C0041EE9E1",
+   "group": "ctrl",
+   "maxerr": 2,
+   "bad": 1798,
+   "bad32": 0,
+   "mis_A": 0,
+   "label": "F_alarm",
+   "alarm_why": "rmax"
+  }
+ ]
+}

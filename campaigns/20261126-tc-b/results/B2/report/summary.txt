@@ -1,0 +1,41 @@
+pairs /home/xdu/l/cordic_seu_tmr12_src/campaigns/20261126-tc-b/task/pairs/phase_b_pairs.tsv runs 36..800  golden raw sha256 161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+cell     pairs    OK  FAIL  F>32  Flen     U  not_injected  not_run
+X-TT       333   311    22     5     0     0             0        0
+X-TN        50    50     0     0     0     0             0        0
+C-TT        48    48     0     0     0     0             0        0
+V           97    97     0     0     0     0             0        0
+D-TT        94    94     0     0     0     0             0        0
+D-TN        94    94     0     0     0     0             0        0
+NN          49    49     0     0     0     0             0        0
+## FAIL (22)
+  tc2b_041 X-TT C00439DBC5(tmr_b 5)+C0050A8BEC(tmr_a 5) r2 flags 0040 dis 21712 max_abs 33 gt32 1
+  tc2b_133 X-TT C004454AA0(tmr_b 3)+C004420A42(tmr_a 3) r2 flags 0030 dis 18234 max_abs 99 gt32 1
+  tc2b_166 X-TT C001EC075F(tmr_c 4)+C00515AB3A(tmr_a 4) r2 flags 0020 dis 14452 max_abs 1 gt32 0
+  tc2b_203 X-TT C001E98666(tmr_c 8)+C004FE9A82(tmr_a 8) r2 flags 0600 dis 8216 max_abs 2 gt32 0
+  tc2b_243 X-TT C004F96C00(tmr_a 7)+C001E83B34(tmr_c 7) r2 flags 0100 dis 416 max_abs 1 gt32 0
+  tc2b_245 X-TT C0043B1921(tmr_a 7)+C001DCCBC6(tmr_c 7) r2 flags 0300 dis 17601 max_abs 12 gt32 0
+  tc2b_293 X-TT C0050CEBD7(tmr_a 9)+C001EAEA11(tmr_c 9) r2 flags 0400 dis 10504 max_abs 512 gt32 1
+  tc2b_310 X-TT C001EE4153(tmr_c 8)+C00442BA27(tmr_b 8) r2 flags 0200 dis 18520 max_abs 1 gt32 0
+  tc2b_312 X-TT C001DCCBC6(tmr_c 7)+C004F85BD6(tmr_a 7) r2 flags 0100 dis 17508 max_abs 4 gt32 0
+  tc2b_336 X-TT C001EA296A(tmr_c 9)+C004410780(tmr_b 9) r2 flags 0400 dis 8920 max_abs 1 gt32 0
+  tc2b_391 X-TT C0050E3C18(tmr_a 8)+C001EE4153(tmr_c 8) r2 flags 0200 dis 19328 max_abs 2 gt32 0
+  tc2b_479 X-TT C00448ABFD(tmr_b 3)+C001EE194A(tmr_c 3) r2 flags 0030 dis 23562 max_abs 257 gt32 1
+  tc2b_571 X-TT C004FE9A82(tmr_a 8)+C001ED5165(tmr_c 8) r2 flags 0200 dis 16524 max_abs 1 gt32 0
+  tc2b_590 X-TT C001E79A12(tmr_c 9)+C00510FC42(tmr_a 9) r2 flags 0400 dis 29008 max_abs 3 gt32 0
+  tc2b_610 X-TT C0043E28E7(tmr_b 7)+C00443A1C6(tmr_a 7) r2 flags 0300 dis 16980 max_abs 4 gt32 0
+  tc2b_678 X-TT C004FFAA60(tmr_a 6)+C004391A9D(tmr_b 6) r2 flags 0080 dis 23860 max_abs 1 gt32 0
+  tc2b_709 X-TT C004397AE3(tmr_b 6)+C005059AAE(tmr_a 6) r2 flags 0080 dis 21940 max_abs 1 gt32 0
+  tc2b_722 X-TT C00433D542(tmr_a 8)+C001E761BF(tmr_c 8) r2 flags 0600 dis 16331 max_abs 12 gt32 0
+  tc2b_724 X-TT C00507FC55(tmr_a 10)+C00445B540(tmr_b 10) r2 flags 0800 dis 14444 max_abs 1 gt32 0
+  tc2b_735 X-TT C0043BC953(tmr_b 9)+C00448D793(tmr_a 9) r2 flags 0c00 dis 25119 max_abs 2 gt32 0
+  tc2b_756 X-TT C004414A80(tmr_b 3)+C005156B8A(tmr_a 3) r2 flags 0010 dis 28169 max_abs 2 gt32 0
+  tc2b_788 X-TT C00517FBF5(tmr_a 2)+C00447FA26(tmr_b 2) r2 flags 0008 dis 18220 max_abs 530 gt32 1
+## U (0)
+## not_injected (0)
+## replication_mismatch (0)
+## r1_flags_ne_phase_a (0)
+## repair_report_other (0)
+## obs_ne_samples (0)
+## U reasons: none
+## notes (0)
+TC2D_PHASE_B_LEDGER pairs 765 OK 743 FAIL 22 U 0 not_injected 0 not_run 0

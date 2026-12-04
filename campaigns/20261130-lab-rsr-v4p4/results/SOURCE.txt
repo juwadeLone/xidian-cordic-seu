@@ -1,0 +1,6 @@
+archive purpose: author review of RSR v4P v4 on another machine; NOT a controlled task-card experiment
+source workspace (not a git repo): /home/xdu/JuWade_research/cordic_error/rsr_v4p/
+code archived byte-for-byte at: rsr-v0 52c18354e (rsr_v4p/)
+DUT rtl sha256: 23ff35b17a49396d4b47ccc6dfa8159bb6e0e15de36af78103bc7e6729dfcfc2  cordic_sin_rsr_v4p_v4.sv
+snapshot taken: 2026-11-30T02:26Z-ish; phase A still running on the host at archive time
+archiving commit: 715cbb5d9abd73c249997ccda200644b62623769 (lab, pre-commit of this directory)

@@ -1,0 +1,21 @@
+pairs /home/xdu/l/cordic_seu_tmr12_src/campaigns/20261126-tc-b/task/pairs/phase_b_pairs.tsv runs 1..35  golden raw sha256 161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773
+cell     pairs    OK  FAIL  F>32  Flen     U  not_injected  not_run
+X-TT        17    14     3     1     0     0             0        0
+C-TT         2     2     0     0     0     0             0        0
+V            3     3     0     0     0     0             0        0
+D-TT         6     6     0     0     0     0             0        0
+D-TN         6     6     0     0     0     0             0        0
+NN           1     1     0     0     0     0             0        0
+## FAIL (3)
+  tc2b_009 X-TT C004418B6A(tmr_b 3)+C005157BB5(tmr_a 3) r2 flags 0030 dis 18121 max_abs 249 gt32 1
+  tc2b_011 X-TT C001E9D144(tmr_c 8)+C0043AF0E5(tmr_a 8) r2 flags 0600 dis 16806 max_abs 16 gt32 0
+  tc2b_017 X-TT C001DCBBCD(tmr_c 7)+C00500EB54(tmr_a 7) r2 flags 0100 dis 10706 max_abs 21 gt32 0
+## U (0)
+## not_injected (0)
+## replication_mismatch (0)
+## r1_flags_ne_phase_a (0)
+## repair_report_other (0)
+## obs_ne_samples (0)
+## U reasons: none
+## notes (0)
+TC2D_PHASE_B_LEDGER pairs 35 OK 32 FAIL 3 U 0 not_injected 0 not_run 0

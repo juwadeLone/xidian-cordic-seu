@@ -1,0 +1,90 @@
+{
+  "n_done": 5000,
+  "n_confirmed": 4994,
+  "n_unconfirmed": 6,
+  "labels": {
+    "A": 120,
+    "F_alarm": 11,
+    "F_silent": 8,
+    "N": 3477,
+    "T": 1378,
+    "U": 6
+  },
+  "classes": {
+    "HANG": 4,
+    "REPAIR_UNCONFIRMED": 2,
+    "WRONG": 8,
+    "alarm": 131,
+    "clean-other": 307,
+    "latent": 3481,
+    "right": 1063,
+    "right+1": 4
+  },
+  "F_total": 19,
+  "F_rate": 0.0038045654785742893,
+  "by_group": {
+    "cmp": {
+      "A": 69,
+      "F_alarm": 1,
+      "N": 86,
+      "T": 60
+    },
+    "ctrl": {
+      "A": 14,
+      "F_alarm": 1,
+      "N": 487,
+      "T": 10,
+      "U": 4
+    },
+    "fold": {
+      "A": 4,
+      "F_alarm": 7,
+      "F_silent": 1,
+      "N": 37,
+      "T": 3
+    },
+    "mixed": {
+      "N": 3,
+      "T": 1
+    },
+    "output": {
+      "F_silent": 1,
+      "N": 271
+    },
+    "rb": {
+      "N": 19,
+      "T": 1
+    },
+    "stage_add": {
+      "F_silent": 2,
+      "N": 874,
+      "T": 261
+    },
+    "stage_byp": {
+      "F_silent": 3,
+      "N": 967,
+      "T": 668
+    },
+    "stage_mixed": {
+      "N": 36,
+      "T": 40
+    },
+    "stage_reg": {
+      "A": 24,
+      "F_silent": 1,
+      "N": 520,
+      "T": 184,
+      "U": 2
+    },
+    "stage_sig": {
+      "N": 168,
+      "T": 149
+    },
+    "top_other": {
+      "A": 9,
+      "F_alarm": 2,
+      "N": 9,
+      "T": 1
+    }
+  }
+}

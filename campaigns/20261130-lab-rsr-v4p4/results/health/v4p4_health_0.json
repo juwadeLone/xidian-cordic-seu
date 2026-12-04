@@ -1,0 +1,653 @@
+{
+ "i": 0,
+ "ts": "2026-11-29T13:24:38+00:00",
+ "stim_sha256": "268d3dc03972b1119db7d72bf1b0fd044c77fac562b14eae2c3b995e62b28d52",
+ "n_slots": 30186,
+ "n_valid": 29016,
+ "r_max": 2,
+ "dwell": 16,
+ "drain": 23,
+ "udp": "enp4s0",
+ "ping": {
+  "magic": "CSER",
+  "version": 5,
+  "iterations": 13,
+  "out_width": 12,
+  "latency": 16,
+  "usr_access": "c5e94004",
+  "dna": "048752044e16854",
+  "dna_valid": true,
+  "stim_aw": 16,
+  "out_aw": 16,
+  "baud_div": 868,
+  "clk_mhz": 100
+ },
+ "run_en0": {
+  "summary": {
+   "n_in": 29016,
+   "n_out": 29016,
+   "mismatch": 0,
+   "lat_err": 0,
+   "underflow": 0,
+   "ce_count": 30210,
+   "clk_count": 30210,
+   "crc": "ce6742f4",
+   "out_words": 29016,
+   "fifo_ovf": false,
+   "out_ovf": false
+  },
+  "stat": {
+   "mask": 0,
+   "pos": 0,
+   "roving": true,
+   "cmp": 0,
+   "mis": 0,
+   "notready": 0,
+   "nevents": 0,
+   "ev_ovf": false,
+   "evq_ovf": false,
+   "src": 0,
+   "alarm": false
+  },
+  "events": [],
+  "n_out": 29016,
+  "udp": {
+   "resends": 0,
+   "rdout_fallback_words": 0,
+   "primary_missing_words": 0,
+   "udp_uart_equal": true
+  },
+  "model": {
+   "pipe_empty": true,
+   "m": 1,
+   "steps": 30210,
+   "n_in": 29016,
+   "n_launch": 29016,
+   "cmp": 0,
+   "mis": 0,
+   "notready": 0,
+   "events": [],
+   "mask": 0,
+   "pos": 0,
+   "roving": true,
+   "alarm": false,
+   "n_active": 13,
+   "en": 0,
+   "latencies": [
+    16
+   ]
+  }
+ },
+ "run_en1": {
+  "summary": {
+   "n_in": 29016,
+   "n_out": 29016,
+   "mismatch": 0,
+   "lat_err": 0,
+   "underflow": 0,
+   "ce_count": 32125,
+   "clk_count": 32125,
+   "crc": "1ed7df00",
+   "out_words": 29016,
+   "fifo_ovf": false,
+   "out_ovf": false
+  },
+  "stat": {
+   "mask": 0,
+   "pos": 3,
+   "roving": true,
+   "cmp": 30204,
+   "mis": 0,
+   "notready": 1921,
+   "nevents": 0,
+   "ev_ovf": false,
+   "evq_ovf": false,
+   "src": 0,
+   "alarm": false
+  },
+  "events": [],
+  "n_out": 29016,
+  "udp": {
+   "resends": 0,
+   "rdout_fallback_words": 0,
+   "primary_missing_words": 0
+  },
+  "model": {
+   "pipe_empty": true,
+   "m": 1,
+   "steps": 32125,
+   "n_in": 29016,
+   "n_launch": 29016,
+   "cmp": 30204,
+   "mis": 0,
+   "notready": 1921,
+   "events": [],
+   "mask": 0,
+   "pos": 3,
+   "roving": true,
+   "alarm": false,
+   "n_active": 12,
+   "en": 1,
+   "latencies": [
+    15
+   ]
+  }
+ },
+ "run_en1_m3": {
+  "summary": {
+   "n_in": 29016,
+   "n_out": 29016,
+   "mismatch": 0,
+   "lat_err": 0,
+   "underflow": 0,
+   "ce_count": 32128,
+   "clk_count": 96382,
+   "crc": "c5a3e6af",
+   "out_words": 29016,
+   "fifo_ovf": false,
+   "out_ovf": false
+  },
+  "stat": {
+   "mask": 0,
+   "pos": 6,
+   "roving": true,
+   "cmp": 30207,
+   "mis": 0,
+   "notready": 1921,
+   "nevents": 0,
+   "ev_ovf": false,
+   "evq_ovf": false,
+   "src": 0,
+   "alarm": false
+  },
+  "events": [],
+  "n_out": 29016,
+  "udp": {
+   "resends": 0,
+   "rdout_fallback_words": 0,
+   "primary_missing_words": 0
+  },
+  "model": {
+   "pipe_empty": true,
+   "m": 3,
+   "steps": 32128,
+   "n_in": 29016,
+   "n_launch": 29016,
+   "cmp": 30207,
+   "mis": 0,
+   "notready": 1921,
+   "events": [],
+   "mask": 0,
+   "pos": 6,
+   "roving": true,
+   "alarm": false,
+   "n_active": 12,
+   "en": 1,
+   "latencies": [
+    15
+   ]
+  }
+ },
+ "run_mask5": {
+  "summary": {
+   "n_in": 29016,
+   "n_out": 29016,
+   "mismatch": 0,
+   "lat_err": 0,
+   "underflow": 0,
+   "ce_count": 32128,
+   "clk_count": 32128,
+   "crc": "d86cabbd",
+   "out_words": 29016,
+   "fifo_ovf": false,
+   "out_ovf": false
+  },
+  "stat": {
+   "mask": 32,
+   "pos": 8,
+   "roving": true,
+   "cmp": 30205,
+   "mis": 0,
+   "notready": 1924,
+   "nevents": 0,
+   "ev_ovf": false,
+   "evq_ovf": false,
+   "src": 0,
+   "alarm": false
+  },
+  "events": [],
+  "n_out": 29016,
+  "udp": {
+   "resends": 0,
+   "rdout_fallback_words": 0,
+   "primary_missing_words": 0
+  },
+  "model": {
+   "pipe_empty": true,
+   "m": 1,
+   "steps": 32128,
+   "n_in": 29016,
+   "n_launch": 29016,
+   "cmp": 30205,
+   "mis": 0,
+   "notready": 1924,
+   "events": [],
+   "mask": 32,
+   "pos": 8,
+   "roving": true,
+   "alarm": false,
+   "n_active": 11,
+   "en": 1,
+   "latencies": [
+    14
+   ]
+  }
+ },
+ "run_mask0": {
+  "summary": {
+   "n_in": 29016,
+   "n_out": 29016,
+   "mismatch": 0,
+   "lat_err": 0,
+   "underflow": 0,
+   "ce_count": 32128,
+   "clk_count": 32128,
+   "crc": "d86cabbd",
+   "out_words": 29016,
+   "fifo_ovf": false,
+   "out_ovf": false
+  },
+  "stat": {
+   "mask": 1,
+   "pos": 8,
+   "roving": true,
+   "cmp": 30205,
+   "mis": 0,
+   "notready": 1924,
+   "nevents": 0,
+   "ev_ovf": false,
+   "evq_ovf": false,
+   "src": 0,
+   "alarm": false
+  },
+  "events": [],
+  "n_out": 29016,
+  "udp": {
+   "resends": 0,
+   "rdout_fallback_words": 0,
+   "primary_missing_words": 0
+  },
+  "model": {
+   "pipe_empty": true,
+   "m": 1,
+   "steps": 32128,
+   "n_in": 29016,
+   "n_launch": 29016,
+   "cmp": 30205,
+   "mis": 0,
+   "notready": 1924,
+   "events": [],
+   "mask": 1,
+   "pos": 8,
+   "roving": true,
+   "alarm": false,
+   "n_active": 11,
+   "en": 1,
+   "latencies": [
+    14
+   ]
+  }
+ },
+ "run_mask12": {
+  "summary": {
+   "n_in": 29016,
+   "n_out": 29016,
+   "mismatch": 0,
+   "lat_err": 0,
+   "underflow": 0,
+   "ce_count": 32128,
+   "clk_count": 32128,
+   "crc": "d86cabbd",
+   "out_words": 29016,
+   "fifo_ovf": false,
+   "out_ovf": false
+  },
+  "stat": {
+   "mask": 4096,
+   "pos": 7,
+   "roving": true,
+   "cmp": 30205,
+   "mis": 0,
+   "notready": 1924,
+   "nevents": 0,
+   "ev_ovf": false,
+   "evq_ovf": false,
+   "src": 0,
+   "alarm": false
+  },
+  "events": [],
+  "n_out": 29016,
+  "udp": {
+   "resends": 0,
+   "rdout_fallback_words": 0,
+   "primary_missing_words": 0
+  },
+  "model": {
+   "pipe_empty": true,
+   "m": 1,
+   "steps": 32128,
+   "n_in": 29016,
+   "n_launch": 29016,
+   "cmp": 30205,
+   "mis": 0,
+   "notready": 1924,
+   "events": [],
+   "mask": 4096,
+   "pos": 7,
+   "roving": true,
+   "alarm": false,
+   "n_active": 11,
+   "en": 1,
+   "latencies": [
+    14
+   ]
+  }
+ },
+ "run_mask0_12": {
+  "summary": {
+   "n_in": 29016,
+   "n_out": 29016,
+   "mismatch": 0,
+   "lat_err": 0,
+   "underflow": 0,
+   "ce_count": 32128,
+   "clk_count": 32128,
+   "crc": "63a7ec69",
+   "out_words": 29016,
+   "fifo_ovf": false,
+   "out_ovf": false
+  },
+  "stat": {
+   "mask": 4097,
+   "pos": 6,
+   "roving": true,
+   "cmp": 30205,
+   "mis": 0,
+   "notready": 1924,
+   "nevents": 0,
+   "ev_ovf": false,
+   "evq_ovf": false,
+   "src": 0,
+   "alarm": false
+  },
+  "events": [],
+  "n_out": 29016,
+  "udp": {
+   "resends": 0,
+   "rdout_fallback_words": 0,
+   "primary_missing_words": 0
+  },
+  "model": {
+   "pipe_empty": true,
+   "m": 1,
+   "steps": 32128,
+   "n_in": 29016,
+   "n_launch": 29016,
+   "cmp": 30205,
+   "mis": 0,
+   "notready": 1924,
+   "events": [],
+   "mask": 4097,
+   "pos": 6,
+   "roving": true,
+   "alarm": false,
+   "n_active": 10,
+   "en": 1,
+   "latencies": [
+    13
+   ]
+  }
+ },
+ "run_mask0_12_m3": {
+  "summary": {
+   "n_in": 29016,
+   "n_out": 29016,
+   "mismatch": 0,
+   "lat_err": 0,
+   "underflow": 0,
+   "ce_count": 32128,
+   "clk_count": 96382,
+   "crc": "0d99de52",
+   "out_words": 29016,
+   "fifo_ovf": false,
+   "out_ovf": false
+  },
+  "stat": {
+   "mask": 4097,
+   "pos": 9,
+   "roving": true,
+   "cmp": 30207,
+   "mis": 0,
+   "notready": 1921,
+   "nevents": 0,
+   "ev_ovf": false,
+   "evq_ovf": false,
+   "src": 0,
+   "alarm": false
+  },
+  "events": [],
+  "n_out": 29016,
+  "udp": {
+   "resends": 0,
+   "rdout_fallback_words": 0,
+   "primary_missing_words": 0
+  },
+  "model": {
+   "pipe_empty": true,
+   "m": 3,
+   "steps": 32128,
+   "n_in": 29016,
+   "n_launch": 29016,
+   "cmp": 30207,
+   "mis": 0,
+   "notready": 1921,
+   "events": [],
+   "mask": 4097,
+   "pos": 9,
+   "roving": true,
+   "alarm": false,
+   "n_active": 10,
+   "en": 1,
+   "latencies": [
+    13
+   ]
+  }
+ },
+ "run_mask3_9": {
+  "summary": {
+   "n_in": 29016,
+   "n_out": 29016,
+   "mismatch": 0,
+   "lat_err": 0,
+   "underflow": 0,
+   "ce_count": 32128,
+   "clk_count": 32128,
+   "crc": "63a7ec69",
+   "out_words": 29016,
+   "fifo_ovf": false,
+   "out_ovf": false
+  },
+  "stat": {
+   "mask": 520,
+   "pos": 6,
+   "roving": true,
+   "cmp": 30205,
+   "mis": 0,
+   "notready": 1924,
+   "nevents": 0,
+   "ev_ovf": false,
+   "evq_ovf": false,
+   "src": 0,
+   "alarm": false
+  },
+  "events": [],
+  "n_out": 29016,
+  "udp": {
+   "resends": 0,
+   "rdout_fallback_words": 0,
+   "primary_missing_words": 0
+  },
+  "model": {
+   "pipe_empty": true,
+   "m": 1,
+   "steps": 32128,
+   "n_in": 29016,
+   "n_launch": 29016,
+   "cmp": 30205,
+   "mis": 0,
+   "notready": 1924,
+   "events": [],
+   "mask": 520,
+   "pos": 6,
+   "roving": true,
+   "alarm": false,
+   "n_active": 10,
+   "en": 1,
+   "latencies": [
+    13
+   ]
+  }
+ },
+ "run_mask3_6_9": {
+  "summary": {
+   "n_in": 29016,
+   "n_out": 29016,
+   "mismatch": 0,
+   "lat_err": 0,
+   "underflow": 0,
+   "ce_count": 30213,
+   "clk_count": 30213,
+   "crc": "3b96530e",
+   "out_words": 29016,
+   "fifo_ovf": false,
+   "out_ovf": false
+  },
+  "stat": {
+   "mask": 584,
+   "pos": 0,
+   "roving": false,
+   "cmp": 0,
+   "mis": 0,
+   "notready": 3,
+   "nevents": 0,
+   "ev_ovf": false,
+   "evq_ovf": false,
+   "src": 0,
+   "alarm": false
+  },
+  "events": [],
+  "n_out": 29016,
+  "udp": {
+   "resends": 0,
+   "rdout_fallback_words": 0,
+   "primary_missing_words": 0
+  },
+  "model": {
+   "pipe_empty": true,
+   "m": 1,
+   "steps": 30213,
+   "n_in": 29016,
+   "n_launch": 29016,
+   "cmp": 0,
+   "mis": 0,
+   "notready": 3,
+   "events": [],
+   "mask": 584,
+   "pos": 0,
+   "roving": false,
+   "alarm": false,
+   "n_active": 10,
+   "en": 1,
+   "latencies": [
+    13
+   ]
+  }
+ },
+ "run_recover": {
+  "summary": {
+   "n_in": 29016,
+   "n_out": 29016,
+   "mismatch": 0,
+   "lat_err": 0,
+   "underflow": 0,
+   "ce_count": 32125,
+   "clk_count": 32125,
+   "crc": "1ed7df00",
+   "out_words": 29016,
+   "fifo_ovf": false,
+   "out_ovf": false
+  },
+  "stat": {
+   "mask": 0,
+   "pos": 3,
+   "roving": true,
+   "cmp": 30204,
+   "mis": 0,
+   "notready": 1921,
+   "nevents": 0,
+   "ev_ovf": false,
+   "evq_ovf": false,
+   "src": 0,
+   "alarm": false
+  },
+  "events": [],
+  "n_out": 29016,
+  "udp": {
+   "resends": 0,
+   "rdout_fallback_words": 0,
+   "primary_missing_words": 0
+  },
+  "model": {
+   "pipe_empty": true,
+   "m": 1,
+   "steps": 32125,
+   "n_in": 29016,
+   "n_launch": 29016,
+   "cmp": 30204,
+   "mis": 0,
+   "notready": 1921,
+   "events": [],
+   "mask": 0,
+   "pos": 3,
+   "roving": true,
+   "alarm": false,
+   "n_active": 12,
+   "en": 1,
+   "latencies": [
+    15
+   ]
+  }
+ },
+ "rsr_sent_nak": [
+  22,
+  "unknown command"
+ ],
+ "sem_S": "X7_SEM_V4_1\rSC 01\rFS 09\rICAP OK\rRDBK OK\rINIT OK\rSC 02\rO> S\rMF 00005AE1\rSN 00\rSC 02\rFC 00\rFS 09\rO> ",
+ "status": {
+  "initialization": false,
+  "observation": true,
+  "correction": false,
+  "classification": false,
+  "injection": false,
+  "essential": false,
+  "uncorrectable": false,
+  "sem_idle": false,
+  "heartbeat_seen": true,
+  "run_busy": false,
+  "sem_fifo_ovf": false,
+  "rx_dropped": false,
+  "sem_timeout": false,
+  "dna_valid": true
+ },
+ "fails": []
+}

@@ -1,0 +1,59 @@
+{
+  "bits_file": "/home/xdu/JuWade_research/cordic_error/rsr_v4p/board_v4/out_census/census/census_bits.tsv.gz",
+  "seed": "rsr_v4p_v4_scout_v1",
+  "by_population": {
+    "dut_columns": 489892,
+    "dut_routing_only": 17457
+  },
+  "dut_columns_total": 489892,
+  "dut_columns_by_category": {
+    "const": 5586,
+    "dut": 454395,
+    "iface": 22803,
+    "iface_clock": 3040,
+    "none": 192,
+    "unused": 3876
+  },
+  "functional_pool_ebits": 454395,
+  "excluded_ebits": 35497,
+  "by_group": {
+    "board": 25843,
+    "cmp": 17971,
+    "const": 5586,
+    "ctrl": 50540,
+    "ecc": 192,
+    "fold": 3781,
+    "mixed": 372,
+    "output": 25997,
+    "rb": 1818,
+    "stage_add": 104003,
+    "stage_byp": 144798,
+    "stage_mixed": 8485,
+    "stage_reg": 66966,
+    "stage_sig": 27394,
+    "top_other": 2270,
+    "unused": 3876
+  },
+  "excluded_by_group": {
+    "board": 25843,
+    "const": 5586,
+    "ecc": 192,
+    "unused": 3876
+  },
+  "scout_n": 5000,
+  "scout_by_group": {
+    "cmp": 216,
+    "ctrl": 516,
+    "fold": 52,
+    "mixed": 4,
+    "output": 272,
+    "rb": 20,
+    "stage_add": 1137,
+    "stage_byp": 1638,
+    "stage_mixed": 76,
+    "stage_reg": 731,
+    "stage_sig": 317,
+    "top_other": 21
+  },
+  "targets_sha256": "7b855356c1fa189454364be76cd872bee0c4aece3f40ec523a297d8e52043c11"
+}

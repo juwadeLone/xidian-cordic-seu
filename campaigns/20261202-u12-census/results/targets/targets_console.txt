@@ -1,0 +1,34 @@
+U12_TARGETS split /home/xdu/l/cordic_seu_work/20261202-u12-census/split/subclass_bits.tsv.gz content_sha256 1a3f5154d95cf7d0ac9f7099ab326a6476ffa9fefbcd603f2a4dc57f12bdd206
+U12_TARGETS split_bits 102330
+U12_TARGETS subclass carry4.fold 16 population
+U12_TARGETS subclass carry4.output 64 population
+U12_TARGETS subclass carry4.xy 585 population
+U12_TARGETS subclass carry4.z 261 population
+U12_TARGETS subclass clb_ff_mux.flags 162 population
+U12_TARGETS subclass clb_ff_mux.fold 52 population
+U12_TARGETS subclass clb_ff_mux.mixed 143 population
+U12_TARGETS subclass clb_ff_mux.output 190 population
+U12_TARGETS subclass clb_ff_mux.unused 75 excluded
+U12_TARGETS subclass clb_ff_mux.xy 3295 population
+U12_TARGETS subclass clb_ff_mux.z 1449 population
+U12_TARGETS subclass lut_init.flags 768 population
+U12_TARGETS subclass lut_init.fold 768 population
+U12_TARGETS subclass lut_init.mixed 64 population
+U12_TARGETS subclass lut_init.output 3904 population
+U12_TARGETS subclass lut_init.xy_adder 28672 population
+U12_TARGETS subclass lut_init.z_adder 12992 population
+U12_TARGETS subclass routing.const 2918 excluded
+U12_TARGETS subclass routing.ctrl_io 5441 excluded
+U12_TARGETS subclass routing.dir 6690 population
+U12_TARGETS subclass routing.flags 815 population
+U12_TARGETS subclass routing.fold 286 population
+U12_TARGETS subclass routing.output 2075 population
+U12_TARGETS subclass routing.xy 23760 population
+U12_TARGETS subclass routing.z 6789 population
+U12_TARGETS subclass unknown.ecc 96 excluded
+U12_TARGETS excluded_category_other_groups 0
+U12_TARGETS unrecognised_roles 0
+U12_TARGETS census_bits_content_sha256 d4cdff338a1012ef498ec20ff5c0ee3cd25ee87beaa04a1786675d5328ce694e seed 4629e4dcc723987dfac7638db0b0f33e28b4f60e206bd5e0e4e5645abd282ff9
+U12_TARGETS population 93800 excluded 8530 routing.ctrl_io 5441 routing.const 2918 clb_ff_mux.unused 75 unknown.ecc 96
+U12_TARGETS sample 5000 by_class carry4 44 clb_ff_mux 287 lut_init 2521 routing 2148
+U12_TARGETS ok n 5000 population 93800 targets_sha256 aaf4dabf47b4bc2e12a7860847f78c807b40523ff70892dc19c2a5d5cbdb7fe2

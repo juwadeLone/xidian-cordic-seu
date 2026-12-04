@@ -1,0 +1,20 @@
+1 steps.log last line: TC2_B2 DONE ok
+  pairs 765: OK 743 FAIL 22 U 0 not_injected 0 not_run 0
+2 records of judged pairs: 0 problem(s)
+3 replication: run 1 not golden in 0 judged pair(s)
+4 ledger re-run from the packed records rc 0: pair_table bb15e21d16d67c36, report bb15e21d16d67c36 -> byte-equal
+5 listed: run 1 flags != phase A 0; obs_cycles != 29008 0; UDP fallback 0
+5b information (not a criterion): run 2 flags equal the union of the two bits' phase A flags in 755 of 765 judged pairs (both bits in and effective in run 2)
+    tc2b_133 X-TT phase A 0010 | 0010, run 2 0030
+    tc2b_203 X-TT phase A 0200 | 0200, run 2 0600
+    tc2b_245 X-TT phase A 0100 | 0100, run 2 0300
+    tc2b_343 X-TT phase A 0080 | 0080, run 2 0180
+    tc2b_379 X-TT phase A 0040 | 0040, run 2 00c0
+    tc2b_392 X-TT phase A 0200 | 0200, run 2 0600
+    tc2b_479 X-TT phase A 0010 | 0010, run 2 0030
+    tc2b_610 X-TT phase A 0100 | 0100, run 2 0300
+    tc2b_722 X-TT phase A 0200 | 0200, run 2 0600
+    tc2b_735 X-TT phase A 0400 | 0400, run 2 0c00
+6 time: 765 pair lines in steps.log, first to last 9183 s -> 12.0 s per pair (pairs after the first); seq.jsonl span per pair median 5.7 s
+  steps.log first line 2026-11-26T19:38:59Z, last line 2026-11-26T22:15:02Z
+TC2D_PHASE_B_PART_REVIEW B2 PASS

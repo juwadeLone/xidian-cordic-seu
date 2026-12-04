@@ -1,0 +1,25 @@
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2018.3 (lin64) Build 2405991 Thu Dec  6 23:36:41 MST 2018
+| Date         : Wed Dec  2 01:00:08 2026
+| Host         : cmp running 64-bit Ubuntu 22.04.5 LTS
+| Command      : report_clock_interaction -file /home/xdu/l/cordic_seu_work/20261202-u12-build/build/clock_interaction.rpt
+| Design       : cseu_u12_top
+| Device       : 7k325t-ffg900
+| Speed File   : -2  PRODUCTION 1.12 2017-02-17
+---------------------------------------------------------------------------------------------------------------------------
+
+Clock Interaction Report
+
+Clock Interaction Table
+-----------------------
+
+                            WNS                            TNS Failing  TNS Total    WNS Path         Clock-Pair           Inter-Clock              
+From Clock    To Clock      Clock Edges  WNS(ns)  TNS(ns)    Endpoints    Endpoints  Requirement(ns)  Classification       Constraints              
+------------  ------------  -----------  -------  -------  -----------  -----------  ---------------  -------------------  -----------------------  
+clkout0       clkout0       rise - rise     1.43     0.00            0         4715             8.00  Clean                Timed                    
+clkout0       sysclk        rise - rise     7.03     0.00            0           35             8.00  Ignored              Max Delay Datapath Only  
+sysclk        clkout0       rise - rise     4.93     0.00            0          149             8.00  Ignored              Max Delay Datapath Only  
+sysclk        sysclk        rise - rise     1.30     0.00            0        12682            10.00  Clean                Timed                    
+
+

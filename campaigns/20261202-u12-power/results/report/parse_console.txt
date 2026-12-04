@@ -1,0 +1,17 @@
+power check summary (mW; evidence layer: post-route Vivado 2018.3 report_power estimate; A = explicit
+pin settings, vectorless inside; S1/S2 = SAIF of the post-route functional netlist simulation)
+
+A   unp12 u_dut 18.300  (signals 17.129, logic 16.747, clocks 2.995, clock-related remainder 2.296)  matched NA  u_dut match -%  confidence Medium  tb -
+S1  unp12 u_dut 15.006  (signals 16.309, logic 14.526, clocks 2.995, clock-related remainder 2.296)  matched 19%   (2166/11511)  u_dut match 100.4%  confidence Medium  tb ok
+S2  unp12 u_dut 11.091  (signals 13.482, logic 12.244, clocks 2.995, clock-related remainder 2.296)  matched 19%   (2166/11511)  u_dut match 100.4%  confidence Medium  tb ok
+
+A   rsr/tc2 -  rsr/unp -  tc2/unp -
+S1  rsr/tc2 -  rsr/unp -  tc2/unp -
+S2  rsr/tc2 -  rsr/unp -  tc2/unp -
+S1 vs S2 rsr/tc2: rel = max(r1/r2, r2/r1) - 1 = - (scheme 4.2 threshold 0.10; judged by the analysis session)
+
+record only: u_dut power per accepted sample, dut_full * win / launched_win (mW at one sample per clock)
+S1  unp12 launched_win 28000  15.006
+S2  unp12 launched_win 28000  11.091
+
+missing u_dut numbers: none

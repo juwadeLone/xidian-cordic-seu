@@ -1,0 +1,53 @@
+# COMMANDS.txt — 20261202-u12-census 实际执行命令（UTC 2026-12-01）
+
+## 0. 拉取、任务提交核对与工作树
+
+cd ~/l/cordic_seu
+git fetch origin
+TC=$(git log -1 --format=%H origin/unp12-v0 -- campaigns/20261202-u12-census/task); echo "task commit $TC"
+# observed: task commit 5d602edb34008ad78c67e2f1ec4abb7fb2e70066
+git worktree add ~/l/cordic_seu_wt/u12-census 5d602edb34008ad78c67e2f1ec4abb7fb2e70066
+cd ~/l/cordic_seu_wt/u12-census
+
+## 1. 只读预检
+
+cat campaigns/20261202-u12-census/task/build_region.txt
+cat campaigns/20261202-u12-census/task/build_artifacts.sha256
+sha256sum -c campaigns/20261202-u12-census/task/MANIFEST.sha256
+# manifest_rc=0; 38/38 entries OK
+(cd ~/l/cordic_seu_work/20261202-u12-build/build && sha256sum -c ~/l/cordic_seu_wt/u12-census/campaigns/20261202-u12-census/task/build_artifacts.sha256)
+# bit/ebd/ebc/routed dcp all OK
+
+## 2. 主流程（只读 dcp 查询与离线 Python；不注入、不上板）
+
+R=campaigns/20261202-u12-census/results
+W=~/l/cordic_seu_work/20261202-u12-census
+mkdir -p "$R"
+BUILD=~/l/cordic_seu_work/20261202-u12-build/build bash campaigns/20261202-u12-census/task/run_u12_census.sh . "$R" "$W" 2>&1 | tee "$R/console.log"
+cat "$R/steps.log"
+# observed runner exit status: 0; final line: U12_CENSUS DONE ok
+
+脚本内部实际执行的关键命令（由 run_u12_census.sh 自动执行）：
+
+(cd "$W" && /tools/Xilinx/Vivado/2018.3/bin/vivado -mode batch -nojournal -log "$W/dump.vivado.log" -source /home/xdu/l/cordic_seu_wt/u12-census/mapping/census_dump.tcl -tclargs /home/xdu/l/cordic_seu_work/20261202-u12-build/build/cseu_u12_top_routed.dcp "$W/dump" X0Y1)
+/home/xdu/l/cordic_seu_work/venv/bin/python /home/xdu/l/cordic_seu_wt/u12-census/mapping/census.py --ebd /home/xdu/l/cordic_seu_work/20261202-u12-build/build/cseu_u12_top.ebd --ebc /home/xdu/l/cordic_seu_work/20261202-u12-build/build/cseu_u12_top.ebc --dump "$W/dump" --out <results>/census --expect-ebd-sha256 367bc90029ff1a0d0b79b540bb9eed41375d9c54492fa78743c5c9ede2d79180 --expect-ebc-sha256 cd27c0a68935908c4cc01d216e17198930c82c19b0507de654424336946f6c30 --expect-columns '1:18 1:19 1:20 1:21 1:22 1:23 1:25 1:26 1:27 1:28 1:29 1:30 1:31'
+/home/xdu/l/cordic_seu_work/venv/bin/python /home/xdu/l/cordic_seu_wt/u12-census/mapping/census.py --frames <results>/census/frames_region.tsv.gz --dump "$W/dump" --out "$W/census_rerun" --expect-columns '1:18 1:19 1:20 1:21 1:22 1:23 1:25 1:26 1:27 1:28 1:29 1:30 1:31'
+/home/xdu/l/cordic_seu_work/venv/bin/python /home/xdu/l/cordic_seu_wt/u12-census/mapping/subclasses.py --census <results>/census --out "$W/split" --expect-bits-sha256 d4cdff338a1012ef498ec20ff5c0ee3cd25ee87beaa04a1786675d5328ce694e
+/home/xdu/l/cordic_seu_work/venv/bin/python -I /home/xdu/l/cordic_seu_wt/u12-census/analysis/unp12/u12_targets.py --split "$W/split/subclass_bits.tsv.gz" --census-bits-sha256 d4cdff338a1012ef498ec20ff5c0ee3cd25ee87beaa04a1786675d5328ce694e --expect-split-content-sha256 1a3f5154d95cf7d0ac9f7099ab326a6476ffa9fefbcd603f2a4dc57f12bdd206 --n 5000 --out <results>/targets/u12_targets.tsv
+
+## 3. 运行后的只读核对
+
+cat campaigns/20261202-u12-census/results/steps.log
+cat campaigns/20261202-u12-census/results/split/subclass_console.txt
+cat campaigns/20261202-u12-census/results/targets/targets_console.txt
+cat campaigns/20261202-u12-census/results/census/census_bits_content.sha256
+cat campaigns/20261202-u12-census/results/split/subclass_bits_file.tsv
+sha256sum campaigns/20261202-u12-census/results/targets/u12_targets.tsv
+find campaigns/20261202-u12-census/results -type f -size +50M -printf '%P %s\n'
+find campaigns/20261202-u12-census/results -type f \( -name '*.bit' -o -name '*.ebd' -o -name '*.ebc' -o -name '*.dcp' \) -print
+# no files over 50 MB; no build binaries
+
+## 4. 结果清单重建（写完 RESULT.md / SOURCE.txt / COMMANDS.txt 且 tee 退出后执行）
+
+R=campaigns/20261202-u12-census/results
+( cd "$R" && find . -type f ! -name MANIFEST.sha256 | LC_ALL=C sort | sed 's|^\./||' | xargs -r -d '\n' sha256sum ) > "$R/MANIFEST.sha256"

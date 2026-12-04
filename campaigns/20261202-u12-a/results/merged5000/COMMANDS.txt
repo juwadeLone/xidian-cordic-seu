@@ -1,0 +1,13 @@
+# COMMANDS.txt — merged5000 derived ledger
+
+# Build a host-only symlink tree without copying or modifying raw records:
+#   idx 1..200       -> /home/xdu/l/cordic_seu_work/20261202-u12-a/A1/raw/exp/<shot>
+#   idx 201..3815    -> /home/xdu/l/cordic_seu_work/20261202-u12-a/A2/raw/exp/<shot>
+#   idx 3816..5000   -> /home/xdu/l/cordic_seu_work/20261202-u12-a/A2C/raw/exp/<shot>
+# Then run the unchanged ledger:
+
+cd /home/xdu/l/cordic_seu_wt/u12-a
+/home/xdu/l/cordic_seu_work/venv/bin/python -I analysis/unp12/u12_ledger.py   --targets campaigns/20261202-u12-a/task/targets/u12_targets.tsv   --exp /home/xdu/l/cordic_seu_work/20261202-u12-a/merged5000/exp   --from 1 --to 5000   --golden-raw-sha256 161c0f4179dcf36394adca04fe9cef03f1a8aeca427741d2a25892eab432d773   --golden-file model/golden/tmr12_expected.hex   --repo /home/xdu/l/cordic_seu_wt/u12-a   --out campaigns/20261202-u12-a/results/merged5000   > campaigns/20261202-u12-a/results/merged5000/ledger_console.txt 2>&1
+
+# Manifest regeneration:
+( cd campaigns/20261202-u12-a/results/merged5000 && find . -type f ! -name MANIFEST.sha256 | LC_ALL=C sort | sed 's|^\./||' | xargs -r -d '\n' sha256sum ) > campaigns/20261202-u12-a/results/merged5000/MANIFEST.sha256

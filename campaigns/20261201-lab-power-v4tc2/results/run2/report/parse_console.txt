@@ -1,0 +1,27 @@
+power check summary (mW; evidence layer: post-route Vivado 2018.3 report_power estimate; A = explicit
+pin settings, vectorless inside; S1/S2 = SAIF of the post-route functional netlist simulation)
+
+A   unp u_dut 20.261  (signals 17.437, logic 17.560, clocks 3.147, clock-related remainder 2.506)  matched NA  u_dut match -%  confidence Medium  tb -
+A   tc2 u_dut 336.530  (signals 280.877, logic 59.353, clocks 8.180, clock-related remainder 9.090)  matched NA  u_dut match -%  confidence Medium  tb -
+A   rsr u_dut 71.239  (signals 45.434, logic 36.386, clocks 5.148, clock-related remainder 3.940)  matched NA  u_dut match -%  confidence Medium  tb -
+S1  unp u_dut 16.562  (signals 16.505, logic 15.012, clocks 3.147, clock-related remainder 2.506)  matched 20%   (2348/11694)  u_dut match 100.4%  confidence Medium  tb ok
+S1  tc2 u_dut 260.796  (signals 227.097, logic 37.809, clocks 8.180, clock-related remainder 9.090)  matched 47%   (8421/17767)  u_dut match 100.1%  confidence Medium  tb ok
+S1  rsr u_dut 56.548  (signals 40.224, logic 29.521, clocks 5.517, clock-related remainder 3.940)  matched 35%   (5098/14721)  u_dut match 100.2%  confidence Medium  tb ok
+S2  unp u_dut 12.694  (signals 13.704, logic 12.813, clocks 3.147, clock-related remainder 2.506)  matched 20%   (2348/11694)  u_dut match 100.4%  confidence Medium  tb ok
+S2  tc2 u_dut 169.269  (signals 144.288, logic 27.235, clocks 8.180, clock-related remainder 9.090)  matched 47%   (8421/17767)  u_dut match 100.1%  confidence Medium  tb ok
+S2  rsr u_dut 41.003  (signals 30.074, logic 22.793, clocks 5.517, clock-related remainder 3.940)  matched 35%   (5098/14721)  u_dut match 100.2%  confidence Medium  tb ok
+
+A   rsr/tc2 0.212  rsr/unp 3.516  tc2/unp 16.610
+S1  rsr/tc2 0.217  rsr/unp 3.414  tc2/unp 15.747
+S2  rsr/tc2 0.242  rsr/unp 3.230  tc2/unp 13.335
+S1 vs S2 rsr/tc2: rel = max(r1/r2, r2/r1) - 1 = 0.1172 (scheme 4.2 threshold 0.10; judged by the analysis session)
+
+record only: u_dut power per accepted sample, dut_full * win / launched_win (mW at one sample per clock)
+S1  unp launched_win 28000  16.562
+S1  tc2 launched_win 28000  260.796
+S1  rsr launched_win 26266  60.281
+S2  unp launched_win 28000  12.694
+S2  tc2 launched_win 28000  169.269
+S2  rsr launched_win 26266  43.710
+
+missing u_dut numbers: none

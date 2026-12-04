@@ -1,0 +1,72 @@
+targets campaigns/20261126-tc-a/task/targets/phase_a_targets.tsv sha256 2f2e54f50383305b36f4886fb258e499454b5037766e01f72edaad8ea3ae90fa rows 5000
+part A1 shot_table /home/xdu/l/cordic_seu/campaigns/20261126-tc-a/results/A1/report/shot_table.tsv sha256 0cdf7b3cadd5f5200803fb63e2f2c6bd65ff5f4a07003e8daa2e4ce6726411fb rows 200 (tc2a_00001..tc2a_00200)
+shots 200 (tc2a_00001..tc2a_00200)
+
+## 1. ledger labels (as written by tc2d_phase_a_ledger.py)
+  A1   N 170 T 30 F 0 U 0 not_injected 0 not_run 0
+  all  N 170 T 30 F 0 U 0 not_injected 0 not_run 0
+
+## 2. repair SEM O reports (every repair record of every shot)
+    200  O SC 02 O>
+  shots without a repair record: 0
+  shots with a report other than 'O SC 02 O>': 0
+
+## 3. scheme labels (section 4.2 step 4 / 4.3)
+  ledger N/T/F -> scheme U (repair SEM report not plain): 0
+  U shots never injected (no run in the shot record): 0
+  scheme U reasons: 
+  U shots (scheme), all parts:
+
+## 4. per plane, all parts
+  ledger labels
+  plane        N     T     F  F>32     U   all   F/(N+T+F)  95% Wilson         t45 (b)
+  tmr_a       61    13     0     0     0    74     0.00%  [ 0.00%,  4.93%]  0
+  tmr_b       54     9     0     0     0    63     0.00%  [ 0.00%,  5.75%]  0
+  tmr_c       55     8     0     0     0    63     0.00%  [ 0.00%,  5.75%]  0
+  tmr_vot      0     0     0     0     0     0      nan%  [  nan%,   nan%]  17/229 = 7.4%
+  shared       0     0     0     0     0     0      nan%  [  nan%,   nan%]  16/215 = 7.4%
+  all        170    30     0     0     0   200
+  domains together: N 170 T 30 F 0 U 0
+  scheme labels
+  plane        N     T     F  F>32     U   all   F/(N+T+F)  95% Wilson         t45 (b)
+  tmr_a       61    13     0     0     0    74     0.00%  [ 0.00%,  4.93%]  0
+  tmr_b       54     9     0     0     0    63     0.00%  [ 0.00%,  5.75%]  0
+  tmr_c       55     8     0     0     0    63     0.00%  [ 0.00%,  5.75%]  0
+  tmr_vot      0     0     0     0     0     0      nan%  [  nan%,   nan%]  17/229 = 7.4%
+  shared       0     0     0     0     0     0      nan%  [  nan%,   nan%]  16/215 = 7.4%
+  all        170    30     0     0     0   200
+  domains together: N 170 T 30 F 0 U 0
+
+## 5. T mapping check, all parts (threshold 99 %, scheme section 4.4)
+  label: domain consistent 30/30 exact 30; tmr_vot consistent 0/0 exact 0; together 30/30 = 100.00% >= 99 %; unscored 0 ()
+  label_s: domain consistent 30/30 exact 30; tmr_vot consistent 0/0 exact 0; together 30/30 = 100.00% >= 99 %; unscored 0 ()
+  consistent but not exact (flags a proper subset of a joined map_bnd): 0
+    map_bnd kinds: 
+
+## 6. obs_cycles != 29008 on N / T shots; F shots with every output word wrong
+  F by plane and stage key: 
+
+## 7. Phase B pool P (scheme label N or T; section 5.1)
+  P 200: tmr_a N 61 T 13; tmr_b N 54 T 9; tmr_c N 55 T 8; tmr_vot N 0 T 0; shared N 0 T 0;
+  domain bits of P by stage key (single iter):
+  key   Ta   Tb   Tc   Na   Nb   Nc   X-TT pairs   X-TN pairs   C-TT pairs
+  F      0    0    0    0    1    3            0            0            0
+  0      0    0    0    3    5    2            0            0            0
+  1      0    0    0    9    3    5            0            0            0
+  2      0    1    2    6    6    5            2           35            1
+  3      3    2    1    4    5   10           11           82            4
+  4      0    2    1    6    2    0            2           20            1
+  5      1    0    1    4    3    6            1           16            0
+  6      0    0    1    3    8    9            0           11            0
+  7      2    2    0    3    3    3            4           24            2
+  8      3    0    0    6    3    6            0           27            3
+  9      2    1    0    6    7    3            2           29            1
+  10     1    0    2    2    3    2            2           15            1
+  11     1    0    0    3    2    0            0            2            0
+  12     0    1    0    5    3    1            0            6            0
+  joined-iter domain bits of P (not in the table): tmr_a N 1
+  X-TT unordered pairs available 24 (same-frame pairs not removed); T bits in a stage key with T in >= 2 domains 24, so at most 36 pairs under the 3-use cap
+  pre-registered top-up rule (section 5.2): X-TT pairs < 700 -> top up 2,500 single shots: top-up needed
+  voter bits of P by stage key (N / T): 
+
+TC2D_PHASE_A_REVIEW ok shots 200 scheme N 170 T 30 F 0 U 0 (ledger U 0) P 200 X-TT 24
