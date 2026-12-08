@@ -1,0 +1,43 @@
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2018.3 (lin64) Build 2405991 Thu Dec  6 23:36:41 MST 2018
+| Date         : Mon Dec  7 19:25:07 2026
+| Host         : cmp running 64-bit Ubuntu 22.04.5 LTS
+| Command      : report_utilization -cells [get_cells u_dut] -hierarchical -file /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/LR/build_unp/util_dut.rpt
+| Design       : cseu_unp_modes_top
+| Device       : 7k325tffg900-2
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++-------------------+----------------------------------+------------+------------+---------+------+-----+--------+--------+--------------+
+|      Instance     |              Module              | Total LUTs | Logic LUTs | LUTRAMs | SRLs | FFs | RAMB36 | RAMB18 | DSP48 Blocks |
++-------------------+----------------------------------+------------+------------+---------+------+-----+--------+--------+--------------+
+| u_dut             |              cordic_unprot_modes |        380 |        380 |       0 |    0 | 554 |      0 |      0 |            0 |
+|   u_dut           |              cordic_unprot_modes |        380 |        380 |       0 |    0 | 554 |      0 |      0 |            0 |
+|     (u_dut)       |              cordic_unprot_modes |          0 |          0 |       0 |    0 |  37 |      0 |      0 |            0 |
+|     g_st[0].u_st  |                  rsr_modes_stage |         15 |         15 |       0 |    0 |  45 |      0 |      0 |            0 |
+|     g_st[10].u_st |  rsr_modes_stage__parameterized9 |         34 |         34 |       0 |    0 |  28 |      0 |      0 |            0 |
+|     g_st[11].u_st | rsr_modes_stage__parameterized10 |         18 |         18 |       0 |    0 |  15 |      0 |      0 |            0 |
+|     g_st[1].u_st  |  rsr_modes_stage__parameterized0 |         22 |         22 |       0 |    0 |  45 |      0 |      0 |            0 |
+|     g_st[2].u_st  |  rsr_modes_stage__parameterized1 |         31 |         31 |       0 |    0 |  45 |      0 |      0 |            0 |
+|     g_st[3].u_st  |  rsr_modes_stage__parameterized2 |         31 |         31 |       0 |    0 |  48 |      0 |      0 |            0 |
+|     g_st[4].u_st  |  rsr_modes_stage__parameterized3 |         34 |         34 |       0 |    0 |  48 |      0 |      0 |            0 |
+|     g_st[5].u_st  |  rsr_modes_stage__parameterized4 |         34 |         34 |       0 |    0 |  48 |      0 |      0 |            0 |
+|     g_st[6].u_st  |  rsr_modes_stage__parameterized5 |         34 |         34 |       0 |    0 |  47 |      0 |      0 |            0 |
+|     g_st[7].u_st  |  rsr_modes_stage__parameterized6 |         34 |         34 |       0 |    0 |  46 |      0 |      0 |            0 |
+|     g_st[8].u_st  |  rsr_modes_stage__parameterized7 |         34 |         34 |       0 |    0 |  45 |      0 |      0 |            0 |
+|     g_st[9].u_st  |  rsr_modes_stage__parameterized8 |         34 |         34 |       0 |    0 |  44 |      0 |      0 |            0 |
+|     u_out         |               rsr_modes_out_lane |         25 |         25 |       0 |    0 |  13 |      0 |      0 |            0 |
++-------------------+----------------------------------+------------+------------+---------+------+-----+--------+--------+--------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

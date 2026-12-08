@@ -1,0 +1,24 @@
+# SOURCE.txt — 20261208-lab-hv-rsr-rerun
+UTC=2026-12-08T05:53:11Z
+worktree=/home/xdu/l/cordic_seu_work/20261208-lab-hv-rsr-rerun/src
+branch=modes-hv-rerun
+HEAD=64c799cce6f112d339e3feb9dc21033eb4eae9fb
+git status --short:
+git diff --quiet 138d323e7 HEAD -- rsr_modes host rc:
+0
+runtime script SHA-256 (copied from env/runtime_script_sha256.txt):
+1ad0fbb3f188b524a3b07cb94d871485cc1805b0ad1b28eaaadbccbef6fc937c  rsr_modes/board/host/modes_board_lib.py
+5a9e379124bffbcff4c9e57eb02e310a2b4c1814d28f604fb02a75b1a0b96aae  rsr_modes/board/host/modes_health.py
+73406c3cfc41ca2f0ee750a92f4734542ae6847fef976d724b9571e75398ee40  rsr_modes/board/host/modes_inject_rsr.py
+e687852eabaf9b373a5ef96fd6df26b92e21eeac86380452d11a8575b4783912  rsr_modes/board/host/modes_stats_paper.py
+3761273944475d96bb23c3f2e4fbca8ae9080d2d4530985d7164c295cc21e89a  rsr_modes/board/host/run_paper_stats.py
+68771a778f4423093523f0a253d2317ad1a0039305e2721ac39aae6f8c52a1d4  vivado/program_k7_volatile.tcl
+fa6c8f1fd78f570140c88328a7c6937a5c2b12a9a45242d6db584d18f1dce031  host/cseu/proto.py
+2d49beaba9a3b99604440d29d61546e8309a8009558c3f3396839cdeef3d3940  host/cseu/udp.py
+905aa318d3659e634a4c12013efcb1294a7f1a75b0a01b87d7c61ff27b24a24b  host/cseu/board.py
+3968b39a84f918cb3b87d01ef5f7645e36496879aa43e992b19704a289d28e8f  host/cseu_rsr_v32.py
+postprocess script SHA-256:
+81fa17282743082d015ce16bfcf43df730da276bfd997cc0833f6fcde47ba357  /home/xdu/l/cordic_seu_work/20261208-lab-hv-rsr-rerun/work/stats/compare_hv_rerun_vs_approved.py
+d11a9bb85786e90991c1ad439ecd2d10218ce49e3b2632c7c543f9f36308a057  /home/xdu/l/cordic_seu_work/20261208-lab-hv-rsr-rerun/work/stats/validate_hv_rerun.py
+17d2b6426d5a5f4f32ef738a97061be741cb9999638e1ae3d3caa72bdae55c29  /home/xdu/l/cordic_seu_work/20261208-lab-hv-rsr-rerun/work/postprocess.sh
+86cc950b5480a1a936a4af4d7bb6d9b4db675d8b85a51610f053763ccf4678c3  /home/xdu/l/cordic_seu_work/20261208-lab-hv-rsr-rerun/work/make_result.py

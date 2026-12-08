@@ -1,0 +1,120 @@
+{
+  "mode": "CV",
+  "dual_out": true,
+  "encoding": "sentinel_ffff",
+  "bubble_sentinel": 65535,
+  "orig_valid_vectors": 24576,
+  "rom_vectors": 24576,
+  "rom_aw": 15,
+  "rom_depth": 32768,
+  "subset_note": "full_valid_domain_24576",
+  "vec_rom_file": "cv_vec_rom.hex",
+  "vec_rom_sha256": "34f8835bc245509ea488692d374e363c84d63729f270db7f9a9e7806f1ac9594",
+  "ref_sha256": {
+    "10": "3ffba53c539327dd301e6b88e521641356f0ead414e530356c9e3ca4e28282ec",
+    "11": "0cfb053a2cdbc6bcd15dac9481c3dd15c403201fbe80434d9be67f140a9a9be4",
+    "12": "186d89ea68822ca021f4c289b26826c2754750532d78f892660b57dd7d11a1cb",
+    "13": "1a501faf0dfa8867df092e83da1ecfffdf652cffccdc5e91f7ba9edefae8e449"
+  },
+  "D_full": {
+    "10": 1,
+    "11": 1,
+    "12": 0,
+    "13": 1
+  },
+  "D_tail": {
+    "10": 1,
+    "11": 1,
+    "12": 0,
+    "13": 1
+  },
+  "images": {
+    "lat14": {
+      "lat": 14,
+      "n_slots": 30178,
+      "n_valid": 29008,
+      "n_bubbles": 1170,
+      "unique_vectors_covered": 24576,
+      "where": {
+        "seg0_asc": [
+          0,
+          4114
+        ],
+        "seg1_asc": [
+          4114,
+          4114
+        ],
+        "seg2_asc": [
+          8228,
+          4114
+        ],
+        "seg3_asc": [
+          12342,
+          4114
+        ],
+        "seg4_asc": [
+          16456,
+          4114
+        ],
+        "seg5_asc": [
+          20570,
+          4114
+        ],
+        "seg6_perm": [
+          24684,
+          210
+        ],
+        "seg7_gapped": [
+          24894,
+          5284
+        ]
+      },
+      "stim_bin": "cv_stim_lat14.bin",
+      "stim_sha256": "c74d6ed0facb85f3acbb57af4e62a3582a1c390e267fe9a23a409366c7d37667"
+    },
+    "lat15": {
+      "lat": 15,
+      "n_slots": 30186,
+      "n_valid": 29016,
+      "n_bubbles": 1170,
+      "unique_vectors_covered": 24576,
+      "where": {
+        "seg0_asc": [
+          0,
+          4115
+        ],
+        "seg1_asc": [
+          4115,
+          4115
+        ],
+        "seg2_asc": [
+          8230,
+          4115
+        ],
+        "seg3_asc": [
+          12345,
+          4115
+        ],
+        "seg4_asc": [
+          16460,
+          4115
+        ],
+        "seg5_asc": [
+          20575,
+          4115
+        ],
+        "seg6_perm": [
+          24690,
+          211
+        ],
+        "seg7_gapped": [
+          24901,
+          5285
+        ]
+      },
+      "stim_bin": "cv_stim_lat15.bin",
+      "stim_sha256": "0d2194e9c250893ec9a4ac986b30f7685cf9897cb5f9d14afdfbd61f71f78d98"
+    }
+  },
+  "tail_unique_vectors": 7454
+}

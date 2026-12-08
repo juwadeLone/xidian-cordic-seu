@@ -1,0 +1,2 @@
+run	pair	cell	first_sem_n	second_sem_n	first_a_shot	second_a_shot	first_plane	second_plane	first_stage	second_stage	first_label	second_label	first_map_bnd	second_map_bnd	first_a_flags	second_a_flags	first_frame	second_frame	same_bnd
+433	tmrlvb_433	X-TN	C0050C0C5B	C001DDF94D	tmrlva_04246	tmrlva_00549	tmr_a	tmr_c	5	5	T	N	6	6	0040	0000	050c0	01ddf	1

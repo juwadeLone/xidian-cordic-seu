@@ -1,0 +1,10 @@
+case	kind	unit	dut_full	dut_zero	d_Signals	d_Slice_Logic	d_Clocks	d_dynamic	dynamic_full	matched	matched_n	dut_flat_nets	dut_match_pct	confidence	saif	tb_result	launched_win	flags	missing
+A	unp	mW/mW	19.895	2.569	14.469	16.086	2.611	42.620	424.363	NA	-	-	-	Medium	---	-	-	-	no
+A	tmr	mW/mW	351.682	9.004	296.448	59.908	7.882	373.827	766.142	NA	-	-	-	Medium	---	-	-	-	no
+A	rsr	mW/mW	77.431	3.803	48.109	38.006	4.960	108.217	670.425	NA	-	-	-	Medium	---	-	-	-	no
+S1	unp	mW/mW	17.759	2.569	13.678	14.255	2.474	39.996	421.739	20%   (2289/11480)	2289	2280	100.395	Medium	/home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/CV/power_saif/work/sim/unp_S1/unp_S1.saif	ok	28000	-	no
+S1	tmr	mW/mW	310.733	9.004	272.556	43.250	7.882	333.277	725.592	48%   (8633/17828)	8633	8624	100.104	Medium	/home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/CV/power_saif/work/sim/tmr_S1/tmr_S1.saif	ok	28000	-	no
+S1	rsr	mW/mW	63.133	3.803	41.665	30.071	5.075	88.701	650.909	35%   (5239/15071)	5239	5230	100.172	Medium	/home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/CV/power_saif/work/sim/rsr_S1/rsr_S1.saif	ok	26266	-	no
+S2	unp	mW/mW	16.374	2.569	12.563	13.079	2.606	37.630	419.373	20%   (2289/11480)	2289	2280	100.395	Medium	/home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/CV/power_saif/work/sim/unp_S2/unp_S2.saif	ok	28000	-	no
+S2	tmr	mW/mW	284.403	9.004	248.225	39.632	7.882	305.328	697.643	48%   (8633/17828)	8633	8624	100.104	Medium	/home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/CV/power_saif/work/sim/tmr_S2/tmr_S2.saif	ok	28000	-	no
+S2	rsr	mW/mW	58.991	3.803	38.859	28.123	5.075	83.852	646.060	35%   (5239/15071)	5239	5230	100.172	Medium	/home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/CV/power_saif/work/sim/rsr_S2/rsr_S2.saif	ok	26266	-	no

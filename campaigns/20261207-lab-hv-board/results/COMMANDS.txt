@@ -1,0 +1,37 @@
+# End-to-end HV pilot commands (UTC 2026-12-06T17:20Z -> 2026-12-07T00:35Z)
+# 1. Observer live-mask & HV valid-domain stimulus/ROM generation
+python3 rsr_modes/board/rtl/gen_tmr_obs_live.py
+python3 rsr_modes/board/stim/gen_mode_stim.py --mode HV
+
+# 2. xsim 2018.3 full-harness verification (Unp-HV, TMR-HV-D + fault, RSR-HV + fault)
+bash rsr_modes/board/sim/run_xsim_hv.sh
+
+# 3. Vivado 2018.3 full-board builds (xc7k325tffg900-2, 100 MHz, maxThreads 24, Explore)
+vivado -mode batch -nojournal -source rsr_modes/board/vivado/build_modes.tcl -tclargs unp HV runs/HV/build_unp c5f50101 24
+vivado -mode batch -nojournal -source rsr_modes/board/vivado/build_modes.tcl -tclargs rsr HV runs/HV/build_rsr c5f50401 24
+vivado -mode batch -nojournal -source rsr_modes/board/vivado/build_modes.tcl -tclargs tmr HV runs/HV/build_tmr_clean c5f50201 24
+vivado -mode batch -nojournal -source rsr_modes/board/vivado/build_modes.tcl -tclargs tmrd HV runs/HV/build_tmrd c5f502d1 24
+vivado -mode batch -nojournal -source rsr_modes/board/vivado/tmrd_routed_compare.tcl -tclargs runs/HV/build_tmr_clean/cseu_tmr_modes_top_routed.dcp runs/HV/build_tmrd/cseu_tmrd_modes_top_routed.dcp runs/HV/post
+vivado -mode batch -nojournal -source rsr_modes/board/vivado/xdomain_modes.tcl -tclargs runs/HV/build_tmrd/cseu_tmrd_modes_top_routed.dcp runs/HV/post/xdomain_tmrd.tsv
+
+# 4. SAIF dynamic power (28,000-clk S1 stepped + S2 pseudo-random, post-route funcsim netlist)
+bash rsr_modes/board/power/run_power_modes.sh HV
+
+# 5. G4 essential-bit census & deterministic 5,000-shot target draws (Unp, TMR-D, RSR)
+python3 rsr_modes/board/mapping/modes_unp_targets.py --mode HV --bits runs/HV/census_unp/census/census_bits.tsv.gz --out runs/HV/census_unp/targets --n 5000
+python3 rsr_modes/board/mapping/modes_tmrd_targets.py --mode HV --bits runs/HV/census_tmrd/census/census_bits.tsv.gz --exclude runs/HV/census_tmrd/x1y6_const_bits.tsv --out runs/HV/census_tmrd/targets --n 5000
+python3 rsr_modes/board/mapping/modes_rsr_targets.py --mode HV --bits runs/HV/census_rsr/census/census_bits.tsv.gz --out runs/HV/census_rsr/targets --n 5000
+
+# 6. Board health + accelerated long-session campaigns (volatile JTAG ONLY, REPORT_QUIET_WAIT_S=0.35s)
+python3 rsr_modes/board/host/modes_health.py --arch unp  --mode HV --usr c5f50101 --bit runs/HV/build_unp/cseu_unp_modes_top.bit  --out runs/HV/health/unp  --port /dev/ttyACM0 --udp-iface enp4s0
+python3 rsr_modes/board/host/modes_inject_unp.py --mode HV --usr c5f50101 --targets runs/HV/census_unp/targets/targets_5000.tsv --bit runs/HV/build_unp/cseu_unp_modes_top.bit --out runs/HV/phase_a_unp --port /dev/ttyACM0 --udp-iface enp4s0
+
+python3 rsr_modes/board/host/modes_health.py --arch tmrd --mode HV --usr c5f502d1 --bit runs/HV/build_tmrd/cseu_tmrd_modes_top.bit --out runs/HV/health/tmrd --port /dev/ttyACM0 --udp-iface enp4s0
+python3 rsr_modes/board/host/modes_inject_tmrd.py --phase a --mode HV --usr c5f502d1 --targets runs/HV/census_tmrd/targets/targets_5000.tsv --bit runs/HV/build_tmrd/cseu_tmrd_modes_top.bit --out runs/HV/phase_a_tmrd --port /dev/ttyACM0 --udp-iface enp4s0
+python3 rsr_modes/board/host/modes_tmrd_pairs.py --shots-a runs/HV/phase_a_tmrd/shots.jsonl --out-dir runs/HV/phase_b_tmrd/pairs --seed 20261207 --prefix tmrhvb
+python3 rsr_modes/board/host/modes_inject_tmrd.py --phase b --mode HV --usr c5f502d1 --pairs runs/HV/phase_b_tmrd/pairs/phase_b_pairs.tsv --bit runs/HV/build_tmrd/cseu_tmrd_modes_top.bit --out runs/HV/phase_b_tmrd/run --port /dev/ttyACM0 --udp-iface enp4s0
+
+python3 rsr_modes/board/host/modes_health.py --arch rsr  --mode HV --usr c5f50401 --bit runs/HV/build_rsr/cseu_rsr_modes_top.bit  --out runs/HV/health/rsr  --port /dev/ttyACM0 --udp-iface enp4s0
+python3 rsr_modes/board/host/modes_inject_rsr.py --phase a --mode HV --usr c5f50401 --targets runs/HV/census_rsr/targets/targets_5000.tsv --bit runs/HV/build_rsr/cseu_rsr_modes_top.bit --out runs/HV/phase_a_rsr --port /dev/ttyACM0 --udp-iface enp4s0 --dwell 16
+python3 rsr_modes/board/host/modes_rsr_pairs.py --shots-a runs/HV/phase_a_rsr/shots.jsonl --out-dir runs/HV/phase_b_rsr/pairs --seed 20261207 --prefix rsrhvb
+python3 rsr_modes/board/host/modes_inject_rsr.py --phase b --mode HV --usr c5f50401 --pairs runs/HV/phase_b_rsr/pairs/phase_b_pairs.tsv --bit runs/HV/build_rsr/cseu_rsr_modes_top.bit --out runs/HV/phase_b_rsr/run --port /dev/ttyACM0 --udp-iface enp4s0 --dwell 16

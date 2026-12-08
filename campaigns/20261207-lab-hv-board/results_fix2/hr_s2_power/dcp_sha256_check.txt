@@ -1,0 +1,13 @@
+/home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/HR/build_unp/cseu_unp_modes_top_routed.dcp
+  got=0239033a6e8b22cd4a9cc1296eee8973b6378ba189bcc82b15b6465b1a1caa2c
+  exp=0239033a6e8b22cd4a9cc1296eee8973b6378ba189bcc82b15b6465b1a1caa2c
+  MATCH
+/home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/HR/build_tmr_clean/cseu_tmr_modes_top_routed.dcp
+  got=003ded05dd342809173596b490e0e8d562bae239884b8806dcad33e0b6ee159e
+  exp=003ded05dd342809173596b490e0e8d562bae239884b8806dcad33e0b6ee159e
+  MATCH
+/home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/HR/build_rsr/cseu_rsr_modes_top_routed.dcp
+  got=4173cef0444470e308f716359030e29f663fcfbd4755b50b116d09a062434d79
+  exp=4173cef0444470e308f716359030e29f663fcfbd4755b50b116d09a062434d79
+  MATCH
+DCP_SHA256_CHECK PASS

@@ -1,0 +1,14 @@
+mode	stage	field	bit	c	shift_diff	shift_valid	ksel0_diff	ksel0_valid	const_full	in_class
+HR	1	x	3	0	896	896	0	18070	yes	yes
+HR	1	x	7	1	896	896	0	18070	yes	yes
+HR	1	x	10	1	896	896	0	18070	yes	yes
+HR	1	x	12	1	896	896	0	18070	yes	yes
+HR	1	x	14	0	896	896	0	18070	yes	yes
+HR	1	y	0	1	896	896	0	18070	yes	yes
+HR	1	z	0	0	896	896	0	18070	yes	yes
+HR	2	x	0	1	1376	2624	0	16341	yes	yes
+HR	2	x	9	0	1182	2624	0	16341	yes	yes
+HR	2	z	0	1	2624	2624	0	16341	yes	yes
+HR	3	z	0	0	4352	4352	0	14612	yes	yes
+HR	4	z	0	1	6080	6080	0	12883	yes	yes
+HR	5	z	0	0	7808	7808	0	11154	yes	yes

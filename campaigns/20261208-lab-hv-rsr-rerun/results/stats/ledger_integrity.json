@@ -1,0 +1,185 @@
+{
+  "U": {
+    "max_consecutive": 1,
+    "rows": [
+      {
+        "idx": 82,
+        "n_out_A": 28996,
+        "n_out_B": 29016,
+        "reprogram": false,
+        "shot": "rsrhva_00082",
+        "u_reason": "hang n_out_A=28996 n_out_B=29016",
+        "u_step": "run_A"
+      },
+      {
+        "idx": 675,
+        "n_out_A": null,
+        "n_out_B": null,
+        "reprogram": true,
+        "shot": "rsrhva_00675",
+        "u_reason": "run A transport error: reply timeout (0 of 1 bytes)",
+        "u_step": "run_A"
+      },
+      {
+        "idx": 727,
+        "n_out_A": null,
+        "n_out_B": null,
+        "reprogram": true,
+        "shot": "rsrhva_00727",
+        "u_reason": "run A transport error: reply timeout (0 of 1 bytes)",
+        "u_step": "run_A"
+      },
+      {
+        "idx": 1831,
+        "n_out_A": 29016,
+        "n_out_B": 29016,
+        "reprogram": true,
+        "shot": "rsrhva_01831",
+        "u_reason": "repair_unclean",
+        "u_step": "repair"
+      },
+      {
+        "idx": 1998,
+        "n_out_A": 22872,
+        "n_out_B": 29016,
+        "reprogram": false,
+        "shot": "rsrhva_01998",
+        "u_reason": "hang n_out_A=22872 n_out_B=29016",
+        "u_step": "run_A"
+      },
+      {
+        "idx": 2001,
+        "n_out_A": 26456,
+        "n_out_B": 29016,
+        "reprogram": false,
+        "shot": "rsrhva_02001",
+        "u_reason": "hang n_out_A=26456 n_out_B=29016",
+        "u_step": "run_A"
+      },
+      {
+        "idx": 2037,
+        "n_out_A": 26439,
+        "n_out_B": 29016,
+        "reprogram": false,
+        "shot": "rsrhva_02037",
+        "u_reason": "hang n_out_A=26439 n_out_B=29016",
+        "u_step": "run_A"
+      },
+      {
+        "idx": 3535,
+        "n_out_A": 29014,
+        "n_out_B": 29016,
+        "reprogram": false,
+        "shot": "rsrhva_03535",
+        "u_reason": "hang n_out_A=29014 n_out_B=29016",
+        "u_step": "run_A"
+      },
+      {
+        "idx": 4186,
+        "n_out_A": 29004,
+        "n_out_B": 29016,
+        "reprogram": false,
+        "shot": "rsrhva_04186",
+        "u_reason": "hang n_out_A=29004 n_out_B=29016",
+        "u_step": "run_A"
+      },
+      {
+        "idx": 4510,
+        "n_out_A": 29008,
+        "n_out_B": 29016,
+        "reprogram": false,
+        "shot": "rsrhva_04510",
+        "u_reason": "hang n_out_A=29008 n_out_B=29016",
+        "u_step": "run_A"
+      },
+      {
+        "idx": 4575,
+        "n_out_A": 29016,
+        "n_out_B": 29016,
+        "reprogram": true,
+        "shot": "rsrhva_04575",
+        "u_reason": "repair_unclean",
+        "u_step": "repair"
+      },
+      {
+        "idx": 4601,
+        "n_out_A": 29016,
+        "n_out_B": 29016,
+        "reprogram": true,
+        "shot": "rsrhva_04601",
+        "u_reason": "repair_unclean",
+        "u_step": "repair"
+      }
+    ],
+    "total": 12
+  },
+  "checks": {
+    "max_consecutive_U_below_3": true,
+    "no_missing_core_fields": true,
+    "no_missing_wrong_legal_nonU": true,
+    "record_count_is_5000": true,
+    "shot_order_exact": true,
+    "sparse_gzip_read_ok": true,
+    "target_count_is_5000": true,
+    "target_fields_match": true,
+    "u_total_not_over_50": true,
+    "unique_shots": true
+  },
+  "elapsed_seconds": {
+    "max": 37.226,
+    "mean": 0.7699451999999984,
+    "sum": 3849.7259999999924
+  },
+  "final_label_counts": {
+    "A": 110,
+    "F_alarm": 8,
+    "F_silent": 5,
+    "N": 3423,
+    "T": 1442,
+    "U": 12
+  },
+  "inputs": {
+    "shots": "/home/xdu/l/cordic_seu_work/20261208-lab-hv-rsr-rerun/work/out/phase_a/shots.jsonl",
+    "sparse": "/home/xdu/l/cordic_seu_work/20261208-lab-hv-rsr-rerun/work/out/phase_a/sparse_diffs.jsonl.gz",
+    "targets": "/home/xdu/JuWade_research/cordic_error/modes_board/runs/HV/census_rsr/targets/targets_5000.tsv"
+  },
+  "missing_core_fields": [],
+  "missing_wrong_legal_nonU": [],
+  "ok": true,
+  "post_health_fail_records": [
+    "rsrhva_01831",
+    "rsrhva_04575",
+    "rsrhva_04601"
+  ],
+  "raw_label_counts": {
+    "A": 110,
+    "F_alarm": 8,
+    "F_silent": 5,
+    "N": 3423,
+    "T": 1442,
+    "U": 12
+  },
+  "records": 5000,
+  "repair_unclean_records": [
+    "rsrhva_01831",
+    "rsrhva_04575",
+    "rsrhva_04601"
+  ],
+  "reprogram_records": [
+    "rsrhva_00675",
+    "rsrhva_00727",
+    "rsrhva_01831",
+    "rsrhva_04575",
+    "rsrhva_04601"
+  ],
+  "sparse": {
+    "error": "",
+    "path": "/home/xdu/l/cordic_seu_work/20261208-lab-hv-rsr-rerun/work/out/phase_a/sparse_diffs.jsonl.gz",
+    "read_ok": true,
+    "records": 960,
+    "total_diff_entries": 1412300
+  },
+  "sparse_records_without_diff_entry_note": "records are written only when A or B sparse diffs is non-empty (modes_inject_rsr.py)",
+  "target_field_mismatch": [],
+  "targets": 5000
+}

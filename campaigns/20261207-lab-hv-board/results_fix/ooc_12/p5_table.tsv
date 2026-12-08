@@ -1,0 +1,13 @@
+mode_bound	id	mode	kernel_module	total_luts	logic_luts	lutrams	srls	ffs	ramb36	ramb18	dsp48	wns	whs	timing_met	top_total_luts	top_ffs	mode_bound_log	mode_bind_count	trim_bound_log	trim_bind_count
+CR	TT-CR	CR	cordic_tmr_modes	3676	3676	0	0	1871	0	0	0	4.930	0.101	yes	3676	1871	Parameter MODE bound to: CR - type: string	4	1	2
+CV	TT-CV	CV	cordic_tmr_modes	3724	3724	0	0	1966	0	0	0	5.923	0.119	yes	3724	1966	Parameter MODE bound to: CV - type: string	4	1	2
+LR	TT-LR	LR	cordic_tmr_modes	2776	2776	0	0	1636	0	0	0	6.200	0.100	yes	2776	1636	Parameter MODE bound to: LR - type: string	4	1	2
+LV	TT-LV	LV	cordic_tmr_modes	2653	2653	0	0	1522	0	0	0	6.263	0.101	yes	2653	1522	Parameter MODE bound to: LV - type: string	4	1	2
+HR	TT-HR	HR	cordic_tmr_modes	3908	3908	0	0	1963	0	0	0	6.048	0.099	yes	3908	1963	Parameter MODE bound to: HR - type: string	4	1	2
+HV	TT-HV	HV	cordic_tmr_modes	3994	3994	0	0	2014	0	0	0	5.801	0.124	yes	3994	2014	Parameter MODE bound to: HV - type: string	4	1	2
+CR	TZ-CR	CR	cordic_tmr_modes	3921	3921	0	0	2044	0	0	0	5.245	0.100	yes	3921	2044	Parameter MODE bound to: CR - type: string	4	0	2
+CV	TZ-CV	CV	cordic_tmr_modes	3982	3982	0	0	2092	0	0	0	5.386	0.119	yes	3982	2092	Parameter MODE bound to: CV - type: string	4	0	2
+LR	TZ-LR	LR	cordic_tmr_modes	3322	3322	0	0	2125	0	0	0	6.080	0.088	yes	3322	2125	Parameter MODE bound to: LR - type: string	4	0	2
+LV	TZ-LV	LV	cordic_tmr_modes	3253	3253	0	0	2023	0	0	0	6.192	0.098	yes	3253	2023	Parameter MODE bound to: LV - type: string	4	0	2
+HR	TZ-HR	HR	cordic_tmr_modes	4043	4043	0	0	2077	0	0	0	5.972	0.101	yes	4043	2077	Parameter MODE bound to: HR - type: string	4	0	2
+HV	TZ-HV	HV	cordic_tmr_modes	4111	4111	0	0	2137	0	0	0	6.111	0.090	yes	4111	2137	Parameter MODE bound to: HV - type: string	4	0	2

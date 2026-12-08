@@ -1,0 +1,33 @@
+{
+  "mode": "LV",
+  "arch": "TMR-D",
+  "bits_file": "/home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/LV/census_tmrd/census/census_bits.tsv.gz",
+  "bits_content_sha256": "26578d3c16e85ad9bce94a7945fbbb94ebf952b62c80b0fb2d4dc3ffae46bbcf",
+  "seed": "43947468dfa4adac1119f6112aae705a87d79b46873da282d4485b3aa969a3c4",
+  "exclude_file": "/home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/LV/census_tmrd/x1y6_const_bits.tsv",
+  "exclude_list_size": 916,
+  "excluded_x1y6_const_hits": 916,
+  "by_population": {
+    "dut_columns": 687818,
+    "dut_routing_only": 24406
+  },
+  "by_plane": {
+    "board": 41892,
+    "shared": 8258,
+    "tmr_a": 178050,
+    "tmr_b": 172937,
+    "tmr_c": 173422,
+    "tmr_diag": 112427,
+    "tmr_vot": 832
+  },
+  "functional_pool_ebits": 532583,
+  "n_targets": 5000,
+  "targets_by_plane": {
+    "shared": 81,
+    "tmr_a": 1682,
+    "tmr_b": 1598,
+    "tmr_c": 1630,
+    "tmr_vot": 9
+  },
+  "targets_sha256": "714b2467fa1a3d7dd72fe6c2545edef3d3d86266f0968bddbb2655ff8caf5288"
+}

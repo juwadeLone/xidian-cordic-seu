@@ -1,0 +1,87 @@
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2018.3 (lin64) Build 2405991 Thu Dec  6 23:36:41 MST 2018
+| Date         : Mon Dec  7 14:51:45 2026
+| Host         : cmp running 64-bit Ubuntu 22.04.5 LTS
+| Command      : report_utilization -hierarchical -file /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/CV/build_unp/util_impl_hier.rpt
+| Design       : cseu_unp_modes_top
+| Device       : 7k325tffg900-2
+| Design State : Routed
+--------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++-------------------------------------------------+-------------------------------------+------------+------------+---------+------+------+--------+--------+--------------+
+|                     Instance                    |                Module               | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs | RAMB36 | RAMB18 | DSP48 Blocks |
++-------------------------------------------------+-------------------------------------+------------+------------+---------+------+------+--------+--------+--------------+
+| cseu_unp_modes_top                              |                               (top) |       4303 |       3657 |     646 |    0 | 3688 |    120 |      4 |            1 |
+|   (cseu_unp_modes_top)                          |                               (top) |          1 |          1 |       0 |    0 |   18 |      0 |      0 |            0 |
+|   u_dut                                         |                 cordic_unprot_modes |        598 |        598 |       0 |    0 |  672 |      0 |      0 |            0 |
+|     (u_dut)                                     |                 cordic_unprot_modes |          0 |          0 |       0 |    0 |   25 |      0 |      0 |            0 |
+|     g_st[0].u_st                                |                     rsr_modes_stage |         57 |         57 |       0 |    0 |   39 |      0 |      0 |            0 |
+|     g_st[10].u_st                               |     rsr_modes_stage__parameterized9 |         44 |         44 |       0 |    0 |   45 |      0 |      0 |            0 |
+|     g_st[11].u_st                               |    rsr_modes_stage__parameterized10 |         23 |         23 |       0 |    0 |   29 |      0 |      0 |            0 |
+|     g_st[1].u_st                                |     rsr_modes_stage__parameterized0 |         41 |         41 |       0 |    0 |   53 |      0 |      0 |            0 |
+|     g_st[2].u_st                                |     rsr_modes_stage__parameterized1 |         50 |         50 |       0 |    0 |   57 |      0 |      0 |            0 |
+|     g_st[3].u_st                                |     rsr_modes_stage__parameterized2 |         50 |         50 |       0 |    0 |   57 |      0 |      0 |            0 |
+|     g_st[4].u_st                                |     rsr_modes_stage__parameterized3 |         49 |         49 |       0 |    0 |   57 |      0 |      0 |            0 |
+|     g_st[5].u_st                                |     rsr_modes_stage__parameterized4 |         49 |         49 |       0 |    0 |   57 |      0 |      0 |            0 |
+|     g_st[6].u_st                                |     rsr_modes_stage__parameterized5 |         47 |         47 |       0 |    0 |   57 |      0 |      0 |            0 |
+|     g_st[7].u_st                                |     rsr_modes_stage__parameterized6 |         47 |         47 |       0 |    0 |   57 |      0 |      0 |            0 |
+|     g_st[8].u_st                                |     rsr_modes_stage__parameterized7 |         46 |         46 |       0 |    0 |   57 |      0 |      0 |            0 |
+|     g_st[9].u_st                                |     rsr_modes_stage__parameterized8 |         45 |         45 |       0 |    0 |   57 |      0 |      0 |            0 |
+|     u_out                                       |                  rsr_modes_out_lane |         50 |         50 |       0 |    0 |   25 |      0 |      0 |            0 |
+|   u_eth_clk                                     |                        cseu_eth_clk |          2 |          2 |       0 |    0 |    0 |      0 |      0 |            0 |
+|   u_gmii_rgmii                                  |                       gmii_to_rgmii |          0 |          0 |       0 |    0 |    0 |      0 |      0 |            0 |
+|   u_harness                                     |              cseu_harness_unp_modes |       3311 |       2691 |     620 |    0 | 2690 |    120 |      1 |            1 |
+|     (u_harness)                                 |              cseu_harness_unp_modes |        104 |        104 |       0 |    0 |    0 |     96 |      0 |            0 |
+|     u_cmd                                       |                            cseu_cmd |        971 |        971 |       0 |    0 | 1237 |      0 |      0 |            1 |
+|     u_id                                        |                             cseu_id |         12 |         12 |       0 |    0 |   67 |      0 |      0 |            0 |
+|     u_run                                       |                      cseu_run_modes |        524 |        504 |      20 |    0 |  412 |     24 |      0 |            0 |
+|     u_rx                                        |                             uart_rx |         28 |         28 |       0 |    0 |   35 |      0 |      0 |            0 |
+|     u_sem_bridge                                |                     cseu_sem_bridge |        579 |        183 |     396 |    0 |   94 |      0 |      0 |            0 |
+|     u_tx                                        |                             uart_tx |         26 |         26 |       0 |    0 |   25 |      0 |      0 |            0 |
+|     u_udp_tx                                    |                         cseu_udp_tx |       1068 |        864 |     204 |    0 |  820 |      0 |      1 |            0 |
+|       (u_udp_tx)                                |                         cseu_udp_tx |        131 |        131 |       0 |    0 |  321 |      0 |      0 |            0 |
+|       u_engine                                  |                       udp_tx_engine |        559 |        355 |     204 |    0 |  169 |      0 |      0 |            0 |
+|       u_eth_tx                                  |                          udp_eth_tx |        378 |        378 |       0 |    0 |  330 |      0 |      1 |            0 |
+|         eth_tx_crc                              |                          eth_tx_crc |         55 |         55 |       0 |    0 |   70 |      0 |      0 |            0 |
+|         udp_eth_tx_cal_check_sum0               |            udp_eth_tx_cal_check_sum |        222 |        222 |       0 |    0 |  235 |      0 |      1 |            0 |
+|           (udp_eth_tx_cal_check_sum0)           |            udp_eth_tx_cal_check_sum |        194 |        194 |       0 |    0 |  181 |      0 |      0 |            0 |
+|           fifo_data                             |                      FWFT_sync_fifo |         28 |         28 |       0 |    0 |   54 |      0 |      1 |            0 |
+|             xpm_fifo_sync_inst                  |                       xpm_fifo_sync |         28 |         28 |       0 |    0 |   54 |      0 |      1 |            0 |
+|               (xpm_fifo_sync_inst)              |                       xpm_fifo_sync |          5 |          5 |       0 |    0 |    0 |      0 |      0 |            0 |
+|               xpm_fifo_base_inst                |                       xpm_fifo_base |         23 |         23 |       0 |    0 |   54 |      0 |      1 |            0 |
+|                 (xpm_fifo_base_inst)            |                       xpm_fifo_base |          2 |          2 |       0 |    0 |    4 |      0 |      0 |            0 |
+|                 gen_sdpram.xpm_memory_base_inst |                     xpm_memory_base |          0 |          0 |       0 |    0 |    0 |      0 |      1 |            0 |
+|                 rdp_inst                        |    xpm_counter_updn__parameterized2 |         11 |         11 |       0 |    0 |   11 |      0 |      0 |            0 |
+|                 rdpp1_inst                      |    xpm_counter_updn__parameterized3 |          1 |          1 |       0 |    0 |   11 |      0 |      0 |            0 |
+|                 rst_d1_inst                     |                    xpm_fifo_reg_bit |          2 |          2 |       0 |    0 |    1 |      0 |      0 |            0 |
+|                 wrp_inst                        |  xpm_counter_updn__parameterized2_0 |          5 |          5 |       0 |    0 |   11 |      0 |      0 |            0 |
+|                 wrpp1_inst                      |  xpm_counter_updn__parameterized3_1 |          0 |          0 |       0 |    0 |   11 |      0 |      0 |            0 |
+|                 xpm_fifo_rst_inst               |                        xpm_fifo_rst |          2 |          2 |       0 |    0 |    5 |      0 |      0 |            0 |
+|         udp_eth_tx_gen_udp_frame0               |            udp_eth_tx_gen_udp_frame |        106 |        106 |       0 |    0 |   25 |      0 |      0 |            0 |
+|   u_sem                                         |                         sem_wrapper |        391 |        365 |      26 |    0 |  308 |      0 |      3 |            0 |
+|     (u_sem)                                     |                         sem_wrapper |          0 |          0 |       0 |    0 |    0 |      0 |      0 |            0 |
+|     u_sem_0                                     |                               sem_0 |        391 |        365 |      26 |    0 |  308 |      0 |      3 |            0 |
+|       inst                                      |  sem_0sem_v4_1_11_x7_sem_controller |        391 |        365 |      26 |    0 |  308 |      0 |      3 |            0 |
+|         (inst)                                  |  sem_0sem_v4_1_11_x7_sem_controller |         16 |         16 |       0 |    0 |  198 |      0 |      0 |            0 |
+|         controller_dbuffer                      |     sem_0sem_v4_1_11_x7_sem_dbuffer |        198 |        198 |       0 |    0 |   37 |      0 |      1 |            0 |
+|           (controller_dbuffer)                  |     sem_0sem_v4_1_11_x7_sem_dbuffer |        120 |        120 |       0 |    0 |   36 |      0 |      0 |            0 |
+|           controller_dbuffer_mem                | sem_0sem_v4_1_11_x7_sem_dbuffer_mem |         78 |         78 |       0 |    0 |    1 |      0 |      1 |            0 |
+|         controller_kcpsm3                       |      sem_0sem_v4_1_11_x7_sem_kcpsm3 |        163 |        137 |      26 |    0 |   68 |      0 |      0 |            0 |
+|         orig.controller_instrom                 |     sem_0sem_v4_1_11_x7_sem_instrom |         14 |         14 |       0 |    0 |    5 |      0 |      2 |            0 |
+|           (orig.controller_instrom)             |     sem_0sem_v4_1_11_x7_sem_instrom |         14 |         14 |       0 |    0 |    5 |      0 |      0 |            0 |
+|           fw0                                   |         sem_0sem_v4_1_11_x7_sem_fw0 |          0 |          0 |       0 |    0 |    0 |      0 |      1 |            0 |
+|           fw1                                   |         sem_0sem_v4_1_11_x7_sem_fw1 |          0 |          0 |       0 |    0 |    0 |      0 |      1 |            0 |
++-------------------------------------------------+-------------------------------------+------------+------------+---------+------+------+--------+--------+--------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

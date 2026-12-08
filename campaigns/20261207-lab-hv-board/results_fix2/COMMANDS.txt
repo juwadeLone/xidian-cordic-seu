@@ -1,0 +1,38 @@
+# COMMANDS.txt — TASK_fix2 results_fix2
+# All commands were run on the lab host.  Paths abbreviated: WT=/home/xdu/l/cordic_seu_work/20261207-modes-board-fix/src, WORK=/home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work, FIX2=/home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/fix2.
+
+## F8c offline rescoring (10 parallel run_paper_stats invocations are expanded inside this script)
+bash /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/fix2/rescore/run_rescore.sh
+python3 /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/fix2/rescore/make_compare.py
+
+## F8d HR CR-S2 power rerun (S2_STEP=17; existing routed DCPs hash-checked first)
+# exact hash-check script/result: hr_s2_power/dcp_sha256_check.txt
+S2_STEP=17 bash /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/src/rsr_modes/board/power/run_power_modes.sh /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/src HR /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/HR/build_unp/cseu_unp_modes_top_routed.dcp /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/HR/build_tmr_clean/cseu_tmr_modes_top_routed.dcp /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/HR/build_rsr/cseu_rsr_modes_top_routed.dcp /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/fix2/hr_s2_power/power_saif
+
+## F8e LV volatile health/programming and three reshoots
+python3 /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/src/rsr_modes/board/host/modes_health.py --arch tmrd --mode LV --usr c5f302d1 --bit /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/LV/build_tmrd/cseu_tmrd_modes_top.bit --out /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/fix2/lv_reshoot/health --stim-dir /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/stim/LV --port /dev/ttyACM0 --udp-iface enp4s0
+python3 /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/src/rsr_modes/board/host/modes_inject_tmrd.py --phase b --mode LV --usr c5f302d1 --stim-dir /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/stim/LV --pairs /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/fix2/lv_reshoot/inputs/tmrlvb_433.tsv --bit /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/LV/build_tmrd/cseu_tmrd_modes_top.bit --out /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/fix2/lv_reshoot/pair_tmrlvb_433 --port /dev/ttyACM0 --udp-iface enp4s0
+python3 /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/src/rsr_modes/board/host/modes_inject_tmrd.py --phase a --mode LV --usr c5f302d1 --stim-dir /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/stim/LV --targets /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/fix2/lv_reshoot/inputs/tmrlva_04246.tsv --bit /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/LV/build_tmrd/cseu_tmrd_modes_top.bit --out /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/fix2/lv_reshoot/single_tmrlva_04246 --port /dev/ttyACM0 --udp-iface enp4s0
+python3 /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/src/rsr_modes/board/host/modes_inject_tmrd.py --phase a --mode LV --usr c5f302d1 --stim-dir /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/stim/LV --targets /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/fix2/lv_reshoot/inputs/tmrlva_00549.tsv --bit /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/LV/build_tmrd/cseu_tmrd_modes_top.bit --out /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/fix2/lv_reshoot/single_tmrlva_00549 --port /dev/ttyACM0 --udp-iface enp4s0
+
+## F8f/F8h report-only census analysis
+python3 /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/fix2/popconst/count_popconst.py
+# census_notes.md was written from popconst_summary.json plus census_summary.json values quoted in the note.
+
+## F8g positive control
+/tools/Xilinx/Vivado/2018.3/bin/vivado -mode batch -nojournal -log /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/fix2/positive_xdomain_hv_tmr_clean/xdomain_full.log -source /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/src/rsr_modes/board/vivado/xdomain_full_tmr.tcl -tclargs /home/xdu/JuWade_research/cordic_error/modes_board/runs/HV/build_tmr_clean/cseu_tmr_modes_top_routed.dcp /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/fix2/positive_xdomain_hv_tmr_clean/xdomain_full_tmr.txt
+
+## Wrap-up A artifact completion and F8i packaging
+python3 /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/fix2/complete_deliver_a.py
+python3 /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/fix2/assemble_results_fix2.py
+# Temporary-index publication method (variable form; the commit id is produced at run time and therefore
+# cannot be embedded in the package being committed):
+#   IDX=$(mktemp /tmp/results_fix2_index.XXXXXX)
+#   export GIT_INDEX_FILE=$IDX
+#   git --git-dir=/home/xdu/l/cordic_seu/.git read-tree origin/lab
+#   (cd /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/fix2/staging_root && #    git --git-dir=/home/xdu/l/cordic_seu/.git --work-tree=/home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/fix2/staging_root #      add -f -- campaigns/20261207-lab-hv-board/results_fix2)
+#   TREE=$(git --git-dir=/home/xdu/l/cordic_seu/.git write-tree)
+#   COMMIT=$(printf '%s
+' 'results_fix2 20261207-lab-hv-board: TASK_fix2 repair package' | #     git --git-dir=/home/xdu/l/cordic_seu/.git commit-tree "$TREE" -p origin/lab)
+#   git -C /home/xdu/l/cordic_seu push origin "$COMMIT":refs/heads/lab
+# These commands mutate only the new campaigns/20261207-lab-hv-board/results_fix2/ tree.

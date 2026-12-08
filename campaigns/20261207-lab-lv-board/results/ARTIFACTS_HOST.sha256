@@ -1,0 +1,26 @@
+# Host-retained build/census/large(>45MB) artifacts (not committed per AGENTS.md)
+ed67939553b1d8a0449a1b11513036bb34b4955b17c29086e38ee3b42d59b702  /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/LV/build_unp/cseu_unp_modes_top.bit  # 11443727 bytes
+89297014b6c1080c95014e565d2fba07d1cfcc1d449c3a8201b96cc232d153f1  /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/LV/build_unp/cseu_unp_modes_top.ebd  # 77552545 bytes
+9fcdf5e8a088fc336585bad94ee47eca67f4287f09ed81f362909b99d390f392  /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/LV/build_unp/cseu_unp_modes_top.ebc  # 77552545 bytes
+7081d0f46592daf76843dc8cabbb030bb8e9f3c03092a018c0d99e2bcafa587c  /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/LV/build_unp/cseu_unp_modes_top_routed.dcp  # 4201092 bytes
+8b6809451fc1f3eef71f94c445b504cfac95e25242cd387a54671ca9d56ab9ad  /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/LV/build_tmr_clean/cseu_tmr_modes_top.bit  # 11443727 bytes
+73ed8072324d17c00d59f531125f67448304c966cc8dbb4ef753a9be0236aaca  /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/LV/build_tmr_clean/cseu_tmr_modes_top.ebd  # 77552545 bytes
+b2784fa65de2fd89cdd1a1bde44b032ca5e8d3a4858c2b5249a044e33458b396  /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/LV/build_tmr_clean/cseu_tmr_modes_top.ebc  # 77552545 bytes
+8c0ab670a7c34cfe35b877aa9a8d952db7e586ef270f82c50088a59ea8ae2ab3  /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/LV/build_tmr_clean/cseu_tmr_modes_top_routed.dcp  # 5650768 bytes
+5e3020032439798fa0c596139d655e0b91037dbc600d338a89e1dd8d1a205050  /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/LV/build_tmrd/cseu_tmrd_modes_top.bit  # 11443728 bytes
+0c277a36a9efd338c6bcf29403cd6c9d055c9ae954a04d6fda91adfac7fe792c  /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/LV/build_tmrd/cseu_tmrd_modes_top.ebd  # 77552546 bytes
+507c46907a56ec36ac2f02a4647f3e8caec4d4ba73ddf8857fc6efefeab0c289  /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/LV/build_tmrd/cseu_tmrd_modes_top.ebc  # 77552546 bytes
+b233fb428e820228be2fc1d01360fac3314d6e2460d7c6f0c6ba2787946fedb9  /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/LV/build_tmrd/cseu_tmrd_modes_top_routed.dcp  # 6017482 bytes
+84dd987d693faa30d4a1f2f8f881fb91aea81e1767bd3487cae8b5f44c412fe6  /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/LV/build_rsr/cseu_rsr_modes_top.bit  # 11443727 bytes
+c16c6026f724dbb459191d0425e0328595bc95da7d449f6a17cb20e59691fd01  /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/LV/build_rsr/cseu_rsr_modes_top.ebd  # 77552545 bytes
+69ca52dc7ce9cdac29394ef0abee0c3559cf02c73862fe33c36c2931c4af2338  /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/LV/build_rsr/cseu_rsr_modes_top.ebc  # 77552545 bytes
+77b3439ce931773f6d84c03e37c6361c330ab34c1291501a9cc39ef0aef1cf9e  /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/LV/build_rsr/cseu_rsr_modes_top_routed.dcp  # 5253002 bytes
+a73a9eeefdd23ad7f78d7d790b950fc097f9e13d356558ec311751511ecf6315  /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/LV/census_unp/census/census_bits.tsv.gz  # 1093505 bytes
+368fbf48bae437f08a5d9227afca077ce24604e9a79f4bba8361d2b17158c15a  /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/LV/census_tmrd/census/census_bits.tsv.gz  # 11074599 bytes
+28644ff9719b18604cad41318f63223857c0cc6af5a565f581e5170a4db7e57d  /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/LV/census_rsr/census/census_bits.tsv.gz  # 6091859 bytes
+c1150cbcaf1984e9507ca796967f1bcf0d4fb47ce7bf55c9b327d299208e1c0f  /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/LV/phase_a_unp/sparse_diffs.jsonl.gz  # 53856912 bytes
+990ec663b66a0effeed17cf2d2991232122a6e54d70efa6f4e67e137bade6850  /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/LV/phase_a_unp/shots.jsonl  # 3860796 bytes
+12d366a01d854d8b77ea2a3e68aca17db076ec5af7d100e75e1d134b0fe76180  /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/LV/phase_a_tmrd/shots.jsonl  # 4296345 bytes
+605fa0c447a7f66d5f25f17c3f8d06b72750c423bed4a469e03417132787f7a6  /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/LV/phase_b_tmrd/run/trials.jsonl  # 555026 bytes
+aa0a878e8a35b328ce84035a22aadc31c0aec22cb81eac7b512ff166a4f5b737  /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/LV/phase_a_rsr/shots.jsonl  # 10272843 bytes
+f8950aae7dc2fc6771c3752f363e9b313e5ffec93f6e6ef486e574f71c2a9375  /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/LV/phase_b_rsr/run/trials.jsonl  # 3087373 bytes

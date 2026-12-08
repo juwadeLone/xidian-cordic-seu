@@ -1,0 +1,47 @@
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2018.3 (lin64) Build 2405991 Thu Dec  6 23:36:41 MST 2018
+| Date         : Mon Dec  7 19:28:07 2026
+| Host         : cmp running 64-bit Ubuntu 22.04.5 LTS
+| Command      : report_utilization -cells [get_cells u_dut] -hierarchical -file /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/LR/build_rsr/util_dut.rpt
+| Design       : cseu_rsr_modes_top
+| Device       : 7k325tffg900-2
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++--------------------+----------------------------------+------------+------------+---------+------+-----+--------+--------+--------------+
+|      Instance      |              Module              | Total LUTs | Logic LUTs | LUTRAMs | SRLs | FFs | RAMB36 | RAMB18 | DSP48 Blocks |
++--------------------+----------------------------------+------------+------------+---------+------+-----+--------+--------+--------------+
+| u_dut              |                 cordic_rsr_modes |       2172 |       2172 |       0 |    0 | 995 |      0 |      0 |            0 |
+|   u_dut            |                 cordic_rsr_modes |       2172 |       2172 |       0 |    0 | 995 |      0 |      0 |            0 |
+|     (u_dut)        |                 cordic_rsr_modes |        207 |        207 |       0 |    0 |  60 |      0 |      0 |            0 |
+|     g_out[0].u_out |            rsr_modes_out_lane__1 |         43 |         43 |       0 |    0 |  13 |      0 |      0 |            0 |
+|     g_out[1].u_out |            rsr_modes_out_lane__2 |         43 |         43 |       0 |    0 |  13 |      0 |      0 |            0 |
+|     g_out[2].u_out |               rsr_modes_out_lane |         43 |         43 |       0 |    0 |  13 |      0 |      0 |            0 |
+|     g_st[0].u_st   |                  rsr_modes_stage |         35 |         35 |       0 |    0 |  56 |      0 |      0 |            0 |
+|     g_st[10].u_st  |  rsr_modes_stage__parameterized9 |        124 |        124 |       0 |    0 |  63 |      0 |      0 |            0 |
+|     g_st[11].u_st  | rsr_modes_stage__parameterized10 |        123 |        123 |       0 |    0 |  63 |      0 |      0 |            0 |
+|     g_st[12].u_st  | rsr_modes_stage__parameterized11 |        121 |        121 |       0 |    0 |  52 |      0 |      0 |            0 |
+|     g_st[1].u_st   |  rsr_modes_stage__parameterized0 |         99 |         99 |       0 |    0 |  61 |      0 |      0 |            0 |
+|     g_st[2].u_st   |  rsr_modes_stage__parameterized1 |        126 |        126 |       0 |    0 |  62 |      0 |      0 |            0 |
+|     g_st[3].u_st   |  rsr_modes_stage__parameterized2 |        127 |        127 |       0 |    0 |  62 |      0 |      0 |            0 |
+|     g_st[4].u_st   |  rsr_modes_stage__parameterized3 |        128 |        128 |       0 |    0 |  62 |      0 |      0 |            0 |
+|     g_st[5].u_st   |  rsr_modes_stage__parameterized4 |        128 |        128 |       0 |    0 |  63 |      0 |      0 |            0 |
+|     g_st[6].u_st   |  rsr_modes_stage__parameterized5 |        128 |        128 |       0 |    0 |  63 |      0 |      0 |            0 |
+|     g_st[7].u_st   |  rsr_modes_stage__parameterized6 |        127 |        127 |       0 |    0 |  63 |      0 |      0 |            0 |
+|     g_st[8].u_st   |  rsr_modes_stage__parameterized7 |        126 |        126 |       0 |    0 |  63 |      0 |      0 |            0 |
+|     g_st[9].u_st   |  rsr_modes_stage__parameterized8 |        125 |        125 |       0 |    0 |  63 |      0 |      0 |            0 |
+|     u_ctrl         |                   rsr_modes_ctrl |        320 |        320 |       0 |    0 | 100 |      0 |      0 |            0 |
++--------------------+----------------------------------+------------+------------+---------+------+-----+--------+--------+--------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

@@ -1,0 +1,6 @@
+utc_packaged: 2026-12-07T11:22:04Z
+code_branch: modes-board-hv
+code_commit: 02353d59ed94a12f2211bd8a0c37d0b46f0923b3
+vivado: Vivado v2018.3 (64-bit)
+python: 3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]
+board: XC7K325T-2FFG900 (KC705), volatile JTAG only

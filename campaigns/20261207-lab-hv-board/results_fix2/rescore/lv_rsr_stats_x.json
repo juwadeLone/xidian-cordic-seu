@@ -1,0 +1,264 @@
+{
+  "A": 144,
+  "D_tail": {
+    "10": 1,
+    "11": 1,
+    "12": 0,
+    "13": 0
+  },
+  "F": 18,
+  "F_alarm": 8,
+  "F_silent": 10,
+  "N": 3587,
+  "T": 1240,
+  "U": 11,
+  "arch": "RSR",
+  "attempted": 5000,
+  "bootstrap": {
+    "repetitions": 10000,
+    "seed": 20261207
+  },
+  "clause_i_reclassified": [],
+  "code_commit": "3ea4e741a0d1b9a96d1bdd22887eef7997629a88",
+  "fail_by_group": {
+    "ctrl": 4,
+    "fold": 6,
+    "output": 2,
+    "stage_add": 1,
+    "stage_byp": 1,
+    "stage_mixed": 2,
+    "stage_reg": 2
+  },
+  "inputs": {
+    "census_summary": {
+      "bytes": 1477,
+      "path": "/home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/LV/census_rsr/targets/census_summary.json",
+      "sha256": "830f656ca11bc7d324c78919d123075e07374231b565e48822b6781decfaf7ba"
+    },
+    "pairs": {
+      "bytes": 86382,
+      "path": "/home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/LV/phase_b_rsr/pairs/phase_b_pairs.tsv",
+      "sha256": "535a2a6872efb7f90c24e177c441d0e0fbfe4d3ea9c3d5e9d5e106eb17d2598f"
+    },
+    "shots_a": {
+      "bytes": 10272843,
+      "path": "/home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/LV/phase_a_rsr/shots.jsonl",
+      "sha256": "aa0a878e8a35b328ce84035a22aadc31c0aec22cb81eac7b512ff166a4f5b737"
+    },
+    "shots_b": {
+      "bytes": 3087373,
+      "path": "/home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/LV/phase_b_rsr/run/trials.jsonl",
+      "sha256": "f8950aae7dc2fc6771c3752f363e9b313e5ffec93f6e6ef486e574f71c2a9375"
+    },
+    "stim_meta": {
+      "bytes": 2523,
+      "path": "/home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/stim/LV/lv_meta.json",
+      "sha256": "4491bd92abbbe0ac07013a1f2eaeccd9c84b1925ffcded2afb4993d50d68b0b8"
+    }
+  },
+  "mode": "LV",
+  "n_hang": 7,
+  "n_pop": 367704,
+  "phase_b": {
+    "U": 0,
+    "attempted": 800,
+    "cells": {
+      "AA": {
+        "U": 0,
+        "ci95": [
+          0.0,
+          0.13319225276039096
+        ],
+        "fail": 0,
+        "judged": 25,
+        "rate": 0.0,
+        "recovered_2evict_T": 0,
+        "weight": 0.0008315531335680395
+      },
+      "AN": {
+        "U": 0,
+        "ci95": [
+          0.0,
+          0.05580153215404492
+        ],
+        "fail": 0,
+        "judged": 65,
+        "rate": 0.0,
+        "recovered_2evict_T": 0,
+        "weight": 0.04183336940786602
+      },
+      "AT": {
+        "U": 0,
+        "ci95": [
+          0.15798194334574572,
+          0.3305170572855507
+        ],
+        "fail": 21,
+        "judged": 90,
+        "rate": 0.23333333333333334,
+        "recovered_2evict_T": 2,
+        "weight": 0.014451663317197687
+      },
+      "NN": {
+        "U": 0,
+        "ci95": [
+          0.0,
+          0.02147968879993159
+        ],
+        "fail": 0,
+        "judged": 175,
+        "rate": 0.0,
+        "recovered_2evict_T": 0,
+        "weight": 0.5206251949079418
+      },
+      "TN": {
+        "U": 0,
+        "ci95": [
+          0.0,
+          0.02147968879993159
+        ],
+        "fail": 0,
+        "judged": 175,
+        "rate": 0.0,
+        "recovered_2evict_T": 5,
+        "weight": 0.3600939841633342
+      },
+      "TT-far": {
+        "U": 0,
+        "ci95": [
+          0.004229205806016861,
+          0.05435846162407737
+        ],
+        "fail": 2,
+        "judged": 130,
+        "rate": 0.015384615384615385,
+        "recovered_2evict_T": 114,
+        "weight": 0.0384868750898483
+      },
+      "TT-near": {
+        "U": 0,
+        "ci95": [
+          0.0012620044303244572,
+          0.03934839348086899
+        ],
+        "fail": 1,
+        "judged": 140,
+        "rate": 0.007142857142857143,
+        "recovered_2evict_T": 90,
+        "weight": 0.02367735998024392
+      }
+    },
+    "dropped_clause_i": 0,
+    "judged": 800,
+    "p_hat": 0.00413328454448473,
+    "p_hat_ci95": [
+      0.00260996223122113,
+      0.00588019141291973
+    ],
+    "recovered_2evict_T_total": 211,
+    "u": 0.011306370796129006,
+    "u_ci95": [
+      0.007768859323501449,
+      0.015261860128050258
+    ]
+  },
+  "population_source": "census_summary:functional_pool_ebits",
+  "q": 0.0036079374624173183,
+  "q_ci95": [
+    0.002283466954069239,
+    0.005696249447785617
+  ],
+  "q_with_hang": 0.0050040032025620495,
+  "raw_counts": {
+    "A": 144,
+    "F_alarm": 8,
+    "F_silent": 10,
+    "N": 3587,
+    "T": 1240,
+    "U": 11
+  },
+  "recovery_transient": {
+    "ev_lat_clks": {
+      "max": 22731.0,
+      "n": 701,
+      "p50": 6313.0,
+      "p90": 11792.0,
+      "p95": 14522.0,
+      "p99": 18325.0
+    },
+    "last_wrong_clks": {
+      "max": 22172.0,
+      "n": 701,
+      "p50": 5401.0,
+      "p90": 10628.0,
+      "p95": 12818.0,
+      "p99": 16735.0
+    },
+    "wrong_words_legal": {
+      "max": 5685.0,
+      "n": 701,
+      "p50": 340.0,
+      "p90": 2504.0,
+      "p95": 2791.0,
+      "p99": 4491.0
+    }
+  },
+  "sigma": 1326.6530366806976,
+  "throughput": {
+    "effective_throughput": 0.9379060671687623,
+    "mode_notready_N": 1921,
+    "n_valid": 29016
+  },
+  "tolerance_curve": {
+    "1": {
+      "count": 1280,
+      "rate": 0.2565644417718982
+    },
+    "1024": {
+      "count": 5,
+      "rate": 0.0010022048506714773
+    },
+    "128": {
+      "count": 10,
+      "rate": 0.0020044097013429546
+    },
+    "16": {
+      "count": 13,
+      "rate": 0.002605732611745841
+    },
+    "2": {
+      "count": 17,
+      "rate": 0.003407496492283023
+    },
+    "256": {
+      "count": 10,
+      "rate": 0.0020044097013429546
+    },
+    "3": {
+      "count": 15,
+      "rate": 0.003006614552014432
+    },
+    "32": {
+      "count": 12,
+      "rate": 0.0024052916416115455
+    },
+    "4": {
+      "count": 15,
+      "rate": 0.003006614552014432
+    },
+    "512": {
+      "count": 5,
+      "rate": 0.0010022048506714773
+    },
+    "64": {
+      "count": 11,
+      "rate": 0.00220485067147725
+    },
+    "8": {
+      "count": 13,
+      "rate": 0.002605732611745841
+    }
+  },
+  "utc": "2026-12-08T02:53:19Z",
+  "valid": 4989
+}

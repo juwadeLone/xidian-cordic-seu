@@ -1,0 +1,22 @@
+created_utc: 2026-12-06T17:20:58Z
+rsr_modes_repo: /home/xdu/l/cordic_seu_work/20261206-lab-rsr-modes-tmrtrim/src
+rsr_modes_head: 23a00bca0e0dfc99dbaac61e0699904c831b1f3d
+rsr_modes_branch: rsr-modes-tmrtrim
+rsr_modes_status: 
+ref_export: /home/xdu/JuWade_research/cordic_error/xidian-cordic-seu-export
+ref_v4p: /home/xdu/JuWade_research/cordic_error/rsr_v4p/board_v4
+
+# Pinned kernel RTL & trim table SHA-256 (read-only inputs)
+314caad67c57538af350e7019c1e59ef9ff61150823d6d5d573eaf85a21d6ac7  /home/xdu/l/cordic_seu_work/20261206-lab-rsr-modes-tmrtrim/src/rsr_modes/rtl/cordic_rsr_modes.sv
+c874eadd0fb7dd9df287cd01fb3cb89284e00e99837141afcc1d117676c80675  /home/xdu/l/cordic_seu_work/20261206-lab-rsr-modes-tmrtrim/src/rsr_modes/rtl/cordic_unprot_modes.sv
+597fbcd831b85d8eef88bceaddceda2d8361e4e2d046a9404f41f14d9898c5ff  /home/xdu/l/cordic_seu_work/20261206-lab-rsr-modes-tmrtrim/src/rsr_modes/tmr/cordic_tmr_modes.sv
+sha256sum: /home/xdu/l/cordic_seu_work/20261206-lab-rsr-modes-tmrtrim/src/rsr_modes/tmr/trim/trim_tables.svh: 没有那个文件或目录
+b214d7324cf86a9f13f90106d8ffa18ade3ca742dc05a7f883d19afaaad9a7e7  /home/xdu/l/cordic_seu_work/20261206-lab-rsr-modes-tmrtrim/results/B_fix/trim/trim_table.tsv
+sha256sum: /home/xdu/l/cordic_seu_work/20261206-lab-rsr-modes-tmrtrim/src/rsr_modes/model/cordic_modes_ref.py: 没有那个文件或目录
+d44ba69ad5939b78d655ade97537d220a2563faa2dfaa958752bb6757dc2dff0  /home/xdu/l/cordic_seu_work/20261206-lab-rsr-modes-tmrtrim/src/rsr_modes/model/vectors/HV_vectors.txt
+31b8c8ffe07274ec1b485fb114bacdcf5a07ec7ae9c8dd96eb045b83e7fbaacc  /home/xdu/l/cordic_seu_work/20261206-lab-rsr-modes-tmrtrim/src/rsr_modes/model/vectors/HV_ref_10.hex
+13147f411921690a2285ede6340163c38bea365b0f09319b965f114aa0eade07  /home/xdu/l/cordic_seu_work/20261206-lab-rsr-modes-tmrtrim/src/rsr_modes/model/vectors/HV_ref_11.hex
+7e995a685ddeb69c182849411d7e05cfb48984e2f899a2159f4f06729172f29c  /home/xdu/l/cordic_seu_work/20261206-lab-rsr-modes-tmrtrim/src/rsr_modes/model/vectors/HV_ref_12.hex
+95d49823105a6786eba251f6dbdb1463ef7192204d18940c0c7c3bd49d6284c0  /home/xdu/l/cordic_seu_work/20261206-lab-rsr-modes-tmrtrim/src/rsr_modes/model/vectors/HV_ref_13.hex
+71218052ba4576de6d5f8f63f3205f7cc500a14ae40d4c94ddef40a106d14d36  /home/xdu/JuWade_research/cordic_error/xidian-cordic-seu-export/rtl/tmr/tmr_voter.sv
+f72cc380fcd9c79fc02e27bab4aa95b4aebc9c6247e59750842c47a898d0d3b3  /home/xdu/JuWade_research/cordic_error/xidian-cordic-seu-export/rtl/tmr/cordic_tmr_obs.sv

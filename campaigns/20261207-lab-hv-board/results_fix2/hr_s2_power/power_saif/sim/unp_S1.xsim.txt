@@ -1,0 +1,31 @@
+
+****** xsim v2018.3 (64-bit)
+  **** SW Build 2405991 on Thu Dec  6 23:36:41 MST 2018
+  **** IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+    ** Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+
+source xsim.dir/snap/xsim_script.tcl
+# xsim {snap} -testplusarg warm=2000 -testplusarg win=28000 -testplusarg tail=200 -autoloadwcfg -tclbatch {/home/xdu/l/cordic_seu_work/20261207-modes-board-fix/src/rsr_modes/board/power/sim_saif.tcl}
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+source /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/src/rsr_modes/board/power/sim_saif.tcl
+## set t0   $::env(PW_T0_NS)
+## set tw   $::env(PW_TW_NS)
+## set saif $::env(PW_SAIF)
+## puts "PWSIM run_to ${t0} ns window ${tw} ns saif $saif"
+PWSIM run_to 20110 ns window 280000 ns saif /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/fix2/hr_s2_power/power_saif/work/sim/unp_S1/unp_S1.saif
+## run ${t0} ns
+PWRTB start kind unp stimkind 1 warm 2000 win 28000 tail 200 window_ns 20110 300110 vec0 000/000/3ca
+## open_saif $saif
+## log_saif [get_objects -r /*/u_dut/*]
+## run ${tw} ns
+run: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:14 . Memory (MB): peak = 1381.508 ; gain = 8.004 ; free physical = 2307 ; free virtual = 358024
+## close_saif
+## puts "PWSIM saif_closed at [current_time]"
+PWSIM saif_closed at 300110 ns
+## run all
+PWRTB counts kind unp stimkind 1 launched_all 30200 outputs_all 30187 errors_all 0 launched_win 28000 outputs_win 28000 errors_win 0 notready_win 0 pending_end 13
+PWRTB RESULT ok kind unp stimkind 1
+$finish called at time : 302106 ns : File "/home/xdu/l/cordic_seu_work/20261207-modes-board-fix/src/rsr_modes/board/power/tb_power_modes.sv" Line 289
+## quit
+INFO: [Common 17-206] Exiting xsim at Tue Dec  8 10:55:27 2026...

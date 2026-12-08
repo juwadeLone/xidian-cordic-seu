@@ -1,0 +1,141 @@
+{
+  "kinds": [
+    "unp",
+    "tmr",
+    "rsr"
+  ],
+  "cases": {
+    "A": {
+      "unp": {
+        "dut_full_mW": 20.023,
+        "dut_zero_mW": 2.664,
+        "dynamic_full_mW": 425.106,
+        "matched": "NA",
+        "dut_match_pct": null,
+        "confidence": "Medium",
+        "tb_result": null,
+        "launched_win": null
+      },
+      "tmr": {
+        "dut_full_mW": 370.883,
+        "dut_zero_mW": 8.432,
+        "dynamic_full_mW": 783.423,
+        "matched": "NA",
+        "dut_match_pct": null,
+        "confidence": "Medium",
+        "tb_result": null,
+        "launched_win": null
+      },
+      "rsr": {
+        "dut_full_mW": 80.425,
+        "dut_zero_mW": 4.349,
+        "dynamic_full_mW": 680.63,
+        "matched": "NA",
+        "dut_match_pct": null,
+        "confidence": "Medium",
+        "tb_result": null,
+        "launched_win": null
+      },
+      "ratios": {
+        "rsr_over_tmr": 0.21684736156685533,
+        "rsr_over_unp": 4.016630874494331,
+        "tmr_over_unp": 18.522848723967435,
+        "added_rsr_over_added_tmr": 0.1721541355526421,
+        "added_rsr_over_added_tmr_zero": 0.292128987517337
+      }
+    },
+    "S1": {
+      "unp": {
+        "dut_full_mW": 17.36,
+        "dut_zero_mW": 2.664,
+        "dynamic_full_mW": 422.829,
+        "matched": "20%   (2334/11490)",
+        "dut_match_pct": 100.38709677419355,
+        "confidence": "Medium",
+        "tb_result": "ok",
+        "launched_win": 28000
+      },
+      "tmr": {
+        "dut_full_mW": 324.483,
+        "dut_zero_mW": 8.432,
+        "dynamic_full_mW": 737.379,
+        "matched": "49%   (8825/18020)",
+        "dut_match_pct": 100.10208711433756,
+        "confidence": "Medium",
+        "tb_result": "ok",
+        "launched_win": 28000
+      },
+      "rsr": {
+        "dut_full_mW": 64.209,
+        "dut_zero_mW": 4.349,
+        "dynamic_full_mW": 659.956,
+        "matched": "35%   (5224/15026)",
+        "dut_match_pct": 100.1725790987536,
+        "confidence": "Medium",
+        "tb_result": "ok",
+        "launched_win": 26266
+      },
+      "ratios": {
+        "rsr_over_tmr": 0.19788093675169424,
+        "rsr_over_unp": 3.6986751152073736,
+        "tmr_over_unp": 18.691417050691246,
+        "added_rsr_over_added_tmr": 0.15254148989167207,
+        "added_rsr_over_added_tmr_zero": 0.292128987517337
+      }
+    },
+    "S2": {
+      "unp": {
+        "dut_full_mW": 15.501,
+        "dut_zero_mW": 2.664,
+        "dynamic_full_mW": 420.097,
+        "matched": "20%   (2334/11490)",
+        "dut_match_pct": 100.38709677419355,
+        "confidence": "Medium",
+        "tb_result": "ok",
+        "launched_win": 28000
+      },
+      "tmr": {
+        "dut_full_mW": 284.85,
+        "dut_zero_mW": 8.432,
+        "dynamic_full_mW": 696.212,
+        "matched": "49%   (8825/18020)",
+        "dut_match_pct": 100.10208711433756,
+        "confidence": "Medium",
+        "tb_result": "ok",
+        "launched_win": 28000
+      },
+      "rsr": {
+        "dut_full_mW": 58.236,
+        "dut_zero_mW": 4.349,
+        "dynamic_full_mW": 653.428,
+        "matched": "35%   (5224/15026)",
+        "dut_match_pct": 100.1725790987536,
+        "confidence": "Medium",
+        "tb_result": "ok",
+        "launched_win": 26266
+      },
+      "ratios": {
+        "rsr_over_tmr": 0.20444444444444443,
+        "rsr_over_unp": 3.7569189084575187,
+        "tmr_over_unp": 18.3762337913683,
+        "added_rsr_over_added_tmr": 0.15866032545136605,
+        "added_rsr_over_added_tmr_zero": 0.292128987517337
+      }
+    }
+  },
+  "stimulus_ratios": {
+    "S1": {
+      "rsr_over_tmr": 0.19788093675169424,
+      "rsr_over_unp": 3.6986751152073736,
+      "tmr_over_unp": 18.691417050691246,
+      "added_rsr_over_added_tmr": 0.15254148989167207
+    },
+    "S2": {
+      "rsr_over_tmr": 0.20444444444444443,
+      "rsr_over_unp": 3.7569189084575187,
+      "tmr_over_unp": 18.3762337913683,
+      "added_rsr_over_added_tmr": 0.15866032545136605
+    }
+  },
+  "added_ratio_max_S1_S2": 0.15866032545136605
+}

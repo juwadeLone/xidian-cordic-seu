@@ -1,0 +1,247 @@
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version     : Vivado v.2018.3 (lin64) Build 2405991 Thu Dec  6 23:36:41 MST 2018
+| Date             : Tue Dec  8 10:59:32 2026
+| Host             : cmp running 64-bit Ubuntu 22.04.5 LTS
+| Command          : report_power -hierarchical_depth 3 -file /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/fix2/hr_s2_power/power_saif/work/B/tmr/S2/power_full.rpt
+| Design           : cseu_tmr_modes_top
+| Device           : xc7k325tffg900-2
+| Design State     : routed
+| Grade            : commercial
+| Process          : typical
+| Characterization : Production
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Power Report
+
+Table of Contents
+-----------------
+1. Summary
+1.1 On-Chip Components
+1.2 Power Supply Summary
+1.3 Confidence Level
+2. Settings
+2.1 Environment
+2.2 Clock Constraints
+3. Detailed Reports
+3.1 By Hierarchy
+
+1. Summary
+----------
+
++--------------------------+-------------------------------------------------------------------------------------------------------------------+
+| Total On-Chip Power (mW) | 721.089                                                                                                           |
+| Design Power Budget (mW) | Unspecified*                                                                                                      |
+| Power Budget Margin (mW) | NA                                                                                                                |
+| Dynamic (mW)             | 548.391                                                                                                           |
+| Device Static (mW)       | 172.699                                                                                                           |
+| Effective TJA (C/W)      | 1.8                                                                                                               |
+| Max Ambient (C)          | 83.7                                                                                                              |
+| Junction Temperature (C) | 26.3                                                                                                              |
+| Confidence Level         | Medium                                                                                                            |
+| Setting File             | ---                                                                                                               |
+| Simulation Activity File | /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/fix2/hr_s2_power/power_saif/work/sim/tmr_S2/tmr_S2.saif |
+| Design Nets Matched      | 48%   (8645/17840)                                                                                                |
++--------------------------+-------------------------------------------------------------------------------------------------------------------+
+* Specify Design Power Budget using, set_operating_conditions -design_power_budget <value in Watts>
+
+
+1.1 On-Chip Components
+----------------------
+
++--------------------------+------------+----------+-----------+-----------------+
+| On-Chip                  | Power (mW) | Used     | Available | Utilization (%) |
++--------------------------+------------+----------+-----------+-----------------+
+| Clocks                   |    39.309  |        6 |       --- |             --- |
+| Slice Logic              |    34.412  |    14397 |       --- |             --- |
+|   LUT as Logic           |    28.996  |     6999 |    203800 |            3.43 |
+|   CARRY4                 |     3.255  |      908 |     50950 |            1.78 |
+|   LUT as Distributed RAM |     1.110  |      654 |     64000 |            1.02 |
+|   Register               |     1.031  |     4979 |    407600 |            1.22 |
+|   F7/F8 Muxes            |     0.020  |      136 |    203800 |            0.07 |
+|   Others                 |     0.000  |      161 |       --- |             --- |
+| Signals                  |   135.628  |    11081 |       --- |             --- |
+| Block RAM                |   319.850  |      134 |       445 |           30.11 |
+| MMCM                     |     0.000  |        1 |        10 |           10.00 |
+| DSPs                     |     0.519  |        1 |       840 |            0.12 |
+| I/O                      |    18.672  |       11 |       500 |            2.20 |
+| Static Power             |   172.699  |          |           |                 |
+| Total                    |   721.089  |          |           |                 |
++--------------------------+------------+----------+-----------+-----------------+
+
+
+1.2 Power Supply Summary
+------------------------
+
++-----------+-------------+-----------+-------------+------------+
+| Source    | Voltage (V) | Total (A) | Dynamic (A) | Static (A) |
++-----------+-------------+-----------+-------------+------------+
+| Vccint    |       1.000 |     0.578 |       0.504 |      0.074 |
+| Vccaux    |       1.800 |     0.031 |       0.002 |      0.028 |
+| Vcco33    |       3.300 |     0.005 |       0.004 |      0.001 |
+| Vcco25    |       2.500 |     0.000 |       0.000 |      0.000 |
+| Vcco18    |       1.800 |     0.001 |       0.000 |      0.001 |
+| Vcco15    |       1.500 |     0.000 |       0.000 |      0.000 |
+| Vcco135   |       1.350 |     0.000 |       0.000 |      0.000 |
+| Vcco12    |       1.200 |     0.000 |       0.000 |      0.000 |
+| Vccaux_io |       1.800 |     0.000 |       0.000 |      0.000 |
+| Vccbram   |       1.000 |     0.033 |       0.027 |      0.006 |
+| MGTAVcc   |       1.000 |     0.000 |       0.000 |      0.000 |
+| MGTAVtt   |       1.200 |     0.000 |       0.000 |      0.000 |
+| MGTVccaux |       1.800 |     0.000 |       0.000 |      0.000 |
+| Vccadc    |       1.800 |     0.020 |       0.000 |      0.020 |
++-----------+-------------+-----------+-------------+------------+
+
+
+1.3 Confidence Level
+--------------------
+
++-----------------------------+------------+-------------------------------------------------------+----------------------------------------------------------------------------------------------------------+
+| User Input Data             | Confidence | Details                                               | Action                                                                                                   |
++-----------------------------+------------+-------------------------------------------------------+----------------------------------------------------------------------------------------------------------+
+| Design implementation state | High       | Design is routed                                      |                                                                                                          |
+| Clock nodes activity        | High       | User specified more than 95% of clocks                |                                                                                                          |
+| I/O nodes activity          | Medium     | More than 5% of inputs are missing user specification | Provide missing input activity with simulation results or by editing the "By Resource Type -> I/Os" view |
+| Internal nodes activity     | High       | User specified more than 25% of internal nodes        |                                                                                                          |
+| Device models               | High       | Device models are Production                          |                                                                                                          |
+|                             |            |                                                       |                                                                                                          |
+| Overall confidence level    | Medium     |                                                       |                                                                                                          |
++-----------------------------+------------+-------------------------------------------------------+----------------------------------------------------------------------------------------------------------+
+
+
+2. Settings
+-----------
+
+2.1 Environment
+---------------
+
++-----------------------+--------------------------+
+| Ambient Temp (C)      | 25.0                     |
+| ThetaJA (C/W)         | 1.8                      |
+| Airflow (LFM)         | 250                      |
+| Heat Sink             | medium (Medium Profile)  |
+| ThetaSA (C/W)         | 3.3                      |
+| Board Selection       | medium (10"x10")         |
+| # of Board Layers     | 12to15 (12 to 15 Layers) |
+| Board Temperature (C) | 25.0                     |
++-----------------------+--------------------------+
+
+
+2.2 Clock Constraints
+---------------------
+
++-----------+---------------------+-----------------+
+| Clock     | Domain              | Constraint (ns) |
++-----------+---------------------+-----------------+
+| clkfb_raw | u_eth_clk/clkfb_raw |            10.0 |
+| clkout0   | u_eth_clk/clkout0   |             8.0 |
+| clkout1   | u_eth_clk/clkout1   |             8.0 |
+| sysclk    | sysclk              |            10.0 |
++-----------+---------------------+-----------------+
+
+
+3. Detailed Reports
+-------------------
+
+3.1 By Hierarchy
+----------------
+
++-----------------------------------------+------------+
+| Name                                    | Power (mW) |
++-----------------------------------------+------------+
+| cseu_tmr_modes_top                      |   548.391  |
+|   u_dut                                 |   138.005  |
+|     gen_dom[0].g_v0t.u_vot              |     0.117  |
+|     gen_dom[0].g_v12t.u_vot             |     0.128  |
+|     gen_dom[0].gen_st[0].u_st           |     1.339  |
+|     gen_dom[0].gen_st[10].u_st          |     4.054  |
+|     gen_dom[0].gen_st[11].u_st          |     2.626  |
+|     gen_dom[0].gen_st[1].u_st           |     1.549  |
+|     gen_dom[0].gen_st[2].u_st           |     1.649  |
+|     gen_dom[0].gen_st[3].u_st           |     1.948  |
+|     gen_dom[0].gen_st[4].u_st           |     2.401  |
+|     gen_dom[0].gen_st[5].u_st           |     2.798  |
+|     gen_dom[0].gen_st[6].u_st           |     3.837  |
+|     gen_dom[0].gen_st[7].u_st           |     5.663  |
+|     gen_dom[0].gen_st[8].u_st           |     5.238  |
+|     gen_dom[0].gen_st[9].u_st           |     5.380  |
+|     gen_dom[0].gen_votm[10].g_vmt.u_vot |     0.645  |
+|     gen_dom[0].gen_votm[11].g_vmt.u_vot |     0.547  |
+|     gen_dom[0].gen_votm[1].g_vmt.u_vot  |     0.135  |
+|     gen_dom[0].gen_votm[2].g_vmt.u_vot  |     0.144  |
+|     gen_dom[0].gen_votm[3].g_vmt.u_vot  |     0.170  |
+|     gen_dom[0].gen_votm[4].g_vmt.u_vot  |     0.255  |
+|     gen_dom[0].gen_votm[5].g_vmt.u_vot  |     0.225  |
+|     gen_dom[0].gen_votm[6].g_vmt.u_vot  |     0.295  |
+|     gen_dom[0].gen_votm[7].g_vmt.u_vot  |     0.498  |
+|     gen_dom[0].gen_votm[8].g_vmt.u_vot  |     0.763  |
+|     gen_dom[0].gen_votm[9].g_vmt.u_vot  |     0.568  |
+|     gen_dom[0].u_round                  |     2.412  |
+|     gen_dom[1].g_v0t.u_vot              |     0.113  |
+|     gen_dom[1].g_v12t.u_vot             |     0.133  |
+|     gen_dom[1].gen_st[0].u_st           |     1.398  |
+|     gen_dom[1].gen_st[10].u_st          |     4.151  |
+|     gen_dom[1].gen_st[11].u_st          |     2.544  |
+|     gen_dom[1].gen_st[1].u_st           |     1.458  |
+|     gen_dom[1].gen_st[2].u_st           |     1.605  |
+|     gen_dom[1].gen_st[3].u_st           |     1.920  |
+|     gen_dom[1].gen_st[4].u_st           |     2.346  |
+|     gen_dom[1].gen_st[5].u_st           |     2.790  |
+|     gen_dom[1].gen_st[6].u_st           |     3.911  |
+|     gen_dom[1].gen_st[7].u_st           |     5.774  |
+|     gen_dom[1].gen_st[8].u_st           |     5.165  |
+|     gen_dom[1].gen_st[9].u_st           |     5.447  |
+|     gen_dom[1].gen_votm[10].g_vmt.u_vot |     0.569  |
+|     gen_dom[1].gen_votm[11].g_vmt.u_vot |     0.453  |
+|     gen_dom[1].gen_votm[1].g_vmt.u_vot  |     0.122  |
+|     gen_dom[1].gen_votm[2].g_vmt.u_vot  |     0.149  |
+|     gen_dom[1].gen_votm[3].g_vmt.u_vot  |     0.179  |
+|     gen_dom[1].gen_votm[4].g_vmt.u_vot  |     0.224  |
+|     gen_dom[1].gen_votm[5].g_vmt.u_vot  |     0.234  |
+|     gen_dom[1].gen_votm[6].g_vmt.u_vot  |     0.287  |
+|     gen_dom[1].gen_votm[7].g_vmt.u_vot  |     0.438  |
+|     gen_dom[1].gen_votm[8].g_vmt.u_vot  |     0.721  |
+|     gen_dom[1].gen_votm[9].g_vmt.u_vot  |     0.500  |
+|     gen_dom[1].u_round                  |     2.096  |
+|     gen_dom[2].g_v0t.u_vot              |     0.124  |
+|     gen_dom[2].g_v12t.u_vot             |     0.145  |
+|     gen_dom[2].gen_st[0].u_st           |     1.377  |
+|     gen_dom[2].gen_st[10].u_st          |     4.072  |
+|     gen_dom[2].gen_st[11].u_st          |     2.691  |
+|     gen_dom[2].gen_st[1].u_st           |     1.460  |
+|     gen_dom[2].gen_st[2].u_st           |     1.594  |
+|     gen_dom[2].gen_st[3].u_st           |     1.910  |
+|     gen_dom[2].gen_st[4].u_st           |     2.330  |
+|     gen_dom[2].gen_st[5].u_st           |     2.724  |
+|     gen_dom[2].gen_st[6].u_st           |     3.806  |
+|     gen_dom[2].gen_st[7].u_st           |     5.508  |
+|     gen_dom[2].gen_st[8].u_st           |     5.016  |
+|     gen_dom[2].gen_st[9].u_st           |     5.268  |
+|     gen_dom[2].gen_votm[10].g_vmt.u_vot |     0.632  |
+|     gen_dom[2].gen_votm[11].g_vmt.u_vot |     0.539  |
+|     gen_dom[2].gen_votm[1].g_vmt.u_vot  |     0.145  |
+|     gen_dom[2].gen_votm[2].g_vmt.u_vot  |     0.162  |
+|     gen_dom[2].gen_votm[3].g_vmt.u_vot  |     0.193  |
+|     gen_dom[2].gen_votm[4].g_vmt.u_vot  |     0.239  |
+|     gen_dom[2].gen_votm[5].g_vmt.u_vot  |     0.258  |
+|     gen_dom[2].gen_votm[6].g_vmt.u_vot  |     0.303  |
+|     gen_dom[2].gen_votm[7].g_vmt.u_vot  |     0.490  |
+|     gen_dom[2].gen_votm[8].g_vmt.u_vot  |     0.741  |
+|     gen_dom[2].gen_votm[9].g_vmt.u_vot  |     0.546  |
+|     gen_dom[2].u_round                  |     0.735  |
+|     u_vot_out                           |     0.117  |
+|   u_eth_clk                             |     0.703  |
+|   u_gmii_rgmii                          |     0.728  |
+|   u_harness                             |   377.272  |
+|     u_cmd                               |    12.187  |
+|     u_id                                |     0.668  |
+|     u_run                               |    25.401  |
+|     u_rx                                |     0.227  |
+|     u_sem_bridge                        |     4.645  |
+|     u_tx                                |     0.154  |
+|     u_udp_tx                            |    16.770  |
+|   u_sem                                 |    12.771  |
+|     u_sem_0                             |    12.514  |
++-----------------------------------------+------------+
+
+

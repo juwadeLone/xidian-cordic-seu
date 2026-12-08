@@ -1,0 +1,182 @@
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2018.3 (lin64) Build 2405991 Thu Dec  6 23:36:41 MST 2018
+| Date         : Tue Dec  8 00:17:37 2026
+| Host         : cmp running 64-bit Ubuntu 22.04.5 LTS
+| Command      : report_drc -file /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/LV/build_tmr_clean/drc.rpt
+| Design       : cseu_tmr_modes_top
+| Device       : xc7k325tffg900-2
+| Speed File   : -2
+| Design State : Fully Routed
+-----------------------------------------------------------------------------------------------------------------------
+
+Report DRC
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: cseu_tmr_modes_top
+          Floorplan: design_1
+      Design limits: <entire design considered>
+           Ruledeck: default
+             Max violations: <unlimited>
+             Violations found: 28
++-----------+----------+----------------------------+------------+
+| Rule      | Severity | Description                | Violations |
++-----------+----------+----------------------------+------------+
+| CHECK-3   | Warning  | Report rule limit reached  | 1          |
+| DPIP-1    | Warning  | Input pipelining           | 1          |
+| DPOP-1    | Warning  | PREG Output pipelining     | 1          |
+| DPOP-2    | Warning  | MREG Output pipelining     | 1          |
+| REQP-1839 | Warning  | RAMB36 async control check | 20         |
+| REQP-1840 | Warning  | RAMB18 async control check | 3          |
+| RTSTAT-10 | Warning  | No routable loads          | 1          |
++-----------+----------+----------------------------+------------+
+
+2. REPORT DETAILS
+-----------------
+CHECK-3#1 Warning
+Report rule limit reached  
+REQP-1839 rule limit reached: 20 violations have been found.
+Related violations: <none>
+
+DPIP-1#1 Warning
+Input pipelining  
+DSP u_harness/u_cmd/to_cyc0 input u_harness/u_cmd/to_cyc0/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPOP-1#1 Warning
+PREG Output pipelining  
+DSP u_harness/u_cmd/to_cyc0 output u_harness/u_cmd/to_cyc0/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-2#1 Warning
+MREG Output pipelining  
+DSP u_harness/u_cmd/to_cyc0 multiplier stage u_harness/u_cmd/to_cyc0/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+REQP-1839#1 Warning
+RAMB36 async control check  
+The RAMB36E1 u_harness/out_mem_reg_0_10 has an input control pin u_harness/out_mem_reg_0_10/ENBWREN (net: u_harness/out_mem_reg_0_10_ENBWREN_cooolgate_en_sig_77) which is driven by a register (u_harness/u_udp_tx/u_engine/FSM_sequential_state_reg[0]) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1839#2 Warning
+RAMB36 async control check  
+The RAMB36E1 u_harness/out_mem_reg_0_10 has an input control pin u_harness/out_mem_reg_0_10/ENBWREN (net: u_harness/out_mem_reg_0_10_ENBWREN_cooolgate_en_sig_77) which is driven by a register (u_harness/u_udp_tx/u_engine/FSM_sequential_state_reg[1]) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1839#3 Warning
+RAMB36 async control check  
+The RAMB36E1 u_harness/out_mem_reg_0_11 has an input control pin u_harness/out_mem_reg_0_11/ENBWREN (net: u_harness/out_mem_reg_0_11_ENBWREN_cooolgate_en_sig_86) which is driven by a register (u_harness/u_udp_tx/u_engine/FSM_sequential_state_reg[0]) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1839#4 Warning
+RAMB36 async control check  
+The RAMB36E1 u_harness/out_mem_reg_0_11 has an input control pin u_harness/out_mem_reg_0_11/ENBWREN (net: u_harness/out_mem_reg_0_11_ENBWREN_cooolgate_en_sig_86) which is driven by a register (u_harness/u_udp_tx/u_engine/FSM_sequential_state_reg[1]) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1839#5 Warning
+RAMB36 async control check  
+The RAMB36E1 u_harness/out_mem_reg_0_12 has an input control pin u_harness/out_mem_reg_0_12/ENBWREN (net: u_harness/out_mem_reg_0_12_ENBWREN_cooolgate_en_sig_87) which is driven by a register (u_harness/u_udp_tx/u_engine/FSM_sequential_state_reg[0]) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1839#6 Warning
+RAMB36 async control check  
+The RAMB36E1 u_harness/out_mem_reg_0_12 has an input control pin u_harness/out_mem_reg_0_12/ENBWREN (net: u_harness/out_mem_reg_0_12_ENBWREN_cooolgate_en_sig_87) which is driven by a register (u_harness/u_udp_tx/u_engine/FSM_sequential_state_reg[1]) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1839#7 Warning
+RAMB36 async control check  
+The RAMB36E1 u_harness/out_mem_reg_0_13 has an input control pin u_harness/out_mem_reg_0_13/ENBWREN (net: u_harness/out_mem_reg_0_13_ENBWREN_cooolgate_en_sig_88) which is driven by a register (u_harness/u_udp_tx/u_engine/FSM_sequential_state_reg[0]) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1839#8 Warning
+RAMB36 async control check  
+The RAMB36E1 u_harness/out_mem_reg_0_13 has an input control pin u_harness/out_mem_reg_0_13/ENBWREN (net: u_harness/out_mem_reg_0_13_ENBWREN_cooolgate_en_sig_88) which is driven by a register (u_harness/u_udp_tx/u_engine/FSM_sequential_state_reg[1]) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1839#9 Warning
+RAMB36 async control check  
+The RAMB36E1 u_harness/out_mem_reg_0_14 has an input control pin u_harness/out_mem_reg_0_14/ENBWREN (net: u_harness/out_mem_reg_0_14_ENBWREN_cooolgate_en_sig_115) which is driven by a register (u_harness/u_udp_tx/u_engine/FSM_sequential_state_reg[0]) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1839#10 Warning
+RAMB36 async control check  
+The RAMB36E1 u_harness/out_mem_reg_0_14 has an input control pin u_harness/out_mem_reg_0_14/ENBWREN (net: u_harness/out_mem_reg_0_14_ENBWREN_cooolgate_en_sig_115) which is driven by a register (u_harness/u_udp_tx/u_engine/FSM_sequential_state_reg[1]) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1839#11 Warning
+RAMB36 async control check  
+The RAMB36E1 u_harness/out_mem_reg_0_15 has an input control pin u_harness/out_mem_reg_0_15/ENBWREN (net: u_harness/out_mem_reg_0_15_ENBWREN_cooolgate_en_sig_116) which is driven by a register (u_harness/u_udp_tx/u_engine/FSM_sequential_state_reg[0]) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1839#12 Warning
+RAMB36 async control check  
+The RAMB36E1 u_harness/out_mem_reg_0_15 has an input control pin u_harness/out_mem_reg_0_15/ENBWREN (net: u_harness/out_mem_reg_0_15_ENBWREN_cooolgate_en_sig_116) which is driven by a register (u_harness/u_udp_tx/u_engine/FSM_sequential_state_reg[1]) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1839#13 Warning
+RAMB36 async control check  
+The RAMB36E1 u_harness/out_mem_reg_0_16 has an input control pin u_harness/out_mem_reg_0_16/ENBWREN (net: u_harness/out_mem_reg_0_16_ENBWREN_cooolgate_en_sig_78) which is driven by a register (u_harness/u_udp_tx/u_engine/FSM_sequential_state_reg[0]) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1839#14 Warning
+RAMB36 async control check  
+The RAMB36E1 u_harness/out_mem_reg_0_16 has an input control pin u_harness/out_mem_reg_0_16/ENBWREN (net: u_harness/out_mem_reg_0_16_ENBWREN_cooolgate_en_sig_78) which is driven by a register (u_harness/u_udp_tx/u_engine/FSM_sequential_state_reg[1]) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1839#15 Warning
+RAMB36 async control check  
+The RAMB36E1 u_harness/out_mem_reg_0_17 has an input control pin u_harness/out_mem_reg_0_17/ENBWREN (net: u_harness/out_mem_reg_0_17_ENBWREN_cooolgate_en_sig_79) which is driven by a register (u_harness/u_udp_tx/u_engine/FSM_sequential_state_reg[0]) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1839#16 Warning
+RAMB36 async control check  
+The RAMB36E1 u_harness/out_mem_reg_0_17 has an input control pin u_harness/out_mem_reg_0_17/ENBWREN (net: u_harness/out_mem_reg_0_17_ENBWREN_cooolgate_en_sig_79) which is driven by a register (u_harness/u_udp_tx/u_engine/FSM_sequential_state_reg[1]) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1839#17 Warning
+RAMB36 async control check  
+The RAMB36E1 u_harness/out_mem_reg_0_18 has an input control pin u_harness/out_mem_reg_0_18/ENBWREN (net: u_harness/out_mem_reg_0_18_ENBWREN_cooolgate_en_sig_80) which is driven by a register (u_harness/u_udp_tx/u_engine/FSM_sequential_state_reg[0]) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1839#18 Warning
+RAMB36 async control check  
+The RAMB36E1 u_harness/out_mem_reg_0_18 has an input control pin u_harness/out_mem_reg_0_18/ENBWREN (net: u_harness/out_mem_reg_0_18_ENBWREN_cooolgate_en_sig_80) which is driven by a register (u_harness/u_udp_tx/u_engine/FSM_sequential_state_reg[1]) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1839#19 Warning
+RAMB36 async control check  
+The RAMB36E1 u_harness/out_mem_reg_0_19 has an input control pin u_harness/out_mem_reg_0_19/ENBWREN (net: u_harness/out_mem_reg_0_19_ENBWREN_cooolgate_en_sig_89) which is driven by a register (u_harness/u_udp_tx/u_engine/FSM_sequential_state_reg[0]) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1839#20 Warning
+RAMB36 async control check  
+The RAMB36E1 u_harness/out_mem_reg_0_19 has an input control pin u_harness/out_mem_reg_0_19/ENBWREN (net: u_harness/out_mem_reg_0_19_ENBWREN_cooolgate_en_sig_89) which is driven by a register (u_harness/u_udp_tx/u_engine/FSM_sequential_state_reg[1]) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1840#1 Warning
+RAMB18 async control check  
+The RAMB18E1 u_harness/u_udp_tx/u_eth_tx/udp_eth_tx_cal_check_sum0/fifo_data/xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg has an input control pin u_harness/u_udp_tx/u_eth_tx/udp_eth_tx_cal_check_sum0/fifo_data/xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg/ENARDEN (net: u_harness/u_udp_tx/u_eth_tx/udp_eth_tx_cal_check_sum0/fifo_data/xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/ena) which is driven by a register (u_harness/u_udp_tx/u_eth_tx/udp_eth_tx_gen_udp_frame0/po_data_vld_reg) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1840#2 Warning
+RAMB18 async control check  
+The RAMB18E1 u_harness/u_udp_tx/u_eth_tx/udp_eth_tx_cal_check_sum0/fifo_data/xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg has an input control pin u_harness/u_udp_tx/u_eth_tx/udp_eth_tx_cal_check_sum0/fifo_data/xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg/ENBWREN (net: u_harness/u_udp_tx/u_eth_tx/udp_eth_tx_cal_check_sum0/fifo_data/xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/enb) which is driven by a register (u_harness/u_udp_tx/u_eth_tx/udp_eth_tx_cal_check_sum0/po_data_vld_temp_reg) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1840#3 Warning
+RAMB18 async control check  
+The RAMB18E1 u_harness/u_udp_tx/u_eth_tx/udp_eth_tx_cal_check_sum0/fifo_data/xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg has an input control pin u_harness/u_udp_tx/u_eth_tx/udp_eth_tx_cal_check_sum0/fifo_data/xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg/WEA[0] (net: u_harness/u_udp_tx/u_eth_tx/udp_eth_tx_cal_check_sum0/fifo_data/xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/ena) which is driven by a register (u_harness/u_udp_tx/u_eth_tx/udp_eth_tx_gen_udp_frame0/po_data_vld_reg) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+RTSTAT-10#1 Warning
+No routable loads  
+12 net(s) have no routable loads. The problem bus(es) and/or net(s) are u_harness/u_run/q_mem_reg_0_7_6_11/DOA0, u_harness/u_run/q_mem_reg_0_7_0_5/DOA0, u_harness/u_run/q_mem_reg_0_7_6_11/DOA1, u_harness/u_run/q_mem_reg_0_7_0_5/DOA1, u_harness/u_run/q_mem_reg_0_7_6_11/DOB0, u_harness/u_run/q_mem_reg_0_7_0_5/DOB0, u_harness/u_run/q_mem_reg_0_7_6_11/DOB1, u_harness/u_run/q_mem_reg_0_7_0_5/DOB1, u_harness/u_run/q_mem_reg_0_7_6_11/DOC0, u_harness/u_run/q_mem_reg_0_7_0_5/DOC0, u_harness/u_run/q_mem_reg_0_7_6_11/DOC1, u_harness/u_run/q_mem_reg_0_7_0_5/DOC1.
+Related violations: <none>
+
+

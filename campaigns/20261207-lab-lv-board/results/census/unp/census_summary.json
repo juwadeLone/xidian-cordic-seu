@@ -1,0 +1,51 @@
+{
+  "mode": "LV",
+  "arch": "Unp",
+  "bits_file": "/home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/LV/census_unp/census/census_bits.tsv.gz",
+  "bits_content_sha256": "868f472768031eda3adf46900a3e7db126d9c05008bf5108c86dbfbc5b60a593",
+  "seed": "5845fc900b1601c0555ed4dac2787abb8f5d28039e33b495dce177410cd8d43e",
+  "by_population": {
+    "dut_columns": 67400,
+    "dut_routing_only": 1103
+  },
+  "dut_columns_total": 67400,
+  "dut_columns_by_category": {
+    "const": 2474,
+    "dut": 58359,
+    "iface": 3474,
+    "iface_clock": 1184,
+    "none": 96,
+    "unused": 1813
+  },
+  "functional_pool_ebits": 58359,
+  "excluded_ebits": 9041,
+  "unused_lut_init_excluded": 1696,
+  "by_group": {
+    "board": 4658,
+    "const": 2474,
+    "ecc": 96,
+    "fold": 1694,
+    "mixed": 114,
+    "output": 3903,
+    "stage_add": 26383,
+    "stage_mixed": 3433,
+    "stage_reg": 22832,
+    "unused": 1813
+  },
+  "excluded_by_group": {
+    "board": 4658,
+    "const": 2474,
+    "ecc": 96,
+    "unused": 1813
+  },
+  "n_targets": 5000,
+  "targets_by_group": {
+    "fold": 138,
+    "mixed": 7,
+    "output": 341,
+    "stage_add": 2242,
+    "stage_mixed": 306,
+    "stage_reg": 1966
+  },
+  "targets_sha256": "2a40d9bcc0a39a722402aef502ef24a8381aaa77e154f1029a428403bdeb65c8"
+}

@@ -1,0 +1,30 @@
+power check summary (mW; evidence layer: post-route Vivado 2018.3 report_power estimate; A = explicit
+pin settings, vectorless inside; S1 = stepped HV vectors, S2 = pseudo-random, SAIF of the
+post-route functional netlist simulation, 28,000-clock window after 2,000 warmup)
+
+A   unp u_dut 20.023  (signals 14.265, logic 16.037, clocks 2.503, clock-related remainder 2.664)  matched NA  u_dut match -%  confidence Medium  tb -
+A   tmr u_dut 364.002  (signals 307.571, logic 63.112, clocks 8.886, clock-related remainder 9.573)  matched NA  u_dut match -%  confidence Medium  tb -
+A   rsr u_dut 80.425  (signals 48.057, logic 38.692, clocks 4.862, clock-related remainder 4.349)  matched NA  u_dut match -%  confidence Medium  tb -
+S1  unp u_dut 15.501  (signals 12.726, logic 12.646, clocks 2.633, clock-related remainder 2.664)  matched 20%   (2334/11490)  u_dut match 100.4%  confidence Medium  tb ok
+S1  tmr u_dut 278.466  (signals 244.564, logic 39.246, clocks 8.886, clock-related remainder 9.573)  matched 49%   (8942/18101)  u_dut match 100.1%  confidence Medium  tb ok
+S1  rsr u_dut 58.236  (signals 37.221, logic 27.573, clocks 4.944, clock-related remainder 4.349)  matched 35%   (5224/15026)  u_dut match 100.2%  confidence Medium  tb ok
+S2  unp u_dut 17.360  (signals 13.952, logic 14.073, clocks 2.503, clock-related remainder 2.664)  matched 20%   (2334/11490)  u_dut match 100.4%  confidence Medium  tb ok
+S2  tmr u_dut 319.152  (signals 281.361, logic 44.738, clocks 8.886, clock-related remainder 9.573)  matched 49%   (8942/18101)  u_dut match 100.1%  confidence Medium  tb ok
+S2  rsr u_dut 64.209  (signals 40.986, logic 30.252, clocks 4.944, clock-related remainder 4.349)  matched 35%   (5224/15026)  u_dut match 100.2%  confidence Medium  tb ok
+
+A   rsr/tmr 0.221  rsr/unp 4.017  tmr/unp 18.179  added(rsr)/added(tmr) 0.176
+S1  rsr/tmr 0.209  rsr/unp 3.757  tmr/unp 17.964  added(rsr)/added(tmr) 0.163
+S2  rsr/tmr 0.201  rsr/unp 3.699  tmr/unp 18.384  added(rsr)/added(tmr) 0.155
+S1 vs S2 rsr/tmr: rel = max(r1/r2, r2/r1) - 1 = 0.0395
+
+mean of S1/S2 u_dut dynamic (mW): unp 16.430  tmr 298.809  rsr 61.222
+
+record only: u_dut power per accepted sample, dut_full * win / launched_win (mW at one sample per clock)
+S1  unp launched_win 28000  15.501
+S1  tmr launched_win 28000  278.466
+S1  rsr launched_win 26266  62.081
+S2  unp launched_win 28000  17.360
+S2  tmr launched_win 28000  319.152
+S2  rsr launched_win 26266  68.448
+
+missing u_dut numbers: none

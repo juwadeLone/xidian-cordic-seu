@@ -1,0 +1,264 @@
+{
+  "A": 146,
+  "D_tail": {
+    "10": 1,
+    "11": 1,
+    "12": 0,
+    "13": 1
+  },
+  "F": 27,
+  "F_alarm": 14,
+  "F_silent": 13,
+  "N": 3406,
+  "T": 1406,
+  "U": 15,
+  "arch": "RSR",
+  "attempted": 5000,
+  "bootstrap": {
+    "repetitions": 10000,
+    "seed": 20261207
+  },
+  "clause_i_reclassified": [],
+  "code_commit": "3ea4e741a0d1b9a96d1bdd22887eef7997629a88",
+  "fail_by_group": {
+    "ctrl": 4,
+    "fold": 10,
+    "output": 1,
+    "stage_add": 1,
+    "stage_byp": 5,
+    "stage_mixed": 3,
+    "stage_reg": 3
+  },
+  "inputs": {
+    "census_summary": {
+      "bytes": 1477,
+      "path": "/home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/LR/census_rsr/targets/census_summary.json",
+      "sha256": "698045942c9af64547234eb664cb8f0edffcae186806214ccf59ed2e48797184"
+    },
+    "pairs": {
+      "bytes": 86276,
+      "path": "/home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/LR/phase_b_rsr/pairs/phase_b_pairs.tsv",
+      "sha256": "57472a398477336d6015a7981eb775834086fa9a4cbf47ec8ce4077927c11d17"
+    },
+    "shots_a": {
+      "bytes": 10291554,
+      "path": "/home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/LR/phase_a_rsr/shots.jsonl",
+      "sha256": "8a110237b1fb1e7413f1b863efbd488b060647e798204ccaf8ccd898da1967bb"
+    },
+    "shots_b": {
+      "bytes": 3090328,
+      "path": "/home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/LR/phase_b_rsr/run/trials.jsonl",
+      "sha256": "2daa7bca14ef02c0ba392cb2f4acfa7ed6fcb63b125d8b6e6daa734e7b5acdcc"
+    },
+    "stim_meta": {
+      "bytes": 2525,
+      "path": "/home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/stim/LR/lr_meta.json",
+      "sha256": "9b58fdd4a6ed78e3d6af8aa5b41eee44018a12f5a2ecb9ef37806e929d14042c"
+    }
+  },
+  "mode": "LR",
+  "n_hang": 13,
+  "n_pop": 379681,
+  "phase_b": {
+    "U": 0,
+    "attempted": 800,
+    "cells": {
+      "AA": {
+        "U": 0,
+        "ci95": [
+          0.022220401084126262,
+          0.24966109123460217
+        ],
+        "fail": 2,
+        "judged": 25,
+        "rate": 0.08,
+        "recovered_2evict_T": 0,
+        "weight": 0.0008603591987417512
+      },
+      "AN": {
+        "U": 0,
+        "ci95": [
+          0.0,
+          0.05580153215404492
+        ],
+        "fail": 0,
+        "judged": 65,
+        "rate": 0.0,
+        "recovered_2evict_T": 0,
+        "weight": 0.04047710205307354
+      },
+      "AT": {
+        "U": 0,
+        "ci95": [
+          0.13952592071538733,
+          0.30634799663518386
+        ],
+        "fail": 19,
+        "judged": 90,
+        "rate": 0.2111111111111111,
+        "recovered_2evict_T": 1,
+        "weight": 0.01670203091598722
+      },
+      "NN": {
+        "U": 0,
+        "ci95": [
+          0.0,
+          0.02147968879993159
+        ],
+        "fail": 0,
+        "judged": 175,
+        "rate": 0.0,
+        "recovered_2evict_T": 0,
+        "weight": 0.4718227467518095
+      },
+      "TN": {
+        "U": 0,
+        "ci95": [
+          0.0010094249251904313,
+          0.031653353145599084
+        ],
+        "fail": 1,
+        "judged": 175,
+        "rate": 0.005714285714285714,
+        "recovered_2evict_T": 5,
+        "weight": 0.3897784497560752
+      },
+      "TT-far": {
+        "U": 0,
+        "ci95": [
+          0.004229205806016861,
+          0.05435846162407737
+        ],
+        "fail": 2,
+        "judged": 130,
+        "rate": 0.015384615384615385,
+        "recovered_2evict_T": 122,
+        "weight": 0.04736935752313796
+      },
+      "TT-near": {
+        "U": 0,
+        "ci95": [
+          0.0012620044303244572,
+          0.03934839348086899
+        ],
+        "fail": 1,
+        "judged": 140,
+        "rate": 0.007142857142857143,
+        "recovered_2evict_T": 99,
+        "weight": 0.03298995380117479
+      }
+    },
+    "dropped_clause_i": 0,
+    "judged": 800,
+    "p_hat": 0.006786520341224167,
+    "p_hat_ci95": [
+      0.0031989442281361584,
+      0.012309677452370278
+    ],
+    "recovered_2evict_T_total": 227,
+    "u": 0.017516366206308823,
+    "u_ci95": [
+      0.011944597600165068,
+      0.024336890409523762
+    ]
+  },
+  "population_source": "census_summary:functional_pool_ebits",
+  "q": 0.005416248746238716,
+  "q_ci95": [
+    0.003725124556806438,
+    0.007869042016341476
+  ],
+  "q_with_hang": 0.008003201280512205,
+  "raw_counts": {
+    "A": 146,
+    "F_alarm": 14,
+    "F_silent": 12,
+    "N": 3406,
+    "T": 1407,
+    "U": 15
+  },
+  "recovery_transient": {
+    "ev_lat_clks": {
+      "max": 48101.0,
+      "n": 856,
+      "p50": 6313.0,
+      "p90": 11792.0,
+      "p95": 14331.5,
+      "p99": 18183.650000000038
+    },
+    "last_wrong_clks": {
+      "max": 43713.0,
+      "n": 856,
+      "p50": 6197.0,
+      "p90": 10651.0,
+      "p95": 12304.25,
+      "p99": 17791.0
+    },
+    "wrong_words_legal": {
+      "max": 5560.0,
+      "n": 856,
+      "p50": 281.5,
+      "p90": 1791.0,
+      "p95": 2548.5,
+      "p99": 3440.3000000000006
+    }
+  },
+  "sigma": 2056.446740220662,
+  "throughput": {
+    "effective_throughput": 0.9379089940648303,
+    "mode_notready_N": 3264,
+    "n_valid": 49304
+  },
+  "tolerance_curve": {
+    "1": {
+      "count": 1570,
+      "rate": 0.3149448345035105
+    },
+    "1024": {
+      "count": 7,
+      "rate": 0.0014042126379137413
+    },
+    "128": {
+      "count": 10,
+      "rate": 0.0020060180541624875
+    },
+    "16": {
+      "count": 15,
+      "rate": 0.003009027081243731
+    },
+    "2": {
+      "count": 25,
+      "rate": 0.0050150451354062184
+    },
+    "256": {
+      "count": 9,
+      "rate": 0.0018054162487462387
+    },
+    "3": {
+      "count": 21,
+      "rate": 0.004212637913741223
+    },
+    "32": {
+      "count": 14,
+      "rate": 0.0028084252758274826
+    },
+    "4": {
+      "count": 20,
+      "rate": 0.004012036108324975
+    },
+    "512": {
+      "count": 8,
+      "rate": 0.0016048144433299899
+    },
+    "64": {
+      "count": 13,
+      "rate": 0.002607823470411234
+    },
+    "8": {
+      "count": 19,
+      "rate": 0.003811434302908726
+    }
+  },
+  "utc": "2026-12-08T02:53:19Z",
+  "valid": 4985
+}

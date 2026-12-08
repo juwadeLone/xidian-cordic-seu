@@ -1,0 +1,151 @@
+{
+  "A": 110,
+  "D_tail": {
+    "10": 2,
+    "11": 1,
+    "12": 0,
+    "13": 1
+  },
+  "F": 13,
+  "F_alarm": 8,
+  "F_silent": 5,
+  "N": 3423,
+  "T": 1442,
+  "U": 12,
+  "arch": "RSR",
+  "attempted": 5000,
+  "bootstrap": {
+    "repetitions": 10000,
+    "seed": 20261207
+  },
+  "clause_i_reclassified": [],
+  "code_commit": "64c799cce6f112d339e3feb9dc21033eb4eae9fb",
+  "fail_by_group": {
+    "cmp": 2,
+    "ctrl": 3,
+    "fold": 5,
+    "rb": 1,
+    "stage_byp": 2
+  },
+  "inputs": {
+    "census_summary": {
+      "bytes": 1424,
+      "path": "/home/xdu/JuWade_research/cordic_error/modes_board/runs/HV/census_rsr/targets/census_summary.json",
+      "sha256": "945444a1c96f2da3a0fd67266de89ac480b45e7c5b0a83465242259333993851"
+    },
+    "shots_a": {
+      "bytes": 10286610,
+      "path": "/home/xdu/l/cordic_seu_work/20261208-lab-hv-rsr-rerun/work/out/phase_a/shots.jsonl",
+      "sha256": "da28abb58d71a89714e2c09e2254e3bc17b9051d99576b1c445f309c1df27065"
+    },
+    "stim_meta": {
+      "bytes": 2524,
+      "path": "/home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/stim/HV/hv_meta.json",
+      "sha256": "31a104df8d4e5c635805c5394779df79689e2d20d3a907afbef76bad539fbd06"
+    }
+  },
+  "mode": "HV",
+  "n_hang": 7,
+  "n_pop": 479503,
+  "population_source": "census_summary:functional_pool_ebits",
+  "q": 0.0026062550120288693,
+  "q_ci95": [
+    0.0015237855386992243,
+    0.004454260664711985
+  ],
+  "q_with_hang": 0.004004004004004004,
+  "raw_counts": {
+    "A": 110,
+    "F_alarm": 8,
+    "F_silent": 5,
+    "N": 3423,
+    "T": 1442,
+    "U": 12
+  },
+  "recovery_transient": {
+    "ev_lat_clks": {
+      "max": 31331.0,
+      "n": 905,
+      "p50": 6313.0,
+      "p90": 11792.0,
+      "p95": 11809.0,
+      "p99": 16725.0
+    },
+    "last_wrong_clks": {
+      "max": 27837.0,
+      "n": 905,
+      "p50": 6039.0,
+      "p90": 10299.800000000003,
+      "p95": 11787.0,
+      "p99": 16693.92000000002
+    },
+    "legacy_records_skipped": 0,
+    "note": "",
+    "wrong_words_legal": {
+      "max": 13864.0,
+      "n": 905,
+      "p50": 390.0,
+      "p90": 2191.4,
+      "p95": 2704.3999999999996,
+      "p99": 4878.400000000002
+    }
+  },
+  "sigma": 1249.707097032879,
+  "throughput": {
+    "effective_throughput": 0.9379060671687623,
+    "mode_notready_N": 1921,
+    "n_valid": 29016
+  },
+  "tolerance_curve": {
+    "1": {
+      "count": 1555,
+      "rate": 0.31174819566960704
+    },
+    "1024": {
+      "count": 3,
+      "rate": 0.0006014434643143544
+    },
+    "128": {
+      "count": 4,
+      "rate": 0.0008019246190858059
+    },
+    "16": {
+      "count": 7,
+      "rate": 0.0014033680834001604
+    },
+    "2": {
+      "count": 22,
+      "rate": 0.004410585404971933
+    },
+    "256": {
+      "count": 3,
+      "rate": 0.0006014434643143544
+    },
+    "3": {
+      "count": 8,
+      "rate": 0.0016038492381716118
+    },
+    "32": {
+      "count": 6,
+      "rate": 0.0012028869286287089
+    },
+    "4": {
+      "count": 8,
+      "rate": 0.0016038492381716118
+    },
+    "512": {
+      "count": 3,
+      "rate": 0.0006014434643143544
+    },
+    "64": {
+      "count": 5,
+      "rate": 0.0010024057738572574
+    },
+    "8": {
+      "count": 8,
+      "rate": 0.0016038492381716118
+    }
+  },
+  "utc": "2026-12-08T05:50:35Z",
+  "valid": 4988
+}

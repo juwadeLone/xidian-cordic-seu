@@ -1,0 +1,62 @@
+{
+  "mode": "HR",
+  "arch": "RSR",
+  "bits_file": "/home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/HR/census_rsr/census/census_bits.tsv.gz",
+  "bits_content_sha256": "b6cad42a86d98a521f77c9a2b2d34e4d9dbef38f25c63a177588ae572b88b4ce",
+  "seed": "6979b26685c339bcbb2da1aa59f9760d0ca07a7eb29311c32d36fa9af6b704c9",
+  "by_population": {
+    "dut_columns": 513075,
+    "dut_routing_only": 16801
+  },
+  "dut_columns_total": 513075,
+  "dut_columns_by_category": {
+    "const": 6598,
+    "dut": 475339,
+    "iface": 24460,
+    "iface_clock": 2944,
+    "none": 176,
+    "unused": 3558
+  },
+  "functional_pool_ebits": 475339,
+  "excluded_ebits": 37736,
+  "by_group": {
+    "board": 27404,
+    "cmp": 18107,
+    "const": 6598,
+    "ctrl": 50479,
+    "ecc": 176,
+    "fold": 3758,
+    "mixed": 394,
+    "output": 31325,
+    "rb": 1774,
+    "stage_add": 112126,
+    "stage_byp": 147395,
+    "stage_mixed": 8580,
+    "stage_reg": 71954,
+    "stage_sig": 27450,
+    "top_other": 1997,
+    "unused": 3558
+  },
+  "excluded_by_group": {
+    "board": 27404,
+    "const": 6598,
+    "ecc": 176,
+    "unused": 3558
+  },
+  "n_targets": 5000,
+  "targets_by_group": {
+    "cmp": 184,
+    "ctrl": 558,
+    "fold": 45,
+    "mixed": 11,
+    "output": 344,
+    "rb": 16,
+    "stage_add": 1176,
+    "stage_byp": 1508,
+    "stage_mixed": 78,
+    "stage_reg": 763,
+    "stage_sig": 297,
+    "top_other": 20
+  },
+  "targets_sha256": "eac23c1a839f476b6e8dde965e34518b0883ec7b0fa4f5e1351bbf6666957643"
+}

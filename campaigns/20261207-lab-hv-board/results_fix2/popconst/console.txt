@@ -1,0 +1,40 @@
+{
+  "cv": {
+    "n_excluded_const_rows": 0,
+    "old_plane_subclass_distribution": {},
+    "new_plane_subclass_distribution": {},
+    "const_touching_rows_same_plane_refined": 13514
+  },
+  "lr": {
+    "n_excluded_const_rows": 5816,
+    "old_plane_subclass_distribution": {
+      "shared|shared.routing.mixed": 5816
+    },
+    "new_plane_subclass_distribution": {
+      "board|board.routing.ctrl_io": 5816
+    },
+    "const_touching_rows_same_plane_refined": 1680
+  },
+  "lv": {
+    "n_excluded_const_rows": 0,
+    "old_plane_subclass_distribution": {},
+    "new_plane_subclass_distribution": {},
+    "const_touching_rows_same_plane_refined": 8138
+  },
+  "hr": {
+    "n_excluded_const_rows": 7776,
+    "old_plane_subclass_distribution": {
+      "shared|shared.routing.mixed": 7776
+    },
+    "new_plane_subclass_distribution": {
+      "board|board.routing.ctrl_io": 7776
+    },
+    "const_touching_rows_same_plane_refined": 2228
+  },
+  "hv": {
+    "n_excluded_const_rows": 0,
+    "old_plane_subclass_distribution": {},
+    "new_plane_subclass_distribution": {},
+    "const_touching_rows_same_plane_refined": 12074
+  }
+}

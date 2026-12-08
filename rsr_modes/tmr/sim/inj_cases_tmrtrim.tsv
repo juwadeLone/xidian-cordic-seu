@@ -1,0 +1,104 @@
+mode	row	class	domain	boundary	field	bit	stuck_orig	stuck_final	flipped	n_diff	target	pos	trim_status	suppl	note
+CR	0	S	0	1	x	18	1	1	0	4096	stage0.q_x	14	keep	0	
+CR	1	S	1	2	y	18	0	1	1	4096	stage1.q_y	37	keep	0	卡住值已取反
+CR	2	S	2	3	z	17	1	1	0	2046	stage2.q_z	55	keep	0	
+CR	3	S	0	4	neg	0	0	0	0	2048	stage3.q_neg	56	keep	0	
+CR	4	S	1	5	v	0	1	0	1	4096	stage4.q_v	57	keep	0	卡住值已取反
+CR	5	S	2	6	x	18	0	0	0	38	stage5.q_x	18	keep	0	
+CR	6	S	0	7	y	18	1	1	0	4058	stage6.q_y	37	keep	0	
+CR	7	S	1	8	z	17	0	0	0	2046	stage7.q_z	55	keep	0	
+CR	8	S	2	9	neg	0	1	1	0	2048	stage8.q_neg	56	keep	0	
+CR	9	S	0	10	v	0	0	0	0	4096	stage9.q_v	57	keep	0	
+CR	10	S	1	11	x	18	1	1	0	4096	stage10.q_x	7	keep	0	
+CR	11	S	2	12	v	0	0	0	0	4096	stage11.q_v	16	keep	0	
+CR	12	Z	0	0	z	17	1	1	0	4096	r0.z	-1	const0	1	
+CR	13	Z	0	0	neg	0	1	1	0	2048	r0.neg	11	keep	0	
+CR	14	Z	0	0	v	0	1	0	1	4096	r0.v	12	keep	0	卡住值已取反
+CR	15	V	1	6	x	18	1	1	0	4058	vot6.x_msb	18	keep	0	
+CR	16	V	1	6	neg	0	1	1	0	2048	vot6.neg	56	keep	0	
+CR	17	N	-1	-1	o_q0	0	1	1	0	-1	q0_r.bit0	-1	control	0	control
+CV	0	S	0	1	x	18	1	1	0	4096	stage0.q_x	16	keep	0	
+CV	1	S	1	2	y	18	0	0	0	2124	stage1.q_y	37	keep	0	
+CV	2	S	2	3	z	17	1	1	0	1041	stage2.q_z	55	keep	0	
+CV	3	S	0	4	v	0	0	0	0	4096	stage3.q_v	56	keep	0	
+CV	4	S	1	5	x	18	1	1	0	4096	stage4.q_x	18	keep	0	
+CV	5	S	2	6	y	18	0	0	0	2038	stage5.q_y	37	keep	0	
+CV	6	S	0	7	z	17	1	1	0	1052	stage6.q_z	55	keep	0	
+CV	7	S	1	8	v	0	0	0	0	4096	stage7.q_v	56	keep	0	
+CV	8	S	2	9	x	18	1	1	0	4096	stage8.q_x	18	keep	0	
+CV	9	S	0	10	y	18	0	0	0	2029	stage9.q_y	37	keep	0	
+CV	10	S	1	11	z	17	1	1	0	1041	stage10.q_z	43	keep	0	
+CV	11	S	2	12	v	0	0	0	0	4096	stage11.q_v	28	keep	0	
+CV	12	Z	0	0	x	18	1	1	0	4096	r0.x	11	keep	0	
+CV	13	Z	0	0	y	18	1	1	0	1041	r0.y	23	keep	0	
+CV	14	Z	0	0	v	0	1	0	1	4096	r0.v	24	keep	0	卡住值已取反
+CV	15	V	1	6	x	18	1	1	0	4096	vot6.x_msb	18	keep	0	
+CV	16	N	-1	-1	o_q0	0	1	1	0	-1	q0_r.bit0	-1	control	0	control
+LR	0	S	0	1	x	18	1	1	0	2048	stage0.q_x	12	keep	0	
+LR	1	S	1	2	y	18	0	0	0	2038	stage1.q_y	30	keep	0	
+LR	2	S	2	3	z	17	1	1	0	2030	stage2.q_z	43	keep	0	
+LR	3	S	0	4	v	0	0	0	0	4096	stage3.q_v	47	keep	0	
+LR	4	S	1	5	x	18	1	1	0	2048	stage4.q_x	12	keep	0	
+LR	5	S	2	6	y	18	0	0	0	2036	stage5.q_y	30	keep	0	
+LR	6	S	0	7	z	17	1	1	0	2053	stage6.q_z	45	keep	0	
+LR	7	S	1	8	v	0	0	0	0	4096	stage7.q_v	45	keep	0	
+LR	8	S	2	9	x	18	1	1	0	2048	stage8.q_x	8	keep	0	
+LR	9	S	0	10	y	18	0	0	0	2036	stage9.q_y	26	keep	0	
+LR	10	S	1	11	z	17	1	1	0	2057	stage10.q_z	26	keep	0	
+LR	11	S	2	12	v	0	0	0	0	4096	stage11.q_v	14	keep	0	
+LR	12	Z	0	0	x	18	1	1	0	2048	r0.x	11	keep	0	
+LR	13	Z	0	0	y	18	1	1	0	2042	r0.y	23	keep	0	
+LR	14	Z	0	0	z	17	1	1	0	2077	r0.z	35	keep	0	
+LR	15	Z	0	0	v	0	1	0	1	4096	r0.v	36	keep	0	卡住值已取反
+LR	16	V	1	6	x	18	1	1	0	2048	vot6.x_msb	11	keep	0	
+LR	17	N	-1	-1	o_q0	0	1	1	0	-1	q0_r.bit0	-1	control	0	control
+LV	0	S	0	1	x	18	1	1	0	4096	stage0.q_x	12	keep	0	
+LV	1	S	1	2	y	18	0	0	0	2380	stage1.q_y	30	keep	0	
+LV	2	S	2	3	z	17	1	1	0	1075	stage2.q_z	46	keep	0	
+LV	3	S	0	4	v	0	0	0	0	4096	stage3.q_v	47	keep	0	
+LV	4	S	1	5	x	18	1	1	0	4096	stage4.q_x	12	keep	0	
+LV	5	S	2	6	y	18	0	0	0	2105	stage5.q_y	30	keep	0	
+LV	6	S	0	7	z	17	1	1	0	1075	stage6.q_z	45	keep	0	
+LV	7	S	1	8	v	0	0	0	0	4096	stage7.q_v	45	keep	0	
+LV	8	S	2	9	x	18	1	1	0	4096	stage8.q_x	8	keep	0	
+LV	9	S	0	10	y	18	0	0	0	2091	stage9.q_y	26	keep	0	
+LV	10	S	1	11	z	17	1	1	0	1075	stage10.q_z	16	keep	0	
+LV	11	S	2	12	v	0	0	0	0	4096	stage11.q_v	14	keep	0	
+LV	12	Z	0	0	x	18	1	1	0	4096	r0.x	11	keep	0	
+LV	13	Z	0	0	y	18	1	1	0	1075	r0.y	23	keep	0	
+LV	14	Z	0	0	v	0	1	0	1	4096	r0.v	24	keep	0	卡住值已取反
+LV	15	V	1	6	x	18	1	1	0	4096	vot6.x_msb	11	keep	0	
+LV	16	N	-1	-1	o_q0	0	1	1	0	-1	q0_r.bit0	-1	control	0	control
+HR	0	S	0	1	x	18	1	1	0	4096	stage0.q_x	18	keep	0	
+HR	1	S	1	2	y	18	0	0	0	2048	stage1.q_y	37	keep	0	
+HR	2	S	2	3	z	17	1	1	0	2047	stage2.q_z	55	keep	0	
+HR	3	S	0	4	v	0	0	0	0	4096	stage3.q_v	56	keep	0	
+HR	4	S	1	5	x	18	1	1	0	4096	stage4.q_x	18	keep	0	
+HR	5	S	2	6	y	18	0	0	0	2048	stage5.q_y	37	keep	0	
+HR	6	S	0	7	z	17	1	1	0	2050	stage6.q_z	54	keep	0	
+HR	7	S	1	8	v	0	0	0	0	4096	stage7.q_v	55	keep	0	
+HR	8	S	2	9	x	18	1	1	0	4096	stage8.q_x	18	keep	0	
+HR	9	S	0	10	y	18	0	0	0	2049	stage9.q_y	37	keep	0	
+HR	10	S	1	11	z	17	1	1	0	2049	stage10.q_z	38	keep	0	
+HR	11	S	2	12	v	0	0	0	0	4096	stage11.q_v	28	keep	0	
+HR	12	Z	0	0	z	17	1	1	0	2048	r0.z	11	keep	0	
+HR	13	Z	0	0	v	0	1	0	1	4096	r0.v	12	keep	0	卡住值已取反
+HR	14	V	1	6	x	18	1	1	0	4096	vot6.x_msb	18	keep	0	
+HR	15	N	-1	-1	o_q0	0	1	1	0	-1	q0_r.bit0	-1	control	0	control
+HV	0	S	0	1	x	18	1	1	0	4096	stage0.q_x	17	keep	0	
+HV	1	S	1	2	y	18	0	0	0	2259	stage1.q_y	37	keep	0	
+HV	2	S	2	3	z	17	1	1	0	1467	stage2.q_z	55	keep	0	
+HV	3	S	0	4	v	0	0	0	0	4096	stage3.q_v	56	keep	0	
+HV	4	S	1	5	x	18	1	1	0	4096	stage4.q_x	18	keep	0	
+HV	5	S	2	6	y	18	0	0	0	2069	stage5.q_y	37	keep	0	
+HV	6	S	0	7	z	17	1	1	0	1464	stage6.q_z	54	keep	0	
+HV	7	S	1	8	v	0	0	0	0	4096	stage7.q_v	55	keep	0	
+HV	8	S	2	9	x	18	1	1	0	4096	stage8.q_x	18	keep	0	
+HV	9	S	0	10	y	18	0	0	0	2020	stage9.q_y	37	keep	0	
+HV	10	S	1	11	z	17	1	1	0	1462	stage10.q_z	43	keep	0	
+HV	11	S	2	12	v	0	0	0	0	4096	stage11.q_v	29	keep	0	
+HV	12	Z	0	0	x	18	1	1	0	4096	r0.x	11	keep	0	
+HV	13	Z	0	0	y	18	1	1	0	1467	r0.y	23	keep	0	
+HV	14	Z	0	0	v	0	1	0	1	4096	r0.v	24	keep	0	卡住值已取反
+HV	15	V	1	6	x	18	1	1	0	4096	vot6.x_msb	18	keep	0	
+HV	16	N	-1	-1	o_q0	0	1	1	0	-1	q0_r.bit0	-1	control	0	control

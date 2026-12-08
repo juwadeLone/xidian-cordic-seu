@@ -1,0 +1,112 @@
+{
+  "arch": "tmrd",
+  "mode": "HV",
+  "utc": "2026-12-06T22:03:28.320+00:00",
+  "expect_usr": "c5f502d1",
+  "ping": {
+    "magic": "CSET",
+    "version": 1,
+    "iterations": 12,
+    "out_width": 12,
+    "latency": 14,
+    "usr_access": "c5f502d1",
+    "dna": "048752044e16854",
+    "dna_valid": true,
+    "stim_aw": 16,
+    "out_aw": 16,
+    "baud_div": 868,
+    "clk_mhz": 100
+  },
+  "sem_status": "observation",
+  "stim_crc": "0xd30f0aae",
+  "H_m1": {
+    "summary": {
+      "n_in": 29008,
+      "n_out": 29008,
+      "mismatch": 0,
+      "lat_err": 0,
+      "underflow": 0,
+      "ce_count": 30201,
+      "clk_count": 30201,
+      "crc": "1d43d133",
+      "out_words": 29008,
+      "fifo_ovf": false,
+      "out_ovf": false
+    },
+    "udp": {
+      "resends": 0,
+      "rdout_fallback_words": 0,
+      "primary_missing_words": 0,
+      "udp_equal_uart": true
+    },
+    "eval": {
+      "ok": true,
+      "n_out": 29008,
+      "n_expected": 29008,
+      "crc_ok": true,
+      "diff_golden": 0,
+      "diff_stamps": 0,
+      "n_err_words": 0,
+      "first_err": -1,
+      "last_err": -1,
+      "max_abs_lsb": 0,
+      "gt32": 0,
+      "f_gt32": 0,
+      "err_value": 0,
+      "err_count": 0,
+      "err_stamp": 0,
+      "err_proto": 0,
+      "out_sha256": "cf74fcf6c0223cdd91affd9f37ead2c8ba4defc755d8a0156f215c4a348a1e3e"
+    },
+    "tmr_stat": {
+      "flags": 0,
+      "dis_cycles": 0,
+      "obs_cycles": 29008
+    }
+  },
+  "H_m3": {
+    "summary": {
+      "n_in": 4096,
+      "n_out": 4096,
+      "mismatch": 0,
+      "lat_err": 0,
+      "underflow": 0,
+      "ce_count": 4119,
+      "clk_count": 12355,
+      "crc": "26a2fe63",
+      "out_words": 4096,
+      "fifo_ovf": false,
+      "out_ovf": false
+    },
+    "udp": {
+      "resends": 0,
+      "rdout_fallback_words": 0,
+      "primary_missing_words": 0
+    },
+    "eval": {
+      "ok": true,
+      "n_out": 4096,
+      "n_expected": 4096,
+      "crc_ok": true,
+      "diff_golden": 0,
+      "diff_stamps": 0,
+      "n_err_words": 0,
+      "first_err": -1,
+      "last_err": -1,
+      "max_abs_lsb": 0,
+      "gt32": 0,
+      "f_gt32": 0,
+      "err_value": 0,
+      "err_count": 0,
+      "err_stamp": 0,
+      "err_proto": 0,
+      "out_sha256": "cdcc6721e49a4c993369b6479835d24dc62c090e232601f9e2218172a227294e"
+    },
+    "tmr_stat": {
+      "flags": 0,
+      "dis_cycles": 0,
+      "obs_cycles": 4096
+    }
+  },
+  "ok": true
+}

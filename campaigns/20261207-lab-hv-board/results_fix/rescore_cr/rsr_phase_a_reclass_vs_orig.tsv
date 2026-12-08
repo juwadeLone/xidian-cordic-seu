@@ -1,0 +1,11 @@
+shot	sem_n	group	orig_raw_label	orig_final_label	cr_ledger_only_label	cr_full_label	used_rerun	A_n_out	B_n_out	A_wrong_orig	A_wrong_legal_rerun	ci_full	margin_full
+rsrhva_00082	C0042259A2	stage_byp	T	F_silent	U	U	0	28996	29016	28528	-1	U	
+rsrhva_00219	C0040B1B77	ctrl	T	F_silent	F_silent	T	1	29016	29016	262	0	pass	
+rsrhva_01348	C0040E5C45	ctrl	T	F_silent	F_silent	T	1	29016	29016	262	0	pass	
+rsrhva_01998	C0041FBA4F	ctrl	A	F_alarm	U	U	0	22872	29016	29016	-1	U	
+rsrhva_02001	C0041F89DA	stage_reg	T	F_silent	U	U	0	26456	29016	29016	-1	U	
+rsrhva_02037	C0042169AF	stage_reg	T	F_silent	U	U	0	26439	29016	29016	-1	U	
+rsrhva_03535	C00421B9A0	stage_byp	T	F_silent	U	U	0	29014	29016	25454	-1	U	
+rsrhva_04186	C0042249CC	stage_byp	T	T	U	U	0	29004	29016	2371	-1	U	
+rsrhva_04229	C0040E7C45	ctrl	T	F_silent	F_silent	T	1	29016	29016	262	0	pass	
+rsrhva_04510	C0041F69BD	stage_reg	T	F_silent	U	U	0	29008	29016	27632	-1	U	

@@ -1,0 +1,157 @@
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2018.3 (lin64) Build 2405991 Thu Dec  6 23:36:41 MST 2018
+| Date         : Tue Dec  8 05:11:10 2026
+| Host         : cmp running 64-bit Ubuntu 22.04.5 LTS
+| Command      : report_utilization -hierarchical -file /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/HR/build_tmrd/util_impl_hier.rpt
+| Design       : cseu_tmrd_modes_top
+| Device       : 7k325tffg900-2
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++-------------------------------------------------+-------------------------------------+------------+------------+---------+------+------+--------+--------+--------------+
+|                     Instance                    |                Module               | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs | RAMB36 | RAMB18 | DSP48 Blocks |
++-------------------------------------------------+-------------------------------------+------------+------------+---------+------+------+--------+--------+--------------+
+| cseu_tmrd_modes_top                             |                               (top) |       8313 |       7659 |     654 |    0 | 5073 |    132 |      4 |            1 |
+|   (cseu_tmrd_modes_top)                         |                               (top) |          1 |          1 |       0 |    0 |   18 |      0 |      0 |            0 |
+|   u_dut                                         |               cordic_tmr_modes_diag |       4401 |       4401 |       0 |    0 | 2056 |      0 |      0 |            0 |
+|     (u_dut)                                     |               cordic_tmr_modes_diag |          0 |          0 |       0 |    0 |   64 |      0 |      0 |            0 |
+|     gen_dom[0].g_v0t.u_vot                      |                        tmr_voter__1 |         13 |         13 |       0 |    0 |    0 |      0 |      0 |            0 |
+|     gen_dom[0].g_v12t.u_vot                     |        tmr_voter__parameterized3__1 |         29 |         29 |       0 |    0 |    0 |      0 |      0 |            0 |
+|     gen_dom[0].gen_st[0].u_st                   |                  rsr_modes_stage__1 |         30 |         30 |       0 |    0 |   56 |      0 |      0 |            0 |
+|     gen_dom[0].gen_st[10].u_st                  |  rsr_modes_stage__parameterized9__1 |         53 |         53 |       0 |    0 |   40 |      0 |      0 |            0 |
+|     gen_dom[0].gen_st[11].u_st                  | rsr_modes_stage__parameterized10__1 |         36 |         36 |       0 |    0 |   29 |      0 |      0 |            0 |
+|     gen_dom[0].gen_st[1].u_st                   |  rsr_modes_stage__parameterized0__1 |         54 |         54 |       0 |    0 |   57 |      0 |      0 |            0 |
+|     gen_dom[0].gen_st[2].u_st                   |  rsr_modes_stage__parameterized1__1 |         53 |         53 |       0 |    0 |   57 |      0 |      0 |            0 |
+|     gen_dom[0].gen_st[3].u_st                   |  rsr_modes_stage__parameterized2__1 |         55 |         55 |       0 |    0 |   57 |      0 |      0 |            0 |
+|     gen_dom[0].gen_st[4].u_st                   |  rsr_modes_stage__parameterized3__1 |         55 |         55 |       0 |    0 |   57 |      0 |      0 |            0 |
+|     gen_dom[0].gen_st[5].u_st                   |  rsr_modes_stage__parameterized4__1 |         55 |         55 |       0 |    0 |   56 |      0 |      0 |            0 |
+|     gen_dom[0].gen_st[6].u_st                   |  rsr_modes_stage__parameterized5__1 |         53 |         53 |       0 |    0 |   56 |      0 |      0 |            0 |
+|     gen_dom[0].gen_st[7].u_st                   |  rsr_modes_stage__parameterized6__1 |         53 |         53 |       0 |    0 |   56 |      0 |      0 |            0 |
+|     gen_dom[0].gen_st[8].u_st                   |  rsr_modes_stage__parameterized7__1 |         53 |         53 |       0 |    0 |   56 |      0 |      0 |            0 |
+|     gen_dom[0].gen_st[9].u_st                   |  rsr_modes_stage__parameterized8__1 |         53 |         53 |       0 |    0 |   56 |      0 |      0 |            0 |
+|     gen_dom[0].gen_votm[10].g_vmt.u_vot         |        tmr_voter__parameterized0__6 |         56 |         56 |       0 |    0 |    0 |      0 |      0 |            0 |
+|     gen_dom[0].gen_votm[11].g_vmt.u_vot         |        tmr_voter__parameterized2__1 |         40 |         40 |       0 |    0 |    0 |      0 |      0 |            0 |
+|     gen_dom[0].gen_votm[1].g_vmt.u_vot          |        tmr_voter__parameterized0__1 |         56 |         56 |       0 |    0 |    0 |      0 |      0 |            0 |
+|     gen_dom[0].gen_votm[2].g_vmt.u_vot          |        tmr_voter__parameterized1__1 |         57 |         57 |       0 |    0 |    0 |      0 |      0 |            0 |
+|     gen_dom[0].gen_votm[3].g_vmt.u_vot          |        tmr_voter__parameterized1__2 |         57 |         57 |       0 |    0 |    0 |      0 |      0 |            0 |
+|     gen_dom[0].gen_votm[4].g_vmt.u_vot          |        tmr_voter__parameterized1__3 |         57 |         57 |       0 |    0 |    0 |      0 |      0 |            0 |
+|     gen_dom[0].gen_votm[5].g_vmt.u_vot          |        tmr_voter__parameterized1__4 |         57 |         57 |       0 |    0 |    0 |      0 |      0 |            0 |
+|     gen_dom[0].gen_votm[6].g_vmt.u_vot          |        tmr_voter__parameterized0__2 |         56 |         56 |       0 |    0 |    0 |      0 |      0 |            0 |
+|     gen_dom[0].gen_votm[7].g_vmt.u_vot          |        tmr_voter__parameterized0__3 |         56 |         56 |       0 |    0 |    0 |      0 |      0 |            0 |
+|     gen_dom[0].gen_votm[8].g_vmt.u_vot          |        tmr_voter__parameterized0__4 |         56 |         56 |       0 |    0 |    0 |      0 |      0 |            0 |
+|     gen_dom[0].gen_votm[9].g_vmt.u_vot          |        tmr_voter__parameterized0__5 |         56 |         56 |       0 |    0 |    0 |      0 |      0 |            0 |
+|     gen_dom[0].u_pre                            |                    tmr_modes_pre__1 |          0 |          0 |       0 |    0 |    0 |      0 |      0 |            0 |
+|     gen_dom[0].u_round                          |                  tmr_modes_round__1 |         56 |         56 |       0 |    0 |    0 |      0 |      0 |            0 |
+|     gen_dom[1].g_v0t.u_vot                      |                        tmr_voter__2 |         13 |         13 |       0 |    0 |    0 |      0 |      0 |            0 |
+|     gen_dom[1].g_v12t.u_vot                     |        tmr_voter__parameterized3__2 |         29 |         29 |       0 |    0 |    0 |      0 |      0 |            0 |
+|     gen_dom[1].gen_st[0].u_st                   |                  rsr_modes_stage__2 |         30 |         30 |       0 |    0 |   56 |      0 |      0 |            0 |
+|     gen_dom[1].gen_st[10].u_st                  |  rsr_modes_stage__parameterized9__2 |         53 |         53 |       0 |    0 |   40 |      0 |      0 |            0 |
+|     gen_dom[1].gen_st[11].u_st                  | rsr_modes_stage__parameterized10__2 |         36 |         36 |       0 |    0 |   29 |      0 |      0 |            0 |
+|     gen_dom[1].gen_st[1].u_st                   |  rsr_modes_stage__parameterized0__2 |         54 |         54 |       0 |    0 |   57 |      0 |      0 |            0 |
+|     gen_dom[1].gen_st[2].u_st                   |  rsr_modes_stage__parameterized1__2 |         53 |         53 |       0 |    0 |   57 |      0 |      0 |            0 |
+|     gen_dom[1].gen_st[3].u_st                   |  rsr_modes_stage__parameterized2__2 |         55 |         55 |       0 |    0 |   57 |      0 |      0 |            0 |
+|     gen_dom[1].gen_st[4].u_st                   |  rsr_modes_stage__parameterized3__2 |         55 |         55 |       0 |    0 |   57 |      0 |      0 |            0 |
+|     gen_dom[1].gen_st[5].u_st                   |  rsr_modes_stage__parameterized4__2 |         55 |         55 |       0 |    0 |   56 |      0 |      0 |            0 |
+|     gen_dom[1].gen_st[6].u_st                   |  rsr_modes_stage__parameterized5__2 |         53 |         53 |       0 |    0 |   56 |      0 |      0 |            0 |
+|     gen_dom[1].gen_st[7].u_st                   |  rsr_modes_stage__parameterized6__2 |         53 |         53 |       0 |    0 |   56 |      0 |      0 |            0 |
+|     gen_dom[1].gen_st[8].u_st                   |  rsr_modes_stage__parameterized7__2 |         53 |         53 |       0 |    0 |   56 |      0 |      0 |            0 |
+|     gen_dom[1].gen_st[9].u_st                   |  rsr_modes_stage__parameterized8__2 |         53 |         53 |       0 |    0 |   56 |      0 |      0 |            0 |
+|     gen_dom[1].gen_votm[10].g_vmt.u_vot         |       tmr_voter__parameterized0__12 |         56 |         56 |       0 |    0 |    0 |      0 |      0 |            0 |
+|     gen_dom[1].gen_votm[11].g_vmt.u_vot         |        tmr_voter__parameterized2__2 |         40 |         40 |       0 |    0 |    0 |      0 |      0 |            0 |
+|     gen_dom[1].gen_votm[1].g_vmt.u_vot          |        tmr_voter__parameterized0__7 |         56 |         56 |       0 |    0 |    0 |      0 |      0 |            0 |
+|     gen_dom[1].gen_votm[2].g_vmt.u_vot          |        tmr_voter__parameterized1__5 |         57 |         57 |       0 |    0 |    0 |      0 |      0 |            0 |
+|     gen_dom[1].gen_votm[3].g_vmt.u_vot          |        tmr_voter__parameterized1__6 |         57 |         57 |       0 |    0 |    0 |      0 |      0 |            0 |
+|     gen_dom[1].gen_votm[4].g_vmt.u_vot          |        tmr_voter__parameterized1__7 |         57 |         57 |       0 |    0 |    0 |      0 |      0 |            0 |
+|     gen_dom[1].gen_votm[5].g_vmt.u_vot          |        tmr_voter__parameterized1__8 |         57 |         57 |       0 |    0 |    0 |      0 |      0 |            0 |
+|     gen_dom[1].gen_votm[6].g_vmt.u_vot          |        tmr_voter__parameterized0__8 |         56 |         56 |       0 |    0 |    0 |      0 |      0 |            0 |
+|     gen_dom[1].gen_votm[7].g_vmt.u_vot          |        tmr_voter__parameterized0__9 |         56 |         56 |       0 |    0 |    0 |      0 |      0 |            0 |
+|     gen_dom[1].gen_votm[8].g_vmt.u_vot          |       tmr_voter__parameterized0__10 |         56 |         56 |       0 |    0 |    0 |      0 |      0 |            0 |
+|     gen_dom[1].gen_votm[9].g_vmt.u_vot          |       tmr_voter__parameterized0__11 |         56 |         56 |       0 |    0 |    0 |      0 |      0 |            0 |
+|     gen_dom[1].u_pre                            |                    tmr_modes_pre__2 |          0 |          0 |       0 |    0 |    0 |      0 |      0 |            0 |
+|     gen_dom[1].u_round                          |                  tmr_modes_round__2 |         46 |         46 |       0 |    0 |    0 |      0 |      0 |            0 |
+|     gen_dom[2].g_v0t.u_vot                      |                           tmr_voter |         13 |         13 |       0 |    0 |    0 |      0 |      0 |            0 |
+|     gen_dom[2].g_v12t.u_vot                     |           tmr_voter__parameterized3 |         29 |         29 |       0 |    0 |    0 |      0 |      0 |            0 |
+|     gen_dom[2].gen_st[0].u_st                   |                     rsr_modes_stage |         30 |         30 |       0 |    0 |   56 |      0 |      0 |            0 |
+|     gen_dom[2].gen_st[10].u_st                  |     rsr_modes_stage__parameterized9 |         53 |         53 |       0 |    0 |   40 |      0 |      0 |            0 |
+|     gen_dom[2].gen_st[11].u_st                  |    rsr_modes_stage__parameterized10 |         36 |         36 |       0 |    0 |   29 |      0 |      0 |            0 |
+|     gen_dom[2].gen_st[1].u_st                   |     rsr_modes_stage__parameterized0 |         54 |         54 |       0 |    0 |   57 |      0 |      0 |            0 |
+|     gen_dom[2].gen_st[2].u_st                   |     rsr_modes_stage__parameterized1 |         53 |         53 |       0 |    0 |   57 |      0 |      0 |            0 |
+|     gen_dom[2].gen_st[3].u_st                   |     rsr_modes_stage__parameterized2 |         55 |         55 |       0 |    0 |   57 |      0 |      0 |            0 |
+|     gen_dom[2].gen_st[4].u_st                   |     rsr_modes_stage__parameterized3 |         55 |         55 |       0 |    0 |   57 |      0 |      0 |            0 |
+|     gen_dom[2].gen_st[5].u_st                   |     rsr_modes_stage__parameterized4 |         55 |         55 |       0 |    0 |   56 |      0 |      0 |            0 |
+|     gen_dom[2].gen_st[6].u_st                   |     rsr_modes_stage__parameterized5 |         53 |         53 |       0 |    0 |   56 |      0 |      0 |            0 |
+|     gen_dom[2].gen_st[7].u_st                   |     rsr_modes_stage__parameterized6 |         53 |         53 |       0 |    0 |   56 |      0 |      0 |            0 |
+|     gen_dom[2].gen_st[8].u_st                   |     rsr_modes_stage__parameterized7 |         53 |         53 |       0 |    0 |   56 |      0 |      0 |            0 |
+|     gen_dom[2].gen_st[9].u_st                   |     rsr_modes_stage__parameterized8 |         53 |         53 |       0 |    0 |   56 |      0 |      0 |            0 |
+|     gen_dom[2].gen_votm[10].g_vmt.u_vot         |           tmr_voter__parameterized0 |         56 |         56 |       0 |    0 |    0 |      0 |      0 |            0 |
+|     gen_dom[2].gen_votm[11].g_vmt.u_vot         |           tmr_voter__parameterized2 |         40 |         40 |       0 |    0 |    0 |      0 |      0 |            0 |
+|     gen_dom[2].gen_votm[1].g_vmt.u_vot          |       tmr_voter__parameterized0__13 |         56 |         56 |       0 |    0 |    0 |      0 |      0 |            0 |
+|     gen_dom[2].gen_votm[2].g_vmt.u_vot          |        tmr_voter__parameterized1__9 |         57 |         57 |       0 |    0 |    0 |      0 |      0 |            0 |
+|     gen_dom[2].gen_votm[3].g_vmt.u_vot          |       tmr_voter__parameterized1__10 |         57 |         57 |       0 |    0 |    0 |      0 |      0 |            0 |
+|     gen_dom[2].gen_votm[4].g_vmt.u_vot          |       tmr_voter__parameterized1__11 |         57 |         57 |       0 |    0 |    0 |      0 |      0 |            0 |
+|     gen_dom[2].gen_votm[5].g_vmt.u_vot          |           tmr_voter__parameterized1 |         57 |         57 |       0 |    0 |    0 |      0 |      0 |            0 |
+|     gen_dom[2].gen_votm[6].g_vmt.u_vot          |       tmr_voter__parameterized0__14 |         56 |         56 |       0 |    0 |    0 |      0 |      0 |            0 |
+|     gen_dom[2].gen_votm[7].g_vmt.u_vot          |       tmr_voter__parameterized0__15 |         56 |         56 |       0 |    0 |    0 |      0 |      0 |            0 |
+|     gen_dom[2].gen_votm[8].g_vmt.u_vot          |       tmr_voter__parameterized0__16 |         56 |         56 |       0 |    0 |    0 |      0 |      0 |            0 |
+|     gen_dom[2].gen_votm[9].g_vmt.u_vot          |       tmr_voter__parameterized0__17 |         56 |         56 |       0 |    0 |    0 |      0 |      0 |            0 |
+|     gen_dom[2].u_pre                            |                       tmr_modes_pre |          0 |          0 |       0 |    0 |    0 |      0 |      0 |            0 |
+|     gen_dom[2].u_round                          |                     tmr_modes_round |         46 |         46 |       0 |    0 |    0 |      0 |      0 |            0 |
+|     u_obs                                       |                      cordic_tmr_obs |        482 |        482 |       0 |    0 |   93 |      0 |      0 |            0 |
+|     u_vot_out                                   |           tmr_voter__parameterized4 |         25 |         25 |       0 |    0 |    0 |      0 |      0 |            0 |
+|   u_eth_clk                                     |                        cseu_eth_clk |          2 |          2 |       0 |    0 |    0 |      0 |      0 |            0 |
+|   u_gmii_rgmii                                  |                       gmii_to_rgmii |          0 |          0 |       0 |    0 |    0 |      0 |      0 |            0 |
+|   u_harness                                     |             cseu_harness_tmrd_modes |       3518 |       2890 |     628 |    0 | 2691 |    132 |      1 |            1 |
+|     (u_harness)                                 |             cseu_harness_tmrd_modes |        104 |        104 |       0 |    0 |    0 |     96 |      0 |            0 |
+|     u_cmd                                       |                       cseu_cmd_tmrd |       1148 |       1148 |       0 |    0 | 1238 |      0 |      0 |            1 |
+|     u_id                                        |                             cseu_id |         12 |         12 |       0 |    0 |   67 |      0 |      0 |            0 |
+|     u_run                                       |                      cseu_run_modes |        549 |        521 |      28 |    0 |  412 |     36 |      0 |            0 |
+|     u_rx                                        |                             uart_rx |         33 |         33 |       0 |    0 |   35 |      0 |      0 |            0 |
+|     u_sem_bridge                                |                     cseu_sem_bridge |        583 |        187 |     396 |    0 |   94 |      0 |      0 |            0 |
+|     u_tx                                        |                             uart_tx |         25 |         25 |       0 |    0 |   25 |      0 |      0 |            0 |
+|     u_udp_tx                                    |                         cseu_udp_tx |       1064 |        860 |     204 |    0 |  820 |      0 |      1 |            0 |
+|       (u_udp_tx)                                |                         cseu_udp_tx |        131 |        131 |       0 |    0 |  321 |      0 |      0 |            0 |
+|       u_engine                                  |                       udp_tx_engine |        554 |        350 |     204 |    0 |  169 |      0 |      0 |            0 |
+|       u_eth_tx                                  |                          udp_eth_tx |        379 |        379 |       0 |    0 |  330 |      0 |      1 |            0 |
+|         eth_tx_crc                              |                          eth_tx_crc |         55 |         55 |       0 |    0 |   70 |      0 |      0 |            0 |
+|         udp_eth_tx_cal_check_sum0               |            udp_eth_tx_cal_check_sum |        222 |        222 |       0 |    0 |  235 |      0 |      1 |            0 |
+|           (udp_eth_tx_cal_check_sum0)           |            udp_eth_tx_cal_check_sum |        194 |        194 |       0 |    0 |  181 |      0 |      0 |            0 |
+|           fifo_data                             |                      FWFT_sync_fifo |         28 |         28 |       0 |    0 |   54 |      0 |      1 |            0 |
+|             xpm_fifo_sync_inst                  |                       xpm_fifo_sync |         28 |         28 |       0 |    0 |   54 |      0 |      1 |            0 |
+|               (xpm_fifo_sync_inst)              |                       xpm_fifo_sync |          5 |          5 |       0 |    0 |    0 |      0 |      0 |            0 |
+|               xpm_fifo_base_inst                |                       xpm_fifo_base |         23 |         23 |       0 |    0 |   54 |      0 |      1 |            0 |
+|                 (xpm_fifo_base_inst)            |                       xpm_fifo_base |          2 |          2 |       0 |    0 |    4 |      0 |      0 |            0 |
+|                 gen_sdpram.xpm_memory_base_inst |                     xpm_memory_base |          0 |          0 |       0 |    0 |    0 |      0 |      1 |            0 |
+|                 rdp_inst                        |    xpm_counter_updn__parameterized2 |         11 |         11 |       0 |    0 |   11 |      0 |      0 |            0 |
+|                 rdpp1_inst                      |    xpm_counter_updn__parameterized3 |          1 |          1 |       0 |    0 |   11 |      0 |      0 |            0 |
+|                 rst_d1_inst                     |                    xpm_fifo_reg_bit |          2 |          2 |       0 |    0 |    1 |      0 |      0 |            0 |
+|                 wrp_inst                        |  xpm_counter_updn__parameterized2_0 |          5 |          5 |       0 |    0 |   11 |      0 |      0 |            0 |
+|                 wrpp1_inst                      |  xpm_counter_updn__parameterized3_1 |          0 |          0 |       0 |    0 |   11 |      0 |      0 |            0 |
+|                 xpm_fifo_rst_inst               |                        xpm_fifo_rst |          2 |          2 |       0 |    0 |    5 |      0 |      0 |            0 |
+|         udp_eth_tx_gen_udp_frame0               |            udp_eth_tx_gen_udp_frame |        107 |        107 |       0 |    0 |   25 |      0 |      0 |            0 |
+|   u_sem                                         |                         sem_wrapper |        391 |        365 |      26 |    0 |  308 |      0 |      3 |            0 |
+|     (u_sem)                                     |                         sem_wrapper |          0 |          0 |       0 |    0 |    0 |      0 |      0 |            0 |
+|     u_sem_0                                     |                               sem_0 |        391 |        365 |      26 |    0 |  308 |      0 |      3 |            0 |
+|       inst                                      |  sem_0sem_v4_1_11_x7_sem_controller |        391 |        365 |      26 |    0 |  308 |      0 |      3 |            0 |
+|         (inst)                                  |  sem_0sem_v4_1_11_x7_sem_controller |         16 |         16 |       0 |    0 |  198 |      0 |      0 |            0 |
+|         controller_dbuffer                      |     sem_0sem_v4_1_11_x7_sem_dbuffer |        198 |        198 |       0 |    0 |   37 |      0 |      1 |            0 |
+|           (controller_dbuffer)                  |     sem_0sem_v4_1_11_x7_sem_dbuffer |        120 |        120 |       0 |    0 |   36 |      0 |      0 |            0 |
+|           controller_dbuffer_mem                | sem_0sem_v4_1_11_x7_sem_dbuffer_mem |         78 |         78 |       0 |    0 |    1 |      0 |      1 |            0 |
+|         controller_kcpsm3                       |      sem_0sem_v4_1_11_x7_sem_kcpsm3 |        163 |        137 |      26 |    0 |   68 |      0 |      0 |            0 |
+|         orig.controller_instrom                 |     sem_0sem_v4_1_11_x7_sem_instrom |         14 |         14 |       0 |    0 |    5 |      0 |      2 |            0 |
+|           (orig.controller_instrom)             |     sem_0sem_v4_1_11_x7_sem_instrom |         14 |         14 |       0 |    0 |    5 |      0 |      0 |            0 |
+|           fw0                                   |         sem_0sem_v4_1_11_x7_sem_fw0 |          0 |          0 |       0 |    0 |    0 |      0 |      1 |            0 |
+|           fw1                                   |         sem_0sem_v4_1_11_x7_sem_fw1 |          0 |          0 |       0 |    0 |    0 |      0 |      1 |            0 |
++-------------------------------------------------+-------------------------------------+------------+------------+---------+------+------+--------+--------+--------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

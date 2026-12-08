@@ -1,0 +1,40 @@
+{
+  "note": "temporary offline analysis inputs; original ledgers untouched",
+  "sources": {
+    "/home/xdu/JuWade_research/cordic_error/modes_board/runs/HV/phase_a_rsr/shots.jsonl": {
+      "sha256": "5b7e2d4859cf282022510dcc0dfd5b3598fed62313f4c1e8cf20787422b3d723",
+      "bytes": 9042046
+    },
+    "/home/xdu/JuWade_research/cordic_error/modes_board/runs/HV/phase_b_rsr/run/trials.jsonl": {
+      "sha256": "9a3b7356394de1f4915c3710474d20864da3966807abed9da24feca8d9221533",
+      "bytes": 2678454
+    },
+    "/home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/hv_fix/rerun_5/phase_a/shots.jsonl": {
+      "sha256": "88016b675e874c5b3c61bd023f055625e8d018d7916b8a3e20650caed79c166b",
+      "bytes": 6132
+    },
+    "/home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/hv_fix/rerun_5/phase_b/trials.jsonl": {
+      "sha256": "b0abc74010f13c2fa01f8f77f2b07a071c3808c62b9110f5034157616e02d56f",
+      "bytes": 7694
+    }
+  },
+  "outputs": {
+    "/home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/fix2/rescore/hv_inputs/rsr_phase_a_cr_full.jsonl": {
+      "sha256": "e02c6d515f3141227894916564eda4f76f73ef84c4b94e03e1ee844dd096b187",
+      "bytes": 8014033
+    },
+    "/home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/fix2/rescore/hv_inputs/rsr_phase_b_cr_full.jsonl": {
+      "sha256": "6043f61f96411bf706c974cd748309cb8380c17f230e0d362961a947690a2058",
+      "bytes": 2372693
+    }
+  },
+  "substituted_phase_a_shots": [
+    "rsrhva_00219",
+    "rsrhva_01348",
+    "rsrhva_04229"
+  ],
+  "substituted_phase_b_trials": [
+    "rsrhvb_157",
+    "rsrhvb_293"
+  ]
+}

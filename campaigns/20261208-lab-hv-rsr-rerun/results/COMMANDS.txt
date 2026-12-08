@@ -1,0 +1,111 @@
+# COMMANDS.txt — campaigns/20261208-lab-hv-rsr-rerun
+# Lab host.  Common path variables used below:
+#   BASE=/home/xdu/l/cordic_seu_work/20261208-lab-hv-rsr-rerun
+#   SRC=$BASE/src
+#   ORIG_HV=/home/xdu/JuWade_research/cordic_error/modes_board/runs/HV
+#   WORK0707=/home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work
+#   OUT=$BASE/work/out
+#   RES=$BASE/work/stats
+
+## Network recovery and repository acquisition (no repository remote config changed)
+timeout 30 git -C /home/xdu/l/cordic_seu fetch origin rsr-v0
+# -> timed out, rc=124 (direct SSH/KEX stall)
+timeout 60 git -C /home/xdu/l/cordic_seu fetch https://github.com/juwadeLone/cordic_seu.git rsr-v0
+# -> no HTTPS credential, rc=128
+GIT_SSH_COMMAND="ssh -o BatchMode=yes -o ConnectTimeout=20 -o ProxyCommand='nc -X connect -x 127.0.0.1:12000 %h %p'" \
+  git -C /home/xdu/l/cordic_seu fetch origin rsr-v0
+GIT_SSH_COMMAND="ssh -o BatchMode=yes -o ConnectTimeout=20 -o ProxyCommand='nc -X connect -x 127.0.0.1:12000 %h %p'" \
+  git -C /home/xdu/l/cordic_seu fetch origin lab
+
+git -C /home/xdu/l/cordic_seu show 64c799cce:campaigns/20261208-lab-hv-rsr-rerun/task/TASK.md > /tmp/TASK_20261208_lab_hv_rsr_rerun.md
+sha256sum /tmp/TASK_20261208_lab_hv_rsr_rerun.md
+git -C /home/xdu/l/cordic_seu diff --quiet 138d323e7 64c799cce -- rsr_modes host
+
+## Worktree and branch
+mkdir -p /home/xdu/l/cordic_seu_work/20261208-lab-hv-rsr-rerun
+git -C /home/xdu/l/cordic_seu worktree add -b modes-hv-rerun /home/xdu/l/cordic_seu_work/20261208-lab-hv-rsr-rerun/src 64c799cce6f112d339e3feb9dc21033eb4eae9fb
+cd /home/xdu/l/cordic_seu_work/20261208-lab-hv-rsr-rerun/src
+GIT_SSH_COMMAND="ssh -o BatchMode=yes -o ConnectTimeout=20 -o ProxyCommand='nc -X connect -x 127.0.0.1:12000 %h %p'" \
+  git push -u origin modes-hv-rerun
+
+## Environment and immutable-input checks (outputs in env/)
+sha256sum \
+  $ORIG_HV/build_rsr/cseu_rsr_modes_top.bit \
+  $ORIG_HV/census_rsr/targets/targets_5000.tsv \
+  $ORIG_HV/census_rsr/targets/census_summary.json \
+  /home/xdu/JuWade_research/cordic_error/modes_board/stim/hv/hv_stim_lat15.bin \
+  /home/xdu/JuWade_research/cordic_error/modes_board/stim/hv/hv_ref_10.bin \
+  /home/xdu/JuWade_research/cordic_error/modes_board/stim/hv/hv_ref_11.bin \
+  /home/xdu/JuWade_research/cordic_error/modes_board/stim/hv/hv_ref_12.bin \
+  /home/xdu/JuWade_research/cordic_error/modes_board/stim/hv/hv_ref_13.bin \
+  $WORK0707/stim/HV/hv_meta.json \
+  $BASE/work/refcmp/approved_rsr_phase_a_cr_full.jsonl.gz
+gzip -dc $BASE/work/refcmp/approved_rsr_phase_a_cr_full.jsonl.gz | sha256sum
+# Supporting checks: env/stim_logical_equivalence.txt and env/dtail_crosscheck.json were generated with Python one-shot scripts using the exact files above.
+
+## Initial volatile programming + rsr_health first board use
+python3 rsr_modes/board/host/modes_health.py --arch rsr --mode HV --usr c5f50401 \
+  --bit $ORIG_HV/build_rsr/cseu_rsr_modes_top.bit \
+  --out $BASE/work/health \
+  --stim-dir /home/xdu/JuWade_research/cordic_error/modes_board/stim/hv \
+  --legacy-bit15 --port /dev/ttyACM0 --udp-iface enp4s0
+
+## RSR-HV phase A, all 5,000 targets, no --only-ids and no --limit
+python3 rsr_modes/board/host/modes_inject_rsr.py --phase a --mode HV --usr c5f50401 --legacy-bit15 \
+  --stim-dir /home/xdu/JuWade_research/cordic_error/modes_board/stim/hv \
+  --targets $ORIG_HV/census_rsr/targets/targets_5000.tsv \
+  --bit $ORIG_HV/build_rsr/cseu_rsr_modes_top.bit \
+  --out $OUT/phase_a --port /dev/ttyACM0 --udp-iface enp4s0 --dwell 16
+
+## Post-run integrity check, paper statistics and approved-ledger comparison
+PYTHONDONTWRITEBYTECODE=1 python3 $RES/validate_hv_rerun.py \
+  --targets $ORIG_HV/census_rsr/targets/targets_5000.tsv \
+  --shots $OUT/phase_a/shots.jsonl \
+  --sparse $OUT/phase_a/sparse_diffs.jsonl.gz \
+  --output $RES/ledger_integrity.json
+PYTHONDONTWRITEBYTECODE=1 python3 rsr_modes/board/host/run_paper_stats.py --mode HV --arch rsr \
+  --census-summary $ORIG_HV/census_rsr/targets/census_summary.json \
+  --shots-a $OUT/phase_a/shots.jsonl \
+  --stim-meta $WORK0707/stim/HV/hv_meta.json \
+  --output $RES/hv_rerun_rsr_stats.json
+PYTHONDONTWRITEBYTECODE=1 python3 $RES/compare_hv_rerun_vs_approved.py \
+  --approved $BASE/work/refcmp/approved_rsr_phase_a_cr_full.jsonl.gz \
+  --rerun $OUT/phase_a/shots.jsonl \
+  --code-dir $SRC/rsr_modes/board/host \
+  --out-prefix $RES/hv_rerun_vs_approved
+
+## Packaging and publication (exact overlay commands are appended after execution)
+bash $BASE/work/package_results.sh
+# Manifest generation, temporary-index read-tree overlay publication, ls-remote and tree checks:
+# see the final section appended below after the actual push.
+
+## Post-run read-only JTAG identity check (no programming)
+/tools/Xilinx/Vivado/2018.3/bin/vivado -mode batch -nojournal -nolog \
+  -source $SRC/campaigns/20261109-lab-board1/task/jtag_probe.tcl \
+  -tclargs $BASE/work/program/jtag_properties_final.txt \
+  > $BASE/work/program/jtag_probe_final.console.txt 2>&1
+
+## RESULT generation and package staging
+bash $BASE/work/package_results.sh
+python3 $BASE/work/make_result.py
+
+## MANIFEST generation (run inside results/)
+cd $BASE/staging_root/campaigns/20261208-lab-hv-rsr-rerun/results
+find . -type f ! -name MANIFEST.sha256 -print0 | sort -z | while IFS= read -r -d '' f; do sha256sum "${f#./}"; done > MANIFEST.sha256
+sha256sum -c MANIFEST.sha256
+
+## lab publication: temporary-index overlay.  The exact object IDs are command outputs and
+## therefore cannot be pre-embedded in this file without changing the tree.  Executed form:
+export GIT_SSH_COMMAND="ssh -o BatchMode=yes -o ConnectTimeout=20 -o ProxyCommand='nc -X connect -x 127.0.0.1:12000 %h %p'"
+git -C /home/xdu/l/cordic_seu fetch origin lab
+IDX=$(mktemp /tmp/hv_rerun_lab_index.XXXXXX)
+export GIT_INDEX_FILE=$IDX
+git --git-dir=/home/xdu/l/cordic_seu/.git read-tree origin/lab
+(cd $BASE/staging_root && git --git-dir=/home/xdu/l/cordic_seu/.git --work-tree=$BASE/staging_root add -f -- campaigns/20261208-lab-hv-rsr-rerun/results)
+TREE=$(git --git-dir=/home/xdu/l/cordic_seu/.git write-tree)
+git --git-dir=/home/xdu/l/cordic_seu/.git diff --name-status origin/lab "$TREE" --
+COMMIT=$(printf '%s\n' "results 20261208-lab-hv-rsr-rerun: HV RSR phase-A rerun with current code" | git --git-dir=/home/xdu/l/cordic_seu/.git commit-tree "$TREE" -p $(git -C /home/xdu/l/cordic_seu rev-parse origin/lab))
+git -C /home/xdu/l/cordic_seu push origin "$COMMIT:refs/heads/lab"
+git -C /home/xdu/l/cordic_seu ls-remote origin refs/heads/lab
+unset GIT_INDEX_FILE
+rm -f "$IDX"

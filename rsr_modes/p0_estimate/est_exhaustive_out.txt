@@ -1,0 +1,34 @@
+CR  sin            all 4096 codes                               pts      4096 | n13 1 @(3,) | n12 1 @(0,) | n11 2 @(2,) | n10 4 @(2,)
+CV  mag Q2.10      x>=0, r<=1 (angle: r>=1/32)                  pts   6590411 | n13 1 @(0, -1928) | n12 1 @(0, -1928) | n11 1 @(0, -1860) | n10 1 @(0, -1826)
+CV  ang turn/4096  x>=0, r<=1 (angle: r>=1/32)                  pts   6590411 | n13 1 @(1, -1474) | n12 1 @(1, -1303) | n11 1 @(1, -1303) | n10 2 @(1, -144)
+LR  y Q2.10        all x,z x y0 in 7 values                     pts 117440512 | n13 1 @(-2048, -2048, -2047) | n12 1 @(-2048, -2048, -2047) | n11 1 @(-2047, -2048, -2048) | n10 2 @(-2041, -2048, -292)
+LV  y/x Q2.10      x in [1/32,1), |y|<=x                        pts   4190208 | n13 1 @(67, -66) | n12 1 @(67, -66) | n11 2 @(79, -10) | n10 1 @(64, -64)
+HR  cosh Q2.10     all 4096 z codes                             pts      4096 | n13 1 @(-2040,) | n12 1 @(-2048,) | n11 1 @(-2046,) | n10 2 @(-2043,)
+HR  sinh Q2.10     all 4096 z codes                             pts      4096 | n13 1 @(-2048,) | n12 1 @(-2048,) | n11 2 @(-2022,) | n10 3 @(-2042,)
+HV  mag Q1.11      x in [1/32,1), |y|<=0.8x                     pts   3350976 | n13 1 @(64, -15) | n12 1 @(64, -15) | n11 1 @(64, 15) | n10 1 @(65, 7)
+HV  atanh Q2.10    x in [1/32,1), |y|<=0.8x                     pts   3350976 | n13 2 @(64, -47) | n12 2 @(64, -51) | n11 3 @(69, 54) | n10 3 @(64, -38)
+wraps/sat CR n10: wraps 0 sat 0
+wraps/sat CR n11: wraps 0 sat 0
+wraps/sat CR n12: wraps 0 sat 0
+wraps/sat CR n13: wraps 0 sat 0
+wraps/sat CV n10: wraps 0 sat 0
+wraps/sat CV n11: wraps 0 sat 0
+wraps/sat CV n12: wraps 0 sat 0
+wraps/sat CV n13: wraps 0 sat 0
+wraps/sat HR n10: wraps 0 sat 0
+wraps/sat HR n11: wraps 0 sat 0
+wraps/sat HR n12: wraps 0 sat 0
+wraps/sat HR n13: wraps 0 sat 0
+wraps/sat HV n10: wraps 0 sat 0
+wraps/sat HV n11: wraps 0 sat 0
+wraps/sat HV n12: wraps 0 sat 0
+wraps/sat HV n13: wraps 0 sat 0
+wraps/sat LR n10: wraps 0 sat 0
+wraps/sat LR n11: wraps 0 sat 0
+wraps/sat LR n12: wraps 0 sat 1
+wraps/sat LR n13: wraps 0 sat 1
+wraps/sat LV n10: wraps 0 sat 0
+wraps/sat LV n11: wraps 0 sat 0
+wraps/sat LV n12: wraps 0 sat 0
+wraps/sat LV n13: wraps 0 sat 0
+K13 1.646760242 KH13 0.828159375 X0_CR 79555 X0_HR 158269 numpy 2.5.1 python 3.14.7

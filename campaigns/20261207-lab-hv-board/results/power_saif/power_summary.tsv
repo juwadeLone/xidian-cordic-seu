@@ -1,0 +1,10 @@
+case	kind	unit	dut_full	dut_zero	d_Signals	d_Slice_Logic	d_Clocks	d_dynamic	dynamic_full	matched	matched_n	dut_flat_nets	dut_match_pct	confidence	saif	tb_result	launched_win	flags	missing
+A	unp	mW/mW	20.023	2.664	14.265	16.037	2.503	42.395	425.106	NA	-	-	-	Medium	---	-	-	-	no
+A	tmr	mW/mW	364.002	9.573	307.571	63.112	8.886	391.080	966.215	NA	-	-	-	Medium	---	-	-	-	no
+A	rsr	mW/mW	80.425	4.349	48.057	38.692	4.862	108.741	680.630	NA	-	-	-	Medium	---	-	-	-	no
+S1	unp	mW/mW	15.501	2.664	12.726	12.646	2.633	37.386	420.097	20%   (2334/11490)	2334	2325	100.387	Medium	/home/xdu/JuWade_research/cordic_error/modes_board/runs/HV/power_saif/work/sim/unp/unp_S1.saif	ok	28000	-	no
+S1	tmr	mW/mW	278.466	9.573	244.564	39.246	8.886	304.116	879.251	49%   (8942/18101)	8942	8933	100.101	Medium	/home/xdu/JuWade_research/cordic_error/modes_board/runs/HV/power_saif/work/sim/tmr/tmr_S1.saif	ok	28000	-	no
+S1	rsr	mW/mW	58.236	4.349	37.221	27.573	4.944	81.539	653.428	35%   (5224/15026)	5224	5215	100.173	Medium	/home/xdu/JuWade_research/cordic_error/modes_board/runs/HV/power_saif/work/sim/rsr/rsr_S1.saif	ok	26266	-	no
+S2	unp	mW/mW	17.360	2.664	13.952	14.073	2.503	40.118	422.829	20%   (2334/11490)	2334	2325	100.387	Medium	/home/xdu/JuWade_research/cordic_error/modes_board/runs/HV/power_saif/work/sim/unp/unp_S2.saif	ok	28000	-	no
+S2	tmr	mW/mW	319.152	9.573	281.361	44.738	8.886	346.493	921.628	49%   (8942/18101)	8942	8933	100.101	Medium	/home/xdu/JuWade_research/cordic_error/modes_board/runs/HV/power_saif/work/sim/tmr/tmr_S2.saif	ok	28000	-	no
+S2	rsr	mW/mW	64.209	4.349	40.986	30.252	4.944	88.067	659.956	35%   (5224/15026)	5224	5215	100.173	Medium	/home/xdu/JuWade_research/cordic_error/modes_board/runs/HV/power_saif/work/sim/rsr/rsr_S2.saif	ok	26266	-	no

@@ -1,0 +1,17 @@
+shot	side	sem_n	group	class	raw_label	computed_final_label	computed_reason	computed_clause_i	computed_clause_i_margin	stored_final_label	u_step	u_reason	alarm_why	hang_field	is_rsr_hang	rulex_runs	A_n_out	A_n_expected	A_wrong	A_wrong_legal	A_wrong_nact	A_last_wrong	A_tail_bad	A_stat_mask	A_stat_alarm	B_n_out	B_n_expected	B_wrong	B_wrong_legal	B_wrong_nact	B_last_wrong	B_tail_bad	B_stat_mask	B_stat_alarm
+rsrhva_00089	approved	C00432A40B	stage_byp	routing	N	N	pass	pass		N			-	False	False		29016	29016	0			-1	0	0	False	29016	29016	0			-1	0	0	False
+rsrhva_00089	rerun	C00432A40B	stage_byp	routing	T	T	pass	pass	22	T			-	False	False		29016	29016	2030	2030	4054	5904	0	128	False	29016	29016	0	0	0	-1	0	128	False
+rsrhva_00994	approved	C0043A25DA	stage_mixed	clb_ff_mux	N	N	pass	pass		N			-	False	False		29016	29016	0			-1	0	0	False	29016	29016	0			-1	0	0	False
+rsrhva_00994	rerun	C0043A25DA	stage_mixed	clb_ff_mux	T	T	pass	pass	56	T			-	False	False		29016	29016	0	0	0	-1	0	0	False	29016	29016	26	26	2658	5031	0	8	False
+rsrhva_01456	approved	C004424566	stage_byp	routing	N	N	pass	pass		N			-	False	False		29016	29016	0			-1	0	0	False	29016	29016	0			-1	0	0	False
+rsrhva_01456	rerun	C004424566	stage_byp	routing	T	T	pass	pass	86	T			-	False	False		29016	29016	214	214	1566	3041	0	4	False	29016	29016	0	0	0	-1	0	4	False
+rsrhva_01674	approved	C0041233CF	stage_byp	routing	N	N	pass	pass		N			-	False	False		29016	29016	0			-1	0	0	False	29016	29016	0			-1	0	0	False
+rsrhva_01674	rerun	C0041233CF	stage_byp	routing	T	T	pass	pass	22	T			-	False	False		29016	29016	2656	2656	4328	5904	0	1024	False	29016	29016	0	0	0	-1	0	1024	False
+rsrhva_03705	approved	C0043865FA	stage_byp	routing	N	N	pass	pass		N			-	False	False		29016	29016	0			-1	0	0	False	29016	29016	0			-1	0	0	False
+rsrhva_03705	rerun	C0043865FA	stage_byp	routing	T	T	pass	pass	22	T			-	False	False		29016	29016	2657	2657	2890	3088	0	8	False	29016	29016	0	0	0	-1	0	8	False
+rsrhva_03737	approved	C004369685	stage_byp	routing	N	N	pass	pass		N			-	False	False		29016	29016	0			-1	0	0	False	29016	29016	0			-1	0	0	False
+rsrhva_03737	rerun	C004369685	stage_byp	routing	T	T	pass	pass	40	T			-	False	False		29016	29016	0	0	0	-1	0	0	False	29016	29016	3639	3639	4372	5047	0	8	False
+rsrhva_04738	approved	C00439C5A8	stage_byp	routing	N	N	pass	pass		N			-	False	False		29016	29016	0			-1	0	0	False	29016	29016	0			-1	0	0	False
+rsrhva_04738	rerun	C00439C5A8	stage_byp	routing	T	T	pass	pass	26	T			-	False	False		29016	29016	2545	2545	4311	5900	0	8	False	29016	29016	0	0	0	-1	0	8	False
+rsrhva_04765	approved	C0042FD528	stage_byp	routing	N	N	pass	pass		N			-	False	False		29016	29016	0			-1	0	0	False	29016	29016	0			-1	0	0	False
+rsrhva_04765	rerun	C0042FD528	stage_byp	routing	T	T	pass	pass	27	T			-	False	False		29016	29016	1317	1317	2259	3083	0	128	False	29016	29016	0	0	0	-1	0	128	False

@@ -1,0 +1,40 @@
+# SOURCE.txt — TASK_fix2 results_fix2
+
+packaged_utc: 2026-12-08T03:26:58Z
+code_repo: /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/src
+code_branch: modes-board-hv
+code_commit: 3ea4e741a0d1b9a96d1bdd22887eef7997629a88
+code_status_short:
+(clean)
+
+main_repo: /home/xdu/l/cordic_seu
+main_branch_checked_out: lab
+main_head_checked_out: 887e5b8e33a637e67c3bf5b3eed46cf2170e1880
+origin_lab_at_packaging: 774102dc80bc757a44ff5bad35ef43c21eb52de6
+main_status_short_branch:
+## lab...origin/lab [落后 22]
+?? campaigns/20261116-lab-rsr-g6/results/split/subclass_bits.tsv.gz
+
+## Runtime script SHA-256 (worktree files; clean status means they match code_commit)
+
+a62b90ab2d6a3ce09ef5e9b726b1db34d56f0929ab692cf5da6d37e49de6c84f  rsr_modes/board/host/modes_stats_paper.py
+3761273944475d96bb23c3f2e4fbca8ae9080d2d4530985d7164c295cc21e89a  rsr_modes/board/host/run_paper_stats.py
+1ad0fbb3f188b524a3b07cb94d871485cc1805b0ad1b28eaaadbccbef6fc937c  rsr_modes/board/host/modes_board_lib.py
+5a9e379124bffbcff4c9e57eb02e310a2b4c1814d28f604fb02a75b1a0b96aae  rsr_modes/board/host/modes_health.py
+73406c3cfc41ca2f0ee750a92f4734542ae6847fef976d724b9571e75398ee40  rsr_modes/board/host/modes_inject_rsr.py
+75b2c92686f4e30ce0e2e1c4bc40682e550f09df52610b32bfd0bb7d905e78fd  rsr_modes/board/host/modes_inject_tmrd.py
+0fea60041d887b2eb5e5b30bf174ffc11a58578e73943d4b86304ab3a5283ae4  rsr_modes/board/power/run_power_modes.sh
+e0a5581edf3481fd0ac5b2f7c3156fabb758b0f9ab7b69c6a271d7dde9c9d521  rsr_modes/board/power/tb_power_modes.sv
+b006a55c1f8eace20cb3cb5bbf4bf343a8c8d03434b64cf20bc3a87a9d648933  rsr_modes/board/vivado/xdomain_full_tmr.tcl
+f23f430623e5f8383b1f968a8ec5f7174c6b30b523fe5a5c607b1aeceb399268  rsr_modes/board/vivado/region_check_rsr_modes.tcl
+
+## fix2 helper script SHA-256
+
+0a0b2a0503fc5927e43489097fef1335a1c626705649c9fe81fbbc06caaa1d8e  rescore/run_rescore.sh
+a8d26a4e7db048ba5059e7c7e4e7ce8dee547e972148f8bbf94ec048d32c4dbc  rescore/make_compare.py
+15cea3ee572fab7187e5900503a658210d07d8761d3a709c503fa8852ca09b56  rescore/make_hv_rulex_inputs.py
+90182dab246f3b952e06a6589000814e87e3d3633994d779c547b512503f44d7  popconst/count_popconst.py
+2d004a7e4232c62375413395889e47534aaed7a937440d682d755bb3e4537ea1  complete_deliver_a.py
+344afb96fd8f99093e5d3c324e9ac5399258769382c341b06488162dcbf2635b  assemble_results_fix2.py
+
+Notes: original execution-era SOURCE/COMMANDS records copied from origin/lab are under records/<mode>/.  The source_vs_runcopy_sha256.tsv files there document the mutable-run-copy mismatch; no original ledger or campaign directory is overwritten by this package.

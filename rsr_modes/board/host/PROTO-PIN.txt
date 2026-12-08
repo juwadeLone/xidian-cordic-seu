@@ -1,0 +1,14 @@
+# External proto.py pin for TMR_STAT parsing (TASK_fix2 / FIX_review §4.6)
+#
+# modes_board_lib.py loads the first proto.py that provides req_tmr_stat /
+# parse_tmr_stat.  The repository-local host/cseu/proto.py does not contain the
+# TMR_STAT extension, so on the laboratory host the file actually loaded is the
+# export-tree file pinned below.  The file is deliberately NOT copied into this
+# repository; this pin records its exact identity.
+#
+# path:    /home/xdu/JuWade_research/cordic_error/xidian-cordic-seu-export/host/cseu/proto.py
+# sha256:  7b6779b0a4bc1ed5740f027584a3a6a8746bc395157cc3e01129ed79c196a102
+# purpose: TMR_STAT (0x17) request/parse for TMR-D observer flags/dis_cycles/obs_cycles
+# override: set CSEU_EXPORT to another export-tree root if the export tree moves;
+#           MODES_ROOT/V32S_ROOT select the ordinary cseu host package roots.
+# verified-on-lab-host: 2026-12-08 by importing rsr_modes/board/host/modes_board_lib.py

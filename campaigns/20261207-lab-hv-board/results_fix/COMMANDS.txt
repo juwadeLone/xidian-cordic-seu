@@ -1,0 +1,24 @@
+# Executed commands for TASK_fix F2 (12 TMR OOC) + F3 (HV 补做)
+# Worktree: /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/src (modes-board-hv)
+# Commits used:
+#   ac06624ba: 12 OOC + xdomain_full_tmr + 5-target RSR re-run + HV offline CR rescore
+#   cbfb6d27d: HV new TMR-HV clean (c5f50202) & TMR-HV-D (c5f502d2) builds
+#   3dd4ac778: tmrd_routed_compare Phase 3 re-run + HV SAIF power (with sim_saif/sed fix -> committed 84321ae0e)
+#   84321ae0e: canonical TMR-HV-D targets + health + Phase A (5,000) + Phase B (800)
+
+bash rsr_modes/tmr/ooc/run_ooc_tmrtrim.sh $WT $WORK/ooc_12/builds $WORK/ooc_12/res
+for id in TT-CR TT-CV TT-LR TT-LV TT-HR TT-HV TZ-CR TZ-CV TZ-LR TZ-LV TZ-HR TZ-HV; do
+  vivado -mode batch -nojournal -source rsr_modes/board/vivado/xdomain_full_tmr.tcl -tclargs $WORK/ooc_12/builds/$id/routed.dcp $WORK/ooc_12/xdomain/$id.txt
+done
+python3 rsr_modes/board/host/modes_inject_rsr.py --phase a --mode HV --usr c5f50401 --legacy-bit15 --stim-dir /home/xdu/JuWade_research/cordic_error/modes_board/stim/hv --targets $ORIG_HV/census_rsr/targets/targets_5000.tsv --only-ids rsrhva_00219,rsrhva_01348,rsrhva_04229 --bit $ORIG_HV/build_rsr/cseu_rsr_modes_top.bit --out $HVF/rerun_5/phase_a --port /dev/ttyACM0 --udp-iface enp4s0 --dwell 16
+python3 rsr_modes/board/host/modes_inject_rsr.py --phase b --mode HV --usr c5f50401 --legacy-bit15 --stim-dir /home/xdu/JuWade_research/cordic_error/modes_board/stim/hv --pairs $ORIG_HV/phase_b_rsr/pairs/phase_b_pairs.tsv --only-ids rsrhvb_157,rsrhvb_293 --bit $ORIG_HV/build_rsr/cseu_rsr_modes_top.bit --out $HVF/rerun_5/phase_b --port /dev/ttyACM0 --udp-iface enp4s0 --dwell 16
+python3 rsr_modes/board/host/rescore_hv_cr.py --hv-runs $ORIG_HV --stim-meta $WORK/stim/HV/hv_meta.json --rerun-5-a $HVF/rerun_5/phase_a/shots.jsonl --rerun-5-b $HVF/rerun_5/phase_b/trials.jsonl --out $HVF/rescore_cr
+vivado -mode batch -nojournal -source rsr_modes/board/vivado/build_modes.tcl -tclargs $WT tmr HV $HVF/build_tmr_clean c5f50202 $WORK/stim/HV 24 $REF_EXPORT
+vivado -mode batch -nojournal -source rsr_modes/board/vivado/build_modes.tcl -tclargs $WT tmrd HV $HVF/build_tmrd c5f502d2 $WORK/stim/HV 24 $REF_EXPORT
+vivado -mode batch -nojournal -source rsr_modes/board/vivado/tmrd_routed_compare.tcl -tclargs $HVF/build_tmr_clean/cseu_tmr_modes_top_routed.dcp $HVF/build_tmrd/cseu_tmrd_modes_top_routed.dcp $HVF/post
+bash rsr_modes/board/power/run_power_modes.sh $WT HV $ORIG_HV/build_unp/cseu_unp_modes_top_routed.dcp $HVF/build_tmr_clean/cseu_tmr_modes_top_routed.dcp $ORIG_HV/build_rsr/cseu_rsr_modes_top_routed.dcp $HVF/power_saif
+python3 rsr_modes/board/mapping/modes_tmrd_targets.py --mode HV --bits $HVF/census_tmrd/census/census_bits.tsv.gz --exclude $HVF/census_tmrd/x1y6_const_bits.tsv --out $HVF/census_tmrd/targets --n 5000
+python3 rsr_modes/board/host/modes_health.py --arch tmrd --mode HV --usr c5f502d2 --stim-dir $WORK/stim/HV --bit $HVF/build_tmrd/cseu_tmrd_modes_top.bit --out $HVF/health_tmrd --port /dev/ttyACM0 --udp-iface enp4s0
+python3 rsr_modes/board/host/modes_inject_tmrd.py --phase a --mode HV --usr c5f502d2 --stim-dir $WORK/stim/HV --targets $HVF/census_tmrd/targets/targets_5000.tsv --bit $HVF/build_tmrd/cseu_tmrd_modes_top.bit --out $HVF/phase_a_tmrd --port /dev/ttyACM0 --udp-iface enp4s0
+python3 rsr_modes/board/host/modes_tmrd_pairs.py --shots-a $HVF/phase_a_tmrd/shots.jsonl --out-dir $HVF/phase_b_tmrd/pairs --seed 20261207 --prefix tmrhv2b
+python3 rsr_modes/board/host/modes_inject_tmrd.py --phase b --mode HV --usr c5f502d2 --stim-dir $WORK/stim/HV --pairs $HVF/phase_b_tmrd/pairs/phase_b_pairs.tsv --bit $HVF/build_tmrd/cseu_tmrd_modes_top.bit --out $HVF/phase_b_tmrd/run --port /dev/ttyACM0 --udp-iface enp4s0

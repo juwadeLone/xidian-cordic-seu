@@ -1,0 +1,21 @@
+dut_primitives	1101
+dut_columns	12
+dut_column_list	1:37 1:38 1:39 1:40 1:41 1:42 1:43 1:44 1:45 1:46 1:47 1:48
+dut_cells_off_grid	0
+shared_cell_columns	0
+dut_srl	0
+dut_lutram	0
+dut_dsp	0
+dut_bram	0
+rsr_stage_hier	12
+rsr_outlane_hier	1
+rsr_ctrl_hier	0
+tmr_voter_hier	0
+foreign_pips_in_dut_columns	0
+iface_pips_in_dut_columns	78989
+dut_pips_outside_grid	0
+foreign_pips_unique	0
+foreign_nets	0
+iface_pips_unique	1064
+iface_nets	53
+iface_pips_clock	352

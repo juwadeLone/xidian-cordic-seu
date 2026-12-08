@@ -1,0 +1,7 @@
+TMRD_ROUTED_CMP input clean /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/hv_fix/build_tmr_clean/cseu_tmr_modes_top_routed.dcp sha256 3895a7934bbb08d0dec914699ddc4bc3949a1e10802dea6243df2401c921d84c
+TMRD_ROUTED_CMP input tmrd /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/hv_fix/build_tmrd/cseu_tmrd_modes_top_routed.dcp sha256 58d43de4755dd698d23d1596060574433fd1372a8c62f98df0dceca5cbd02d76
+TMRD_ROUTED_CMP clean_cells 6773 const_cells_under_u_dut gnd=49 vcc=45
+TMRD_ROUTED_CMP tmrd_cells 6773 tmrd_u_obs_cells 604 const_cells_under_u_dut gnd=50 vcc=46
+TMRD_ROUTED_CMP cells_ok 6773 missing 0 extra 0 mismatch 0
+TMRD_ROUTED_CMP obs_in_ok 2064 obs_in_const 1 obs_in_bad 0
+TMRD_ROUTED_CMP only_clean 0 only_tmrd 0 init_diff 0 obs_in_bad 0 done ok

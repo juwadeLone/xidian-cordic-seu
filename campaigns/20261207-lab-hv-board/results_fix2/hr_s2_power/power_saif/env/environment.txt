@@ -1,0 +1,18 @@
+Vivado v2018.3 (64-bit)
+SW Build 2405991 on Thu Dec  6 23:36:41 MST 2018
+IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+Vivado Simulator 2018.3
+Python 3.10.12
+-rw-rw-r-- 1 xdu xdu 13911 Dec  8 10:42 /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/src/rsr_modes/board/power/tb_power_modes.sv
+-rw-rw-r-- 1 xdu xdu 32768 Dec  7 10:30 /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/src/rsr_modes/model/vectors/HR_ref_12.hex
+-rw-rw-r-- 1 xdu xdu 32768 Dec  7 10:30 /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/src/rsr_modes/model/vectors/HR_ref_13.hex
+-rw-rw-r-- 1 xdu xdu 49152 Dec  7 10:30 /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/src/rsr_modes/model/vectors/HR_vectors.txt
+f812eb3b5ad1e28117732f600ecbda1a1d3886138f68b8cd26fdd99284e6a371  /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/src/rsr_modes/model/vectors/HR_vectors.txt
+eb29f1ca4e49e68cf534402c8103a659b549fbbe9a781eed4cf6f723e36e9088  /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/src/rsr_modes/model/vectors/HR_ref_12.hex
+65ae23eb2a5e1bdb5fe46271bb0336cd02e4153ad1bbfe8633c0ad8acb4d896e  /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/src/rsr_modes/model/vectors/HR_ref_13.hex
+e0a5581edf3481fd0ac5b2f7c3156fabb758b0f9ab7b69c6a271d7dde9c9d521  /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/src/rsr_modes/board/power/tb_power_modes.sv
+d0985945493fff7435ff3b83305ad3a11a4a823961959a0bb642920ef11eac02  /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/src/rsr_modes/board/power/power_modes.tcl
+6d7625510e72829bafec455c16a5fd16e79fa2813aedfc7f68f0378e7e3399a0  /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/src/rsr_modes/board/power/sim_saif.tcl
+32
+/tools/Xilinx/Vivado/2018.3/data/verilog/src/glbl.v
+/tools/Xilinx/Vivado/2018.3/data/xsim/verilog/unisims_ver

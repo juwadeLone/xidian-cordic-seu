@@ -1,0 +1,83 @@
+dut_primitives	4353
+dut_columns	29
+dut_column_list	1:16 1:18 1:19 1:20 1:21 1:22 1:23 1:25 1:26 1:27 1:28 1:29 1:30 1:31 1:33 1:34 1:36 1:37 1:38 1:39 1:40 1:41 1:42 1:43 1:44 1:45 1:46 1:47 1:48
+dut_cells_off_grid	0
+shared_cell_columns	0
+dut_srl	0
+dut_lutram	0
+dut_dsp	0
+dut_bram	0
+rsr_stage_hier	13
+rsr_ctrl_hier	1
+rsr_outlane_hier	3
+v4_audit_ctrl_pos_drivers	4
+v4_audit_pos_pins_in_stages	0
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_x_reg[0]	u_dut/g_st[12].u_st/sq_out_o[0]_INST_0/I3
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_x_reg[10]	u_dut/g_st[12].u_st/sq_out_o[0]_INST_0/I2
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_x_reg[11]	u_dut/g_st[12].u_st/sq_out_o[1]_INST_0/I2
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_x_reg[12]	u_dut/g_st[12].u_st/sq_out_o[2]_INST_0/I2
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_x_reg[13]	u_dut/g_st[12].u_st/sq_out_o[3]_INST_0/I2
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_x_reg[14]	u_dut/g_st[12].u_st/sq_out_o[4]_INST_0/I2
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_x_reg[15]	u_dut/g_st[12].u_st/sq_out_o[5]_INST_0/I2
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_x_reg[16]	u_dut/g_st[12].u_st/sq_out_o[6]_INST_0/I1
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_x_reg[17]	u_dut/g_st[12].u_st/sq_out_o[7]_INST_0/I3
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_x_reg[18]	u_dut/g_st[12].u_st/sq_out_o[8]_INST_0/I3
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_x_reg[1]	u_dut/g_st[12].u_st/sq_out_o[1]_INST_0/I3
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_x_reg[2]	u_dut/g_st[12].u_st/sq_out_o[2]_INST_0/I3
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_x_reg[3]	u_dut/g_st[12].u_st/sq_out_o[3]_INST_0/I3
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_x_reg[4]	u_dut/g_st[12].u_st/sq_out_o[4]_INST_0/I3
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_x_reg[5]	u_dut/g_st[12].u_st/sq_out_o[5]_INST_0/I3
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_x_reg[6]	u_dut/g_st[12].u_st/sq_out_o[6]_INST_0/I2
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_x_reg[7]	u_dut/g_st[12].u_st/sq_out_o[7]_INST_0/I2
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_x_reg[8]	u_dut/g_st[12].u_st/sq_out_o[8]_INST_0/I2
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_x_reg[9]	u_dut/g_st[12].u_st/sq_out_o[9]_INST_0/I2
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_y_reg[0]	u_dut/g_st[12].u_st/sq_out_o[9]_INST_0/I3
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_y_reg[10]	u_dut/g_st[12].u_st/sq_out_o[9]_INST_0/I1
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_y_reg[11]	u_dut/g_st[12].u_st/sq_out_o[0]_INST_0/I1
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_y_reg[12]	u_dut/g_st[12].u_st/sq_out_o[1]_INST_0/I1
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_y_reg[13]	u_dut/g_st[12].u_st/sq_out_o[2]_INST_0/I1
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_y_reg[14]	u_dut/g_st[12].u_st/sq_out_o[3]_INST_0/I1
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_y_reg[15]	u_dut/g_st[12].u_st/sq_out_o[4]_INST_0/I1
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_y_reg[16]	u_dut/g_st[12].u_st/sq_out_o[5]_INST_0/I1
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_y_reg[17]	u_dut/g_st[12].u_st/sq_out_o[6]_INST_0/I0
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_y_reg[18]	u_dut/g_st[12].u_st/sq_out_o[7]_INST_0/I4
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_y_reg[1]	u_dut/g_st[12].u_st/sq_out_o[0]_INST_0/I4
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_y_reg[2]	u_dut/g_st[12].u_st/sq_out_o[1]_INST_0/I4
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_y_reg[3]	u_dut/g_st[12].u_st/sq_out_o[2]_INST_0/I4
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_y_reg[4]	u_dut/g_st[12].u_st/sq_out_o[3]_INST_0/I4
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_y_reg[5]	u_dut/g_st[12].u_st/sq_out_o[4]_INST_0/I4
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_y_reg[6]	u_dut/g_st[12].u_st/sq_out_o[5]_INST_0/I4
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_y_reg[7]	u_dut/g_st[12].u_st/sq_out_o[6]_INST_0/I3
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_y_reg[8]	u_dut/g_st[12].u_st/sq_out_o[7]_INST_0/I1
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_y_reg[9]	u_dut/g_st[12].u_st/sq_out_o[8]_INST_0/I1
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_z_reg[0]	u_dut/g_st[12].u_st/sq_out_o[8]_INST_0/I4
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_z_reg[10]	u_dut/g_st[12].u_st/sq_out_o[8]_INST_0/I0
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_z_reg[11]	u_dut/g_st[12].u_st/sq_out_o[9]_INST_0/I0
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_z_reg[12]	u_dut/g_st[12].u_st/sq_out_o[0]_INST_0/I0
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_z_reg[13]	u_dut/g_st[12].u_st/sq_out_o[1]_INST_0/I0
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_z_reg[14]	u_dut/g_st[12].u_st/sq_out_o[2]_INST_0/I0
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_z_reg[15]	u_dut/g_st[12].u_st/sq_out_o[3]_INST_0/I0
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_z_reg[16]	u_dut/g_st[12].u_st/sq_out_o[4]_INST_0/I0
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_z_reg[17]	u_dut/g_st[12].u_st/sq_out_o[5]_INST_0/I0
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_z_reg[1]	u_dut/g_st[12].u_st/sq_out_o[9]_INST_0/I4
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_z_reg[2]	u_dut/g_st[12].u_st/sq_out_o[0]_INST_0/I5
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_z_reg[3]	u_dut/g_st[12].u_st/sq_out_o[1]_INST_0/I5
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_z_reg[4]	u_dut/g_st[12].u_st/sq_out_o[2]_INST_0/I5
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_z_reg[5]	u_dut/g_st[12].u_st/sq_out_o[3]_INST_0/I5
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_z_reg[6]	u_dut/g_st[12].u_st/sq_out_o[4]_INST_0/I5
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_z_reg[7]	u_dut/g_st[12].u_st/sq_out_o[5]_INST_0/I5
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_z_reg[8]	u_dut/g_st[12].u_st/sq_out_o[6]_INST_0/I4
+v4_audit_q_to_sq_shared	u_dut/g_st[12].u_st/q_z_reg[9]	u_dut/g_st[12].u_st/sq_out_o[7]_INST_0/I0
+v4_audit_pre_sq_q_ffs	120
+v4_audit_pre_vq_q_ffs	12
+v4_audit_q_to_sq_shared	56
+v4_audit_out_sin_ffs	36
+v4_audit_out_val_ffs	3
+foreign_pips_in_dut_columns	0
+iface_pips_in_dut_columns	240106
+dut_pips_outside_grid	0
+foreign_pips_unique	0
+foreign_nets	0
+iface_pips_unique	5213
+iface_nets	106
+iface_pips_clock	974

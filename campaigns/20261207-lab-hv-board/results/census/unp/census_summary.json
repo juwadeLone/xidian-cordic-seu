@@ -1,0 +1,50 @@
+{
+  "mode": "HV",
+  "arch": "Unp",
+  "bits_file": "/home/xdu/JuWade_research/cordic_error/modes_board/runs/HV/census_unp/census/census_bits.tsv.gz",
+  "bits_content_sha256": "3e18b9ff42d60ed1d67261b365c860d4b1d90a68ea7908cc6b02fa3d00b84879",
+  "seed": "7a50a09f8c85b3a310362ce91b1d177f77de13bb6df0eb1e7cad18714d3b383a",
+  "by_population": {
+    "dut_columns": 106485,
+    "dut_routing_only": 572
+  },
+  "dut_columns_total": 106485,
+  "dut_columns_by_category": {
+    "const": 3790,
+    "dut": 94150,
+    "iface": 4533,
+    "iface_clock": 1496,
+    "none": 80,
+    "unused": 2436
+  },
+  "functional_pool_ebits": 94150,
+  "excluded_ebits": 12335,
+  "by_group": {
+    "board": 6029,
+    "const": 3790,
+    "ecc": 80,
+    "fold": 2426,
+    "mixed": 328,
+    "output": 7822,
+    "stage_add": 43721,
+    "stage_mixed": 4953,
+    "stage_reg": 34900,
+    "unused": 2436
+  },
+  "excluded_by_group": {
+    "board": 6029,
+    "const": 3790,
+    "ecc": 80,
+    "unused": 2436
+  },
+  "n_targets": 5000,
+  "targets_by_group": {
+    "fold": 134,
+    "mixed": 18,
+    "output": 410,
+    "stage_add": 2318,
+    "stage_mixed": 278,
+    "stage_reg": 1842
+  },
+  "targets_sha256": "323431a6adde8f6587ab05c5089fb7bf1b26e702b90d86ff1dd468ed7c681bc4"
+}

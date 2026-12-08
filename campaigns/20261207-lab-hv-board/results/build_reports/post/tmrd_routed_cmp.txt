@@ -1,0 +1,6 @@
+TMRD_ROUTED_CMP input clean runs/HV/build_tmr_clean/cseu_tmr_modes_top_routed.dcp sha256 3849e28c96a25967946ccd0d5c9574f3d13477139bda9d851c63fc278b0dcb8b
+TMRD_ROUTED_CMP input tmrd runs/HV/build_tmrd/cseu_tmrd_modes_top_routed.dcp sha256 d3a027b7cc193ad8723a60dd4671ad1aed685a1f9b7c2c5dc23b5193113f476b
+TMRD_ROUTED_CMP clean_cells 6847 const_cells_under_u_dut gnd=49 vcc=45
+TMRD_ROUTED_CMP tmrd_cells 6847 tmrd_u_obs_cells 604 const_cells_under_u_dut gnd=50 vcc=46
+TMRD_ROUTED_CMP cells_ok 6847 missing 0 extra 0 mismatch 0
+TMRD_ROUTED_CMP only_clean 0 only_tmrd 0 init_diff 0 done ok

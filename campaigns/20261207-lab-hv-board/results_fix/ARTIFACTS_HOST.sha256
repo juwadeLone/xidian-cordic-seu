@@ -1,0 +1,12 @@
+# Large build/census artifacts retained on lab host (not committed per AGENTS.md)
+d4b04e561fd7ff6bc4e0613c213c3337f43380ec75add91c2017f19de312f253  /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/hv_fix/build_tmr_clean/cseu_tmr_modes_top.bit
+c845e115266e579cfc6f3f1fe86b71440df18b82cc44952c513c5a74289a8041  /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/hv_fix/build_tmr_clean/cseu_tmr_modes_top.ebd
+32a130cd37dc6519bf8776c4380f09ff81db16cd2aeb47fde3faf6066cc7ba01  /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/hv_fix/build_tmr_clean/cseu_tmr_modes_top.ebc
+3895a7934bbb08d0dec914699ddc4bc3949a1e10802dea6243df2401c921d84c  /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/hv_fix/build_tmr_clean/cseu_tmr_modes_top_routed.dcp
+c571dc0b1619ffd2d26a6fd59d403fb52fe7cabc4485f6a81c2882f52beedea5  /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/hv_fix/build_tmrd/cseu_tmrd_modes_top.bit
+290f20210530632db9d1d7338c66a65eca9de8574f8e557fe23805dab8fe35b3  /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/hv_fix/build_tmrd/cseu_tmrd_modes_top.ebd
+e7667ec09e364bc58f2712758f6b53e14734a5b4a40fd88529eb3fc4ff0ec892  /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/hv_fix/build_tmrd/cseu_tmrd_modes_top.ebc
+58d43de4755dd698d23d1596060574433fd1372a8c62f98df0dceca5cbd02d76  /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/hv_fix/build_tmrd/cseu_tmrd_modes_top_routed.dcp
+dd7b89c8a3fe288e0943c089130d5a2016afbbd67d8077ec66b3d018b071df8e  /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/hv_fix/census_tmrd/census/census_bits.tsv.gz
+4b2822bfabfbca8594373f028dee8414f7c0ff6d3a51dab4c82c90749916cb8b  /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/hv_fix/phase_a_tmrd/shots.jsonl
+009ceca2b3a6fe6bb699c7ce5f5f53deb240ecde618d5447f95243262621bbe9  /home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/hv_fix/phase_b_tmrd/run/trials.jsonl

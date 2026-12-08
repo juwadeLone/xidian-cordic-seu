@@ -1,0 +1,72 @@
+RSR-LR Table III hierarchical breakdown (from build_rsr/util_impl_hier.rpt,
+Vivado 2018.3 implementation utilization; u_dut = cordic_rsr_modes, MODE="LR")
+u_dut total (incl children): LUT 2172 FF 995
+instance                          module                          LUTs   FFs
+u_dut                            cordic_rsr_modes                2172   995
+(u_dut)                          cordic_rsr_modes                 207    60
+g_st[0].u_st                     rsr_modes_stage                   35    56
+g_st[1].u_st                     rsr_modes_stage__parameterized0    99    61
+g_st[2].u_st                     rsr_modes_stage__parameterized1   126    62
+g_st[3].u_st                     rsr_modes_stage__parameterized2   127    62
+g_st[4].u_st                     rsr_modes_stage__parameterized3   128    62
+g_st[5].u_st                     rsr_modes_stage__parameterized4   128    63
+g_st[6].u_st                     rsr_modes_stage__parameterized5   128    63
+g_st[7].u_st                     rsr_modes_stage__parameterized6   127    63
+g_st[8].u_st                     rsr_modes_stage__parameterized7   126    63
+g_st[9].u_st                     rsr_modes_stage__parameterized8   125    63
+g_st[10].u_st                    rsr_modes_stage__parameterized9   124    63
+g_st[11].u_st                    rsr_modes_stage__parameterized10   123    63
+g_st[12].u_st                    rsr_modes_stage__parameterized11   121    52
+g_out[0].u_out                   rsr_modes_out_lane__1             43    13
+g_out[1].u_out                   rsr_modes_out_lane__2             43    13
+g_out[2].u_out                   rsr_modes_out_lane                43    13
+u_ctrl                           rsr_modes_ctrl                   320   100
+(controller_dbuffer)             sem_0sem_v4_1_11_x7_sem_dbuffer   120    36
+(cseu_rsr_modes_top)             (top)                             43    54
+(inst)                           sem_0sem_v4_1_11_x7_sem_controller    16   198
+(orig.controller_instrom)        sem_0sem_v4_1_11_x7_sem_instrom    14     5
+(u_harness)                      cseu_harness_rsr_modes           117   170
+(u_sem)                          sem_wrapper                        0     0
+(u_udp_tx)                       cseu_udp_tx                      131   321
+(udp_eth_tx_cal_check_sum0)      udp_eth_tx_cal_check_sum         194   181
+(xpm_fifo_base_inst)             xpm_fifo_base                      2     4
+(xpm_fifo_sync_inst)             xpm_fifo_sync                      5     0
+controller_dbuffer               sem_0sem_v4_1_11_x7_sem_dbuffer   198    37
+controller_dbuffer_mem           sem_0sem_v4_1_11_x7_sem_dbuffer_mem    78     1
+controller_kcpsm3                sem_0sem_v4_1_11_x7_sem_kcpsm3   162    68
+cseu_rsr_modes_top               (top)                           6088  4240
+eth_tx_crc                       eth_tx_crc                        55    70
+fifo_data                        FWFT_sync_fifo                    28    54
+fw0                              sem_0sem_v4_1_11_x7_sem_fw0        0     0
+fw1                              sem_0sem_v4_1_11_x7_sem_fw1        0     0
+gen_sdpram.xpm_memory_base_inst  xpm_memory_base                    0     0
+inst                             sem_0sem_v4_1_11_x7_sem_controller   390   308
+orig.controller_instrom          sem_0sem_v4_1_11_x7_sem_instrom    14     5
+rdp_inst                         xpm_counter_updn__parameterized2    11    11
+rdpp1_inst                       xpm_counter_updn__parameterized3     1    11
+rst_d1_inst                      xpm_fifo_reg_bit                   2     1
+u_cmd                            cseu_cmd_rsr_v32                1115  1272
+u_engine                         udp_tx_engine                    555   169
+u_eth_clk                        cseu_eth_clk                       2     0
+u_eth_tx                         udp_eth_tx                       379   330
+u_gmii_rgmii                     gmii_to_rgmii                      0     0
+u_harness                        cseu_harness_rsr_modes          3481  2883
+u_id                             cseu_id                           12    67
+u_run                            cseu_run_modes                   536   400
+u_rx                             uart_rx                           28    35
+u_sem                            sem_wrapper                      390   308
+u_sem_0                          sem_0                            390   308
+u_sem_bridge                     cseu_sem_bridge                  583    94
+u_tx                             uart_tx                           25    25
+u_udp_tx                         cseu_udp_tx                     1065   820
+udp_eth_tx_cal_check_sum0        udp_eth_tx_cal_check_sum         222   235
+udp_eth_tx_gen_udp_frame0        udp_eth_tx_gen_udp_frame         107    25
+wrp_inst                         xpm_counter_updn__parameterized2_0     5    11
+wrpp1_inst                       xpm_counter_updn__parameterized3_1     0    11
+xpm_fifo_base_inst               xpm_fifo_base                     23    54
+xpm_fifo_rst_inst                xpm_fifo_rst                       2     5
+xpm_fifo_sync_inst               xpm_fifo_sync                     28    54
+stages subtotal (g_st[0..12]) LUT 1517 FF 796
+out lanes subtotal (3x) LUT 129 FF 39
+u_ctrl LUT 320 FF 100
+(u_dut) self LUT 207 FF 60

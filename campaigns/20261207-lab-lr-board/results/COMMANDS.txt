@@ -1,0 +1,7 @@
+# Mode LR executed from modes-board-hv @ eca8e4bed6a7cfb8828dbb1246168fff1d6e3ccd
+gen_mode_stim.py --mode LR --out $WORK_ROOT/stim/LR
+build_modes.tcl $WT {unp,rsr,tmr,tmrd} LR $WORK/build_* {c5f20101,c5f20401,c5f20201,c5f202d1} $STIM 24 $REF_EXPORT
+tmrd_routed_compare.tcl $WORK/build_tmr_clean/*_routed.dcp $WORK/build_tmrd/*_routed.dcp $WORK/post
+run_power_modes.sh $WT LR $WORK/build_unp/*_routed.dcp $WORK/build_tmr_clean/*_routed.dcp $WORK/build_rsr/*_routed.dcp $WORK/power_saif
+census + modes_{unp,tmrd,rsr}_targets.py --mode LR --n 5000
+modes_health.py + modes_inject_{unp,tmrd,rsr}.py (5,000 singles + 800 stratified pairs on TMR-D/RSR)

@@ -1,0 +1,200 @@
+{
+  "F": 1,
+  "N": 4115,
+  "T": 877,
+  "U": 7,
+  "arch": "TMR-D",
+  "attempted": 5000,
+  "bootstrap": {
+    "repetitions": 10000,
+    "seed": 20261207
+  },
+  "code_commit": "3ea4e741a0d1b9a96d1bdd22887eef7997629a88",
+  "fail_by_group": {
+    "tmr_vot.lut_init.voter": 1
+  },
+  "inputs": {
+    "census_summary": {
+      "bytes": 1018,
+      "path": "/home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/LR/census_tmrd/targets/census_summary.json",
+      "sha256": "9d0d5fce3f772ff081944ef3c4351d149c69bc5133a1a72144c5b68620d464b8"
+    },
+    "pairs": {
+      "bytes": 93292,
+      "path": "/home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/LR/phase_b_tmrd/pairs/phase_b_pairs.tsv",
+      "sha256": "c5d50497aca2579841e2a17f4225184a9cc06a69e23d5214b6385fa420a3a1e3"
+    },
+    "shots_a": {
+      "bytes": 4298440,
+      "path": "/home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/LR/phase_a_tmrd/shots.jsonl",
+      "sha256": "01c08571a25b94d92ff6b1d1f3680316874daf7d64993f067a0367cfca869e6c"
+    },
+    "shots_b": {
+      "bytes": 555149,
+      "path": "/home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/LR/phase_b_tmrd/run/trials.jsonl",
+      "sha256": "fa61fa778684bd89660a1b1dc47386860db365dae1b073bde4c5931caf94c522"
+    }
+  },
+  "mode": "LR",
+  "n_pop": 546425,
+  "phase_b": {
+    "U": 0,
+    "attempted": 800,
+    "cells": {
+      "C-TT": {
+        "U": 0,
+        "ci95": [
+          0.0,
+          0.07134760017861413
+        ],
+        "fail": 0,
+        "fail_gt32": 0,
+        "judged": 50,
+        "rate": 0.0,
+        "weight": 0.0008953980430477417
+      },
+      "D-TN": {
+        "U": 0,
+        "ci95": [
+          0.0,
+          0.03699349876899627
+        ],
+        "fail": 0,
+        "fail_gt32": 0,
+        "judged": 100,
+        "rate": 0.0,
+        "weight": 0.27053486229588225
+      },
+      "D-TT": {
+        "U": 0,
+        "ci95": [
+          0.0,
+          0.03699349876899627
+        ],
+        "fail": 0,
+        "fail_gt32": 0,
+        "judged": 100,
+        "rate": 0.0,
+        "weight": 0.028356414553300374
+      },
+      "NN": {
+        "U": 0,
+        "ci95": [
+          0.0,
+          0.07134760017861413
+        ],
+        "fail": 0,
+        "fail_gt32": 0,
+        "judged": 50,
+        "rate": 0.0,
+        "weight": 0.6793959032867241
+      },
+      "V": {
+        "U": 0,
+        "ci95": [
+          0.0,
+          0.03699349876899627
+        ],
+        "fail": 0,
+        "fail_gt32": 0,
+        "judged": 100,
+        "rate": 0.0,
+        "weight": 0.0038465708408857344
+      },
+      "X-TN": {
+        "U": 0,
+        "ci95": [
+          0.0,
+          0.07134760017861413
+        ],
+        "fail": 0,
+        "fail_gt32": 0,
+        "judged": 50,
+        "rate": 0.0,
+        "weight": 0.015389658887984908
+      },
+      "X-TT": {
+        "U": 0,
+        "ci95": [
+          0.13299645828947027,
+          0.21134266824055692
+        ],
+        "fail": 59,
+        "fail_gt32": 27,
+        "judged": 350,
+        "rate": 0.16857142857142857,
+        "weight": 0.0015811920921749638
+      }
+    },
+    "judged": 800,
+    "p_hat": 0.0002665438098237796,
+    "p_hat_ci95": [
+      0.0001989601869965023,
+      0.00034241852371484177
+    ],
+    "u": 0.0006669577263812793,
+    "u_ci95": [
+      0.00021403609676082106,
+      0.0015176819210859476
+    ]
+  },
+  "population_source": "census_summary:functional_pool_ebits",
+  "q": 0.0002002803925495694,
+  "q_ci95": [
+    3.535528166706103e-05,
+    0.001133674980622629
+  ],
+  "sigma": 109.43821349889846,
+  "tolerance_curve": {
+    "1": {
+      "count": 1,
+      "rate": 0.0002002803925495694
+    },
+    "1024": {
+      "count": 0,
+      "rate": 0.0
+    },
+    "128": {
+      "count": 0,
+      "rate": 0.0
+    },
+    "16": {
+      "count": 0,
+      "rate": 0.0
+    },
+    "2": {
+      "count": 1,
+      "rate": 0.0002002803925495694
+    },
+    "256": {
+      "count": 0,
+      "rate": 0.0
+    },
+    "3": {
+      "count": 1,
+      "rate": 0.0002002803925495694
+    },
+    "32": {
+      "count": 0,
+      "rate": 0.0
+    },
+    "4": {
+      "count": 1,
+      "rate": 0.0002002803925495694
+    },
+    "512": {
+      "count": 0,
+      "rate": 0.0
+    },
+    "64": {
+      "count": 0,
+      "rate": 0.0
+    },
+    "8": {
+      "count": 0,
+      "rate": 0.0
+    }
+  },
+  "utc": "2026-12-08T02:53:21Z",
+  "valid": 4993
+}

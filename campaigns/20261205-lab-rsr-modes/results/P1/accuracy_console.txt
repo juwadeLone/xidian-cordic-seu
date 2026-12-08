@@ -1,0 +1,48 @@
+crosscheck CR n=13 numpy datapath == ref_point on 4096 vectors: True
+crosscheck CR n=12 numpy datapath == ref_point on 4096 vectors: True
+crosscheck CR n=11 numpy datapath == ref_point on 4096 vectors: True
+crosscheck CR n=10 numpy datapath == ref_point on 4096 vectors: True
+crosscheck CV n=13 numpy datapath == ref_point on 24576 vectors: True
+crosscheck CV n=12 numpy datapath == ref_point on 24576 vectors: True
+crosscheck CV n=11 numpy datapath == ref_point on 24576 vectors: True
+crosscheck CV n=10 numpy datapath == ref_point on 24576 vectors: True
+crosscheck LR n=13 numpy datapath == ref_point on 49152 vectors: True
+crosscheck LR n=12 numpy datapath == ref_point on 49152 vectors: True
+crosscheck LR n=11 numpy datapath == ref_point on 49152 vectors: True
+crosscheck LR n=10 numpy datapath == ref_point on 49152 vectors: True
+crosscheck LV n=13 numpy datapath == ref_point on 24316 vectors: True
+crosscheck LV n=12 numpy datapath == ref_point on 24316 vectors: True
+crosscheck LV n=11 numpy datapath == ref_point on 24316 vectors: True
+crosscheck LV n=10 numpy datapath == ref_point on 24316 vectors: True
+crosscheck HR n=13 numpy datapath == ref_point on 4096 vectors: True
+crosscheck HR n=12 numpy datapath == ref_point on 4096 vectors: True
+crosscheck HR n=11 numpy datapath == ref_point on 4096 vectors: True
+crosscheck HR n=10 numpy datapath == ref_point on 4096 vectors: True
+crosscheck HV n=13 numpy datapath == ref_point on 21036 vectors: True
+crosscheck HV n=12 numpy datapath == ref_point on 21036 vectors: True
+crosscheck HV n=11 numpy datapath == ref_point on 21036 vectors: True
+crosscheck HV n=10 numpy datapath == ref_point on 21036 vectors: True
+crosscheck CVOOR n=13 numpy datapath == ref_point on 4096 vectors: True
+crosscheck CVOOR n=12 numpy datapath == ref_point on 4096 vectors: True
+crosscheck CVOOR n=11 numpy datapath == ref_point on 4096 vectors: True
+crosscheck CVOOR n=10 numpy datapath == ref_point on 4096 vectors: True
+crosscheck LVOOR n=13 numpy datapath == ref_point on 4096 vectors: True
+crosscheck LVOOR n=12 numpy datapath == ref_point on 4096 vectors: True
+crosscheck LVOOR n=11 numpy datapath == ref_point on 4096 vectors: True
+crosscheck LVOOR n=10 numpy datapath == ref_point on 4096 vectors: True
+crosscheck HVOOR n=13 numpy datapath == ref_point on 4096 vectors: True
+crosscheck HVOOR n=12 numpy datapath == ref_point on 4096 vectors: True
+crosscheck HVOOR n=11 numpy datapath == ref_point on 4096 vectors: True
+crosscheck HVOOR n=10 numpy datapath == ref_point on 4096 vectors: True
+mode output   range                                points      n=13 worst/rms  n=12 worst/rms  n=11 worst/rms  n=10 worst/rms
+CR   sin      all 4096 codes                            4096   1 / 0.3940  1 / 0.5749  2 / 0.9244  4 / 1.6738
+HR   cosh     all 4096 codes                            4096   1 / 0.2505  1 / 0.3566  1 / 0.5178  2 / 0.8232
+HR   sinh     all 4096 codes                            4096   1 / 0.4032  1 / 0.5154  2 / 0.7938  3 / 1.4360
+CV   mag      x>=0, x^2+y^2<=1 (angle: r>=1/32)      6590411   1 / 0.1283  1 / 0.1157  1 / 0.1038  1 / 0.0937
+CV   angle    x>=0, x^2+y^2<=1 (angle: r>=1/32)      6583923   1 / 0.2850  1 / 0.3990  1 / 0.5632  2 / 0.8336
+LV   y/x      1/32<=x<1, |y|<=x                      4190208   1 / 0.1181  1 / 0.1181  2 / 0.7131  1 / 0.7073
+HV   mag      1/32<=x<1, |y|<=0.8x                   3350976   1 / 0.1597  1 / 0.1444  1 / 0.1332  1 / 0.1289
+HV   artanh   1/32<=x<1, |y|<=0.8x                   3350976   2 / 0.3847  2 / 0.4409  3 / 0.7099  3 / 1.2289
+LR   y        all (x,z) x 7 y0 values              117440512   1 / 0.2515  1 / 0.3539  1 / 0.3587  2 / 0.5016
+numpy 2.5.1
+ACCURACY DONE ok

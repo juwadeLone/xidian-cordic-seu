@@ -1,0 +1,104 @@
+{
+  "mode": "HV",
+  "dual_out": true,
+  "orig_valid_vectors": 21036,
+  "rom_vectors": 21036,
+  "rom_depth": 32768,
+  "subset_note": "full_valid_domain_21036",
+  "vec_rom_file": "hv_vec_rom.hex",
+  "vec_rom_sha256": "48450c48745d77024b69f442430c9a0b51d3270054049fe1b7c986b045f9b29e",
+  "ref_sha256": {
+    "10": "4ff71ee565d3a365f151e58b0f5d9eacecdaed587f1ed1e4d10daa83f5b909f1",
+    "11": "f024548de8ee9d137ff66c7f54d2368650e5e65954f354386369181d68473154",
+    "12": "b20d4ca1a055a6ab321ae93f702d0f67bde9b90bb8ceff0cdb1d96927f8c51f8",
+    "13": "b10ca243395620bc71692a09004ae8022f0253fe13392f73915502babc09f6b4"
+  },
+  "images": {
+    "lat14": {
+      "lat": 14,
+      "n_slots": 30178,
+      "n_valid": 29008,
+      "n_bubbles": 1170,
+      "unique_vectors_covered": 21036,
+      "where": {
+        "seg0_asc": [
+          0,
+          3524
+        ],
+        "seg1_asc": [
+          3524,
+          3524
+        ],
+        "seg2_asc": [
+          7048,
+          3524
+        ],
+        "seg3_asc": [
+          10572,
+          3524
+        ],
+        "seg4_asc": [
+          14096,
+          3524
+        ],
+        "seg5_asc": [
+          17620,
+          3524
+        ],
+        "seg6_perm": [
+          21144,
+          3750
+        ],
+        "seg7_gapped": [
+          24894,
+          5284
+        ]
+      },
+      "stim_bin": "hv_stim_lat14.bin",
+      "stim_sha256": "87069894d56f272b28b8d67e7c937807993d808d7cbfa139df6729e00a5451d6"
+    },
+    "lat15": {
+      "lat": 15,
+      "n_slots": 30186,
+      "n_valid": 29016,
+      "n_bubbles": 1170,
+      "unique_vectors_covered": 21036,
+      "where": {
+        "seg0_asc": [
+          0,
+          3525
+        ],
+        "seg1_asc": [
+          3525,
+          3525
+        ],
+        "seg2_asc": [
+          7050,
+          3525
+        ],
+        "seg3_asc": [
+          10575,
+          3525
+        ],
+        "seg4_asc": [
+          14100,
+          3525
+        ],
+        "seg5_asc": [
+          17625,
+          3525
+        ],
+        "seg6_perm": [
+          21150,
+          3751
+        ],
+        "seg7_gapped": [
+          24901,
+          5285
+        ]
+      },
+      "stim_bin": "hv_stim_lat15.bin",
+      "stim_sha256": "923c3ab4dcaedaa15f9d18c2968eb7ccc3ffa3fd9a8dea3d9b39566475f4b050"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+mode	stage	field	bit	c	shift_diff	shift_valid	ksel0_diff	ksel0_valid	const_full	in_class
+CV	1	z	4	1	896	896	0	18070	yes	yes
+CV	2	z	0	1	2624	2624	0	16341	yes	yes
+CV	5	z	0	0	7808	7808	0	11154	yes	yes
+CV	8	z	0	1	12992	12992	0	5967	yes	yes
+CV	9	z	0	0	14720	14720	0	4238	yes	yes
+CV	10	z	0	1	16448	16448	0	2509	yes	yes

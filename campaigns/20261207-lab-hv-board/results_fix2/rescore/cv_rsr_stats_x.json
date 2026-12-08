@@ -1,0 +1,282 @@
+{
+  "A": 114,
+  "D_tail": {
+    "10": 1,
+    "11": 1,
+    "12": 0,
+    "13": 1
+  },
+  "F": 17,
+  "F_alarm": 5,
+  "F_silent": 12,
+  "N": 3388,
+  "T": 1454,
+  "U": 27,
+  "arch": "RSR",
+  "attempted": 5000,
+  "bootstrap": {
+    "repetitions": 10000,
+    "seed": 20261207
+  },
+  "clause_i_reclassified": [
+    {
+      "clause_i": "ruleX:A",
+      "final_label": "F_silent",
+      "group": "stage_byp",
+      "margin": 1091,
+      "n_expected_A": 29016,
+      "n_expected_B": 29016,
+      "n_out_A": 29285,
+      "n_out_B": 29016,
+      "pre_rulex_final_label": "T",
+      "raw_label": "T",
+      "runs_violated": [
+        "A"
+      ],
+      "sem_n": "C00410BA2D",
+      "shot": "rsrcva_00557"
+    }
+  ],
+  "code_commit": "3ea4e741a0d1b9a96d1bdd22887eef7997629a88",
+  "fail_by_group": {
+    "cmp": 1,
+    "ctrl": 3,
+    "fold": 4,
+    "output": 1,
+    "stage_add": 3,
+    "stage_byp": 2,
+    "stage_reg": 3
+  },
+  "inputs": {
+    "census_summary": {
+      "bytes": 1478,
+      "path": "/home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/CV/census_rsr/targets/census_summary.json",
+      "sha256": "7016d6870d19d7224143822a2b97883700410669ccbb41cfd3fb1206a0052767"
+    },
+    "pairs": {
+      "bytes": 86747,
+      "path": "/home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/CV/phase_b_rsr/pairs/phase_b_pairs.tsv",
+      "sha256": "a7a672555f7521b0c97003ea0b5f45295d6e9bee1b917f27dbbbb5c038242cde"
+    },
+    "shots_a": {
+      "bytes": 10277149,
+      "path": "/home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/CV/phase_a_rsr/shots.jsonl",
+      "sha256": "8bc68c39dfe95b4090ed43a4167efb9863447408aed15de630124e917f24d5a4"
+    },
+    "shots_b": {
+      "bytes": 3087758,
+      "path": "/home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/CV/phase_b_rsr/run/trials.jsonl",
+      "sha256": "73e145970ee82822cc5f797d03046b68d55e1820aecaa99e4e208b96e579b333"
+    },
+    "stim_meta": {
+      "bytes": 2522,
+      "path": "/home/xdu/l/cordic_seu_work/20261207-modes-board-fix/work/stim/CV/cv_meta.json",
+      "sha256": "c392deac6014431434adca2815ea54fd1439fb078aa650f3453d95416ff0733d"
+    }
+  },
+  "mode": "CV",
+  "n_hang": 22,
+  "n_pop": 463219,
+  "phase_b": {
+    "U": 0,
+    "attempted": 800,
+    "cells": {
+      "AA": {
+        "U": 0,
+        "ci95": [
+          0.0,
+          0.13319225276039096
+        ],
+        "fail": 0,
+        "judged": 25,
+        "rate": 0.0,
+        "recovered_2evict_T": 0,
+        "weight": 0.0005223205925097693
+      },
+      "AN": {
+        "U": 0,
+        "ci95": [
+          0.0027209445719428432,
+          0.08213284813120839
+        ],
+        "fail": 1,
+        "judged": 65,
+        "rate": 0.015384615384615385,
+        "recovered_2evict_T": 1,
+        "weight": 0.031467815565153656
+      },
+      "AT": {
+        "U": 0,
+        "ci95": [
+          0.16732783014839236,
+          0.3424837121232668
+        ],
+        "fail": 22,
+        "judged": 90,
+        "rate": 0.24444444444444444,
+        "recovered_2evict_T": 2,
+        "weight": 0.013498370748348747
+      },
+      "NN": {
+        "U": 0,
+        "ci95": [
+          0.0,
+          0.02147968879993159
+        ],
+        "fail": 0,
+        "judged": 175,
+        "rate": 0.0,
+        "recovered_2evict_T": 0,
+        "weight": 0.46724099617427517
+      },
+      "TN": {
+        "U": 0,
+        "ci95": [
+          0.0,
+          0.02147968879993159
+        ],
+        "fail": 0,
+        "judged": 175,
+        "rate": 0.0,
+        "recovered_2evict_T": 4,
+        "weight": 0.40124516069726124
+      },
+      "TT-far": {
+        "U": 0,
+        "ci95": [
+          0.0,
+          0.028701561634224194
+        ],
+        "fail": 0,
+        "judged": 130,
+        "rate": 0.0,
+        "recovered_2evict_T": 123,
+        "weight": 0.04969393058246665
+      },
+      "TT-near": {
+        "U": 0,
+        "ci95": [
+          0.0,
+          0.026706200779471608
+        ],
+        "fail": 0,
+        "judged": 140,
+        "rate": 0.0,
+        "recovered_2evict_T": 100,
+        "weight": 0.03633140563998478
+      }
+    },
+    "dropped_clause_i": 0,
+    "judged": 800,
+    "p_hat": 0.0037837219779491517,
+    "p_hat_ci95": [
+      0.0023092384564939723,
+      0.005646023671917306
+    ],
+    "recovered_2evict_T_total": 230,
+    "u": 0.010583130689927625,
+    "u_ci95": [
+      0.007046400635674296,
+      0.01435597144964253
+    ]
+  },
+  "population_source": "census_summary:functional_pool_ebits",
+  "q": 0.0034184596822843354,
+  "q_ci95": [
+    0.0021354740205249377,
+    0.005468034990952006
+  ],
+  "q_with_hang": 0.007807807807807808,
+  "raw_counts": {
+    "A": 114,
+    "F_alarm": 5,
+    "F_silent": 10,
+    "N": 3388,
+    "T": 1456,
+    "U": 27
+  },
+  "recovery_transient": {
+    "ev_lat_clks": {
+      "max": 32042.0,
+      "n": 968,
+      "p50": 6313.0,
+      "p90": 11792.0,
+      "p95": 11792.0,
+      "p99": 18655.0
+    },
+    "last_wrong_clks": {
+      "max": 30968.0,
+      "n": 968,
+      "p50": 5436.0,
+      "p90": 9784.2,
+      "p95": 10986.449999999999,
+      "p99": 16310.490000000007
+    },
+    "wrong_words_legal": {
+      "max": 27447.0,
+      "n": 968,
+      "p50": 236.0,
+      "p90": 1645.6000000000008,
+      "p95": 2664.25,
+      "p99": 4072.690000000012
+    }
+  },
+  "sigma": 1583.4954755680676,
+  "throughput": {
+    "effective_throughput": 0.9379060671687623,
+    "mode_notready_N": 1921,
+    "n_valid": 29016
+  },
+  "tolerance_curve": {
+    "1": {
+      "count": 1582,
+      "rate": 0.31811783631610696
+    },
+    "1024": {
+      "count": 5,
+      "rate": 0.0010054293183189222
+    },
+    "128": {
+      "count": 9,
+      "rate": 0.0018097727729740598
+    },
+    "16": {
+      "count": 14,
+      "rate": 0.002815202091292982
+    },
+    "2": {
+      "count": 16,
+      "rate": 0.003217373818620551
+    },
+    "256": {
+      "count": 8,
+      "rate": 0.0016086869093102755
+    },
+    "3": {
+      "count": 14,
+      "rate": 0.002815202091292982
+    },
+    "32": {
+      "count": 11,
+      "rate": 0.0022119445003016287
+    },
+    "4": {
+      "count": 14,
+      "rate": 0.002815202091292982
+    },
+    "512": {
+      "count": 6,
+      "rate": 0.0012065151819827067
+    },
+    "64": {
+      "count": 11,
+      "rate": 0.0022119445003016287
+    },
+    "8": {
+      "count": 14,
+      "rate": 0.002815202091292982
+    }
+  },
+  "utc": "2026-12-08T02:53:20Z",
+  "valid": 4973
+}

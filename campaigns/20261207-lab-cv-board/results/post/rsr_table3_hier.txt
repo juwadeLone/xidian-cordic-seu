@@ -1,0 +1,25 @@
+RSR-CV Table III hierarchical breakdown (from build_rsr/util_impl_hier.rpt,
+Vivado 2018.3 implementation utilization; u_dut = cordic_rsr_modes, MODE="CV")
+instance                          module                 LUTs   FFs
+(u_dut)                          cordic_rsr_modes           219    48
+u_dut                            cordic_rsr_modes          2694  1101
+g_st[0].u_st                     rsr_modes_stage             86    51
+g_st[1].u_st                     rsr_modes_stage__parameterized0   108    68
+g_st[2].u_st                     rsr_modes_stage__parameterized1   168    70
+g_st[3].u_st                     rsr_modes_stage__parameterized2   169    70
+g_st[4].u_st                     rsr_modes_stage__parameterized3   165    70
+g_st[5].u_st                     rsr_modes_stage__parameterized4   162    70
+g_st[6].u_st                     rsr_modes_stage__parameterized5   160    70
+g_st[7].u_st                     rsr_modes_stage__parameterized6   157    70
+g_st[8].u_st                     rsr_modes_stage__parameterized7   154    70
+g_st[9].u_st                     rsr_modes_stage__parameterized8   151    70
+g_st[10].u_st                    rsr_modes_stage__parameterized9   148    70
+g_st[11].u_st                    rsr_modes_stage__parameterized10   145    70
+g_st[12].u_st                    rsr_modes_stage__parameterized11   141    59
+g_out[0].u_out                   rsr_modes_out_lane__1       81    25
+g_out[1].u_out                   rsr_modes_out_lane__2       81    25
+g_out[2].u_out                   rsr_modes_out_lane          81    25
+u_ctrl                           rsr_modes_ctrl             320   100
+TOTAL u_dut                                                2694  1101
+stages subtotal                                            1914   878
+out lanes subtotal (3x)                                     243    75
